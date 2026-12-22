@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Patch>
   <!-- Wendigo gene changes. Xenotype and scenario text is supplied by DefInjected. -->
   <Operation Class="PatchOperationSequence">
@@ -24,6 +24,18 @@
       <li>Aggression_HyperAggressive</li>
       <li>KillThirst</li>
       <li>WestTek_Gene_Wendigo</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/XenotypeDef[defName="Sanguophage"]/genes/li[text()="AptitudeStrong_Intellectual"]</xpath>
+    <value>
+      <li>AptitudeStrong_Artistic</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/XenotypeDef[defName="Sanguophage"]/genes/li[text()="AptitudeStrong_Melee"]</xpath>
+    <value>
+      <li>AptitudeRemarkable_Melee</li>
     </value>
   </Operation>
 </Patch>

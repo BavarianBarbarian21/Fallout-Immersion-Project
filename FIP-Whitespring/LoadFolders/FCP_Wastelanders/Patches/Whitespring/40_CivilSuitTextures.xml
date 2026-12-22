@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_RobeRoyal"]/graphicData</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_RobeRoyal"]/graphicData/texPath</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_RobeRoyal"]/graphicData/texPath</xpath>
+        <value>
+          <texPath>Things/Apparel/Wasteland_Apparel/BusinessPreWar/FCP_Business_Pre_War_Clean</texPath>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_RobeRoyal"]/graphicData</xpath>
+        <value>
+          <texPath>Things/Apparel/Wasteland_Apparel/BusinessPreWar/FCP_Business_Pre_War_Clean</texPath>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_RobeRoyal"]/apparel</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_RobeRoyal"]/apparel/wornGraphicPath</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_RobeRoyal"]/apparel/wornGraphicPath</xpath>
+        <value>
+          <wornGraphicPath>Things/Apparel/Wasteland_Apparel/BusinessPreWar/FCP_Business_Pre_War_Clean</wornGraphicPath>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_RobeRoyal"]/apparel</xpath>
+        <value>
+          <wornGraphicPath>Things/Apparel/Wasteland_Apparel/BusinessPreWar/FCP_Business_Pre_War_Clean</wornGraphicPath>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

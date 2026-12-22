@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>odyssey</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='Tiger']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='Tiger']/race</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='Tiger']</xpath>
+                <value>
+                  <race/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='Tiger']/tradeTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='Tiger']/tradeTags</xpath>
+                <value>
+                  <tradeTags Inherit="False">
+                    <li>FIP_ExcludedWildlife</li>
+                    <li>VEE_Exclude</li>
+                  </tradeTags>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='Tiger']</xpath>
+                <value>
+                  <tradeTags Inherit="False">
+                    <li>FIP_ExcludedWildlife</li>
+                    <li>VEE_Exclude</li>
+                  </tradeTags>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='Tiger']/race/neverIncludeInQuests</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='Tiger']/race/neverIncludeInQuests</xpath>
+                <value>
+                  <neverIncludeInQuests>true</neverIncludeInQuests>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='Tiger']/race</xpath>
+                <value>
+                  <neverIncludeInQuests>true</neverIncludeInQuests>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='Tiger']/race/packAnimal</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='Tiger']/race/packAnimal</xpath>
+                <value>
+                  <packAnimal>false</packAnimal>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='Tiger']/race</xpath>
+                <value>
+                  <packAnimal>false</packAnimal>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/PawnKindDef[defName='Tiger']</xpath>
+              <match Class="PatchOperationSequence">
+                <operations>
+                  <li Class="PatchOperationConditional">
+                    <xpath>/Defs/PawnKindDef[defName='Tiger']/canArriveManhunter</xpath>
+                    <match Class="PatchOperationReplace">
+                      <xpath>/Defs/PawnKindDef[defName='Tiger']/canArriveManhunter</xpath>
+                      <value>
+                        <canArriveManhunter>false</canArriveManhunter>
+                      </value>
+                    </match>
+                    <nomatch Class="PatchOperationAdd">
+                      <xpath>/Defs/PawnKindDef[defName='Tiger']</xpath>
+                      <value>
+                        <canArriveManhunter>false</canArriveManhunter>
+                      </value>
+                    </nomatch>
+                  </li>
+                </operations>
+              </match>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/wildAnimals/Tiger</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/coastalWildAnimals/Tiger</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/pollutionWildAnimals/Tiger</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/allowedPackAnimals/li[text()='Tiger']</xpath>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='Tiger']/race/petness</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='Tiger']/race/petness</xpath>
+                <value>
+                  <petness>0</petness>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='Tiger']/race</xpath>
+                <value>
+                  <petness>0</petness>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

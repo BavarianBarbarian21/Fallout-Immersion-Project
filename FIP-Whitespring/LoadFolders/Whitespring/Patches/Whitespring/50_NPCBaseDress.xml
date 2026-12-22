@@ -1,0 +1,399 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Acolyte"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Acolyte"]/apparelRequired</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Acolyte"]/apparelRequired</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_Beret</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Acolyte"]</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_Beret</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Acolyte"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Acolyte"]/specificApparelRequirements</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Acolyte"]/specificApparelRequirements</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Acolyte"]</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Knight"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Knight"]/apparelRequired</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Knight"]/apparelRequired</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_Beret</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Knight"]</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_Beret</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Knight"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Knight"]/specificApparelRequirements</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Knight"]/specificApparelRequirements</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Knight"]</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Praetor"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Praetor"]/apparelRequired</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Praetor"]/apparelRequired</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_Beret</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Praetor"]</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_Beret</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Praetor"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Praetor"]/specificApparelRequirements</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Praetor"]/specificApparelRequirements</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Praetor"]</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Baron"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Baron"]/apparelRequired</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Baron"]/apparelRequired</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_VestRoyal</li>
+            <li>Apparel_Coronet</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Baron"]</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_VestRoyal</li>
+            <li>Apparel_Coronet</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Baron"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Baron"]/specificApparelRequirements</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Baron"]/specificApparelRequirements</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Baron"]</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Count"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Count"]/apparelRequired</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Count"]/apparelRequired</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_VestRoyal</li>
+            <li>Apparel_Crown</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Count"]</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_VestRoyal</li>
+            <li>Apparel_Crown</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Count"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Count"]/specificApparelRequirements</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Count"]/specificApparelRequirements</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Count"]</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Duke"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Duke"]/apparelRequired</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Duke"]/apparelRequired</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_RobeRoyal</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Duke"]</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_RobeRoyal</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Duke"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Duke"]/specificApparelRequirements</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Duke"]/specificApparelRequirements</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Duke"]</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Consul"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Consul"]/apparelRequired</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Consul"]/apparelRequired</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_RobeRoyal</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Consul"]</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_RobeRoyal</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Consul"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Consul"]/specificApparelRequirements</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Consul"]/specificApparelRequirements</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Consul"]</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Stellarch"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Stellarch"]/apparelRequired</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Stellarch"]/apparelRequired</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_RobeRoyal</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Stellarch"]</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_RobeRoyal</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Stellarch"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Stellarch"]/specificApparelRequirements</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Stellarch"]/specificApparelRequirements</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Stellarch"]</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Bestower"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Bestower"]/apparelRequired</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Bestower"]/apparelRequired</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_VestRoyal</li>
+            <li>Apparel_Coronet</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Bestower"]</xpath>
+        <value>
+          <apparelRequired Inherit="False">
+            <li>Apparel_ShirtRuffle</li>
+            <li>Apparel_VestRoyal</li>
+            <li>Apparel_Coronet</li>
+            <li>Apparel_Pants</li>
+          </apparelRequired>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Empire_Royal_Bestower"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/PawnKindDef[defName="Empire_Royal_Bestower"]/specificApparelRequirements</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Bestower"]/specificApparelRequirements</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/PawnKindDef[defName="Empire_Royal_Bestower"]</xpath>
+        <value>
+          <specificApparelRequirements Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

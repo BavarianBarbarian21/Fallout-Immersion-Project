@@ -1,0 +1,72 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.HHTools.PatchOperationIfImmersive">
+    <setting>storytellers</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/StorytellerDef[defName="VFEM_MaynardMedieval" or defName="VFET_TalonTribal" or defName="VFES_DD"]/listVisible</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/StorytellerDef[defName="VFEM_MaynardMedieval" or defName="VFET_TalonTribal" or defName="VFES_DD"]/listVisible</xpath>
+          <value>
+            <listVisible>false</listVisible>
+          </value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/StorytellerDef[defName="VFEM_MaynardMedieval" or defName="VFET_TalonTribal" or defName="VFES_DD"][not(listVisible)]</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/StorytellerDef[defName="VFEM_MaynardMedieval" or defName="VFET_TalonTribal" or defName="VFES_DD"][not(listVisible)]</xpath>
+          <value>
+            <listVisible>false</listVisible>
+          </value>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="FIP.HHTools.PatchOperationIfImmersive">
+    <setting>quests</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/QuestScriptDef[defName="VFEM2_OpportunitySite_Skirmish" or defName="VFEM2_OpportunitySite_SiegeCamp" or defName="VFES_Wanted" or defName="VFES_CaravanRaid"]/rootSelectionWeight</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/QuestScriptDef[defName="VFEM2_OpportunitySite_Skirmish" or defName="VFEM2_OpportunitySite_SiegeCamp" or defName="VFES_Wanted" or defName="VFES_CaravanRaid"]/rootSelectionWeight</xpath>
+          <value>
+            <rootSelectionWeight>0</rootSelectionWeight>
+          </value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/QuestScriptDef[defName="VFEM2_OpportunitySite_Skirmish" or defName="VFEM2_OpportunitySite_SiegeCamp" or defName="VFES_Wanted" or defName="VFES_CaravanRaid"][not(rootSelectionWeight)]</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/QuestScriptDef[defName="VFEM2_OpportunitySite_Skirmish" or defName="VFEM2_OpportunitySite_SiegeCamp" or defName="VFES_Wanted" or defName="VFES_CaravanRaid"][not(rootSelectionWeight)]</xpath>
+          <value>
+            <rootSelectionWeight>0</rootSelectionWeight>
+          </value>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="FIP.HHTools.PatchOperationIfImmersive">
+    <setting>scenarios</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ScenarioDef[defName="VFEM2_NewKingdom" or defName="VFES_Bandits"]/scenario/showInUI</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>Defs/ScenarioDef[defName="VFEM2_NewKingdom" or defName="VFES_Bandits"]/scenario/showInUI</xpath>
+          <value>
+            <showInUI>false</showInUI>
+          </value>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/ScenarioDef[defName="VFEM2_NewKingdom" or defName="VFES_Bandits"]/scenario[not(showInUI)]</xpath>
+        <match Class="PatchOperationAdd">
+          <xpath>Defs/ScenarioDef[defName="VFEM2_NewKingdom" or defName="VFES_Bandits"]/scenario[not(showInUI)]</xpath>
+          <value>
+            <showInUI>false</showInUI>
+          </value>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

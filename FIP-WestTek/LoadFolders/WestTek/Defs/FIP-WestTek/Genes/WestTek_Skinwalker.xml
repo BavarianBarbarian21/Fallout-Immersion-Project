@@ -6,7 +6,7 @@
     <canGenerateInGeneSet>false</canGenerateInGeneSet>
     <label>skinwalker mutation</label>
     <description>This S'Lanter carries an unstable experimental fauna mutation, allowing controlled transformation into a Skinwalker form without changing their underlying xenotype.</description>
-    <iconPath>UI/Icons/Genes/WestTek_SkinwalkerMutation</iconPath>
+    <iconPath>FIP-WestTek/Genes/WestTek_SkinwalkerMutation</iconPath>
     <displayOrderInCategory>500</displayOrderInCategory>
     <biostatCpx>3</biostatCpx>
     <biostatMet>-2</biostatMet>
@@ -18,43 +18,18 @@
 
   <GeneDef>
     <defName>WestTek_Gene_SkinwalkerRaccoonShape</defName>
+    <geneClass>FIP.WestTek.Gene_SkinwalkerForm</geneClass>
     <canGenerateInGeneSet>false</canGenerateInGeneSet>
     <label>skinwalker form</label>
     <description>The active Skinwalker form collapses a S'Lanter's silhouette toward its old raccoon ancestry. Returning to the standard form removes this temporary xenogene.</description>
-    <iconPath>UI/Icons/Genes/WestTek_SkinwalkerMutation</iconPath>
+    <iconPath>FIP-WestTek/Genes/WestTek_SkinwalkerMutation</iconPath>
     <displayOrderInCategory>501</displayOrderInCategory>
     <biostatCpx>2</biostatCpx>
     <biostatMet>-2</biostatMet>
     <exclusionTags>
       <li>WestTek_SLanterFormAppearance</li>
+      <li>Fur</li>
     </exclusionTags>
-    <fur>WestTek_SkinwalkerRaccoon</fur>
-    <forcedHeadTypes>
-      <li>WestTek_Skinwalker_InvisibleHead</li>
-    </forcedHeadTypes>
-    <hairTagFilter>
-      <whitelist>true</whitelist>
-      <tags>
-        <li>Bald</li>
-      </tags>
-    </hairTagFilter>
-    <beardTagFilter>
-      <whitelist>true</whitelist>
-      <tags>
-        <li>NoBeard</li>
-      </tags>
-    </beardTagFilter>
-    <renderNodeProperties>
-      <li>
-        <debugLabel>Skinwalker raccoon body</debugLabel>
-        <nodeClass>PawnRenderNode_Fur</nodeClass>
-        <workerClass>PawnRenderNodeWorker_Fur</workerClass>
-        <baseLayer>5</baseLayer>
-        <rotDrawMode>Fresh, Rotting</rotDrawMode>
-        <colorType>Skin</colorType>
-        <parentTagDef>Body</parentTagDef>
-      </li>
-    </renderNodeProperties>
     <statOffsets>
       <MoveSpeed>0.30</MoveSpeed>
       <MeleeDPS>0.25</MeleeDPS>
@@ -65,7 +40,7 @@
     <defName>WestTek_Ability_SkinwalkerShift</defName>
     <label>skinwalker shift</label>
     <description>Temporarily assume an unstable Skinwalker form, or return to the standard S'Lanter form.</description>
-    <iconPath>UI/Icons/Genes/WestTek_SkinwalkerMutation</iconPath>
+    <iconPath>FIP-WestTek/Genes/WestTek_SkinwalkerMutation</iconPath>
     <targetRequired>false</targetRequired>
     <cooldownTicksRange>60000~60000</cooldownTicksRange>
     <verbProperties>

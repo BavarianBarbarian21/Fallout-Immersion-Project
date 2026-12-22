@@ -1,0 +1,843 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Freeholder"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Freeholder"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Freeholder"]/labelFemale</xpath>
+        <value>
+          <labelFemale>member</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Freeholder"]</xpath>
+        <value>
+          <labelFemale>member</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Freeholder"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Freeholder"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Freeholder"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Freeholder"]</xpath>
+        <value>
+          <requiredApparel Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Yeoman"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Yeoman"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Yeoman"]/labelFemale</xpath>
+        <value>
+          <labelFemale>private</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Yeoman"]</xpath>
+        <value>
+          <labelFemale>private</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Yeoman"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Yeoman"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Yeoman"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False" />
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Yeoman"]</xpath>
+        <value>
+          <requiredApparel Inherit="False" />
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Acolyte"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Acolyte"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Acolyte"]/labelFemale</xpath>
+        <value>
+          <labelFemale>sergeant</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Acolyte"]</xpath>
+        <value>
+          <labelFemale>sergeant</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Acolyte"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Acolyte"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Acolyte"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Beret</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Acolyte"]</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Beret</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Knight"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Knight"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Knight"]/labelFemale</xpath>
+        <value>
+          <labelFemale>lieutenant</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Knight"]</xpath>
+        <value>
+          <labelFemale>lieutenant</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Knight"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Knight"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Knight"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Beret</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Knight"]</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Beret</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Praetor"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Praetor"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Praetor"]/labelFemale</xpath>
+        <value>
+          <labelFemale>captain</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Praetor"]</xpath>
+        <value>
+          <labelFemale>captain</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Praetor"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Praetor"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Praetor"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Beret</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Praetor"]</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Beret</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Baron"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Baron"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Baron"]/labelFemale</xpath>
+        <value>
+          <labelFemale>colonel</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Baron"]</xpath>
+        <value>
+          <labelFemale>colonel</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Baron"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Baron"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Baron"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_VestRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Coronet</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Baron"]</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_VestRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Coronet</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Count"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Count"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Count"]/labelFemale</xpath>
+        <value>
+          <labelFemale>brigadier general</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Count"]</xpath>
+        <value>
+          <labelFemale>brigadier general</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Count"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Count"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Count"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_VestRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Crown</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Count"]</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_ShirtRuffle</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_VestRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>UpperHead</li>
+                <li>FullHead</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_Crown</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Duke"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Duke"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Duke"]/labelFemale</xpath>
+        <value>
+          <labelFemale>representative</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Duke"]</xpath>
+        <value>
+          <labelFemale>representative</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Duke"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Duke"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Duke"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_RobeRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Duke"]</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_RobeRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Consul"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Consul"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Consul"]/labelFemale</xpath>
+        <value>
+          <labelFemale>senator</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Consul"]</xpath>
+        <value>
+          <labelFemale>senator</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Consul"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Consul"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Consul"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_RobeRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Consul"]</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_RobeRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Stellarch"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Stellarch"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Stellarch"]/labelFemale</xpath>
+        <value>
+          <labelFemale>secretary of state</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Stellarch"]</xpath>
+        <value>
+          <labelFemale>secretary of state</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Stellarch"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Stellarch"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Stellarch"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_RobeRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Stellarch"]</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_RobeRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Emperor"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Emperor"]/labelFemale</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Emperor"]/labelFemale</xpath>
+        <value>
+          <labelFemale>president</labelFemale>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Emperor"]</xpath>
+        <value>
+          <labelFemale>president</labelFemale>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RoyalTitleDef[defName="Emperor"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/RoyalTitleDef[defName="Emperor"]/requiredApparel</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/RoyalTitleDef[defName="Emperor"]/requiredApparel</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_RobeRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/RoyalTitleDef[defName="Emperor"]</xpath>
+        <value>
+          <requiredApparel Inherit="False">
+            <li>
+              <bodyPartGroupsMatchAny>
+                <li>Torso</li>
+              </bodyPartGroupsMatchAny>
+              <requiredDefs>
+                <li>Apparel_RobeRoyal</li>
+              </requiredDefs>
+              <allowedTags>
+                <li>PrestigeCombatGear</li>
+                <li>Psychic</li>
+                <li>Mechlord</li>
+              </allowedTags>
+            </li>
+          </requiredApparel>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

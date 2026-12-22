@@ -1,38 +1,19 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Patch>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/XenotypeDef[defName="FCP_Xenotype_Ghoul"]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/FactionDef[defName="FCP_Faction_Hidden_GunRunners_Blueprint_Traders"]</xpath>
-      <value>
-        <xenotypeSet>
-          <xenotypeChances>
-            <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.55</WestTek_Xenotype_TwoCalifornia>
-            <WestTek_Xenotype_NuevoTexico MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_NuevoTexico>
-            <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.05</WestTek_Xenotype_NatL>
-            <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.05</Baseliner>
-            <FCP_Xenotype_Ghoul MayRequire="Rick.FCP.Ghouls">0.07</FCP_Xenotype_Ghoul>
-            <WestTek_Xenotype_SuperMutantFirst MayRequire="FIP.WestTek">0.01</WestTek_Xenotype_SuperMutantFirst>
-            <WestTek_Xenotype_SuperMutantSecond MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_SuperMutantSecond>
-          </xenotypeChances>
-        </xenotypeSet>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>Defs/FactionDef[defName="FCP_Faction_Hidden_GunRunners_Blueprint_Traders"]</xpath>
-      <value>
-        <xenotypeSet>
-          <xenotypeChances>
-            <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.55</WestTek_Xenotype_TwoCalifornia>
-            <WestTek_Xenotype_NuevoTexico MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_NuevoTexico>
-            <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.05</WestTek_Xenotype_NatL>
-            <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.05</Baseliner>
-            <WestTek_Xenotype_Ghoul MayRequire="FIP.WestTek">0.07</WestTek_Xenotype_Ghoul>
-            <WestTek_Xenotype_SuperMutantFirst MayRequire="FIP.WestTek">0.01</WestTek_Xenotype_SuperMutantFirst>
-            <WestTek_Xenotype_SuperMutantSecond MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_SuperMutantSecond>
-          </xenotypeChances>
-        </xenotypeSet>
-      </value>
-    </nomatch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName="FCP_Faction_Hidden_GunRunners_Blueprint_Traders"]</xpath>
+    <value>
+      <xenotypeSet>
+        <xenotypeChances>
+          <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.55</WestTek_Xenotype_TwoCalifornia>
+          <WestTek_Xenotype_NuevoTexico MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_NuevoTexico>
+          <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.05</WestTek_Xenotype_NatL>
+          <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.05</Baseliner>
+          <FCP_Xenotype_Ghoul MayRequire="Rick.FCP.Ghouls">0.07</FCP_Xenotype_Ghoul>
+          <WestTek_Xenotype_SuperMutantFirst MayRequire="FIP.WestTek">0.01</WestTek_Xenotype_SuperMutantFirst>
+          <WestTek_Xenotype_SuperMutantSecond MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_SuperMutantSecond>
+        </xenotypeChances>
+      </xenotypeSet>
+    </value>
   </Operation>
 </Patch>

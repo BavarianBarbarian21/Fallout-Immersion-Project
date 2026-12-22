@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/PipeSystem.ProcessDef[defName='VFEFactory_MakeChemfuelFromCanola']/ingredients/li/thing[text()='VCE_RawCanola']</xpath>
+        <value>
+          <thing>FCP_Raw_Maize</thing>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

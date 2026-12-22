@@ -1,0 +1,82 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>native</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/QuestScriptDef[defName='VGE_OpportunitySite_InfestedAsteroid']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/QuestScriptDef[defName='VGE_OpportunitySite_InfestedAsteroid']/rootSelectionWeight</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/QuestScriptDef[defName='VGE_OpportunitySite_InfestedAsteroid']/rootSelectionWeight</xpath>
+                <value>
+                  <rootSelectionWeight>0</rootSelectionWeight>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/QuestScriptDef[defName='VGE_OpportunitySite_InfestedAsteroid']</xpath>
+                <value>
+                  <rootSelectionWeight>0</rootSelectionWeight>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/QuestScriptDef[defName='VGE_OpportunitySite_InfestedAsteroid']/randomlySelectable</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/QuestScriptDef[defName='VGE_OpportunitySite_InfestedAsteroid']/randomlySelectable</xpath>
+                <value>
+                  <randomlySelectable>false</randomlySelectable>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/QuestScriptDef[defName='VGE_OpportunitySite_InfestedAsteroid']</xpath>
+                <value>
+                  <randomlySelectable>false</randomlySelectable>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/QuestScriptDef[defName='VGE_InfestedInstallation']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/QuestScriptDef[defName='VGE_InfestedInstallation']/rootSelectionWeight</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/QuestScriptDef[defName='VGE_InfestedInstallation']/rootSelectionWeight</xpath>
+                <value>
+                  <rootSelectionWeight>0</rootSelectionWeight>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/QuestScriptDef[defName='VGE_InfestedInstallation']</xpath>
+                <value>
+                  <rootSelectionWeight>0</rootSelectionWeight>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/QuestScriptDef[defName='VGE_InfestedInstallation']/randomlySelectable</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/QuestScriptDef[defName='VGE_InfestedInstallation']/randomlySelectable</xpath>
+                <value>
+                  <randomlySelectable>false</randomlySelectable>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/QuestScriptDef[defName='VGE_InfestedInstallation']</xpath>
+                <value>
+                  <randomlySelectable>false</randomlySelectable>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

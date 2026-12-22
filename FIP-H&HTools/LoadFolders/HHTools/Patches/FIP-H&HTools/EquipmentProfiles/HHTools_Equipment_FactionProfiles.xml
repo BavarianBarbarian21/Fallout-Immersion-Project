@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Patch>
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/FactionDef[defName="HHTools_Cascadia_Civil"]</xpath>
@@ -30,8 +30,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -110,8 +108,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -180,8 +176,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -260,8 +254,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -346,8 +338,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -426,8 +416,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -496,8 +484,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -576,8 +562,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -633,86 +617,6 @@
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]</xpath>
-    <value>
-      <pawnGroupMakers Inherit="False">
-        <li>
-          <kindDef>Combat</kindDef>
-          <options>
-            <HHTools_GhoulSettlement_Civilian>4</HHTools_GhoulSettlement_Civilian>
-            <HHTools_GhoulSettlement_Fighter>14</HHTools_GhoulSettlement_Fighter>
-            <HHTools_GhoulSettlement_Trader>2</HHTools_GhoulSettlement_Trader>
-            <HHTools_GhoulSettlement_Leader>1</HHTools_GhoulSettlement_Leader>
-          </options>
-        </li>
-        <li>
-          <kindDef>Peaceful</kindDef>
-          <options>
-            <HHTools_GhoulSettlement_Civilian>20</HHTools_GhoulSettlement_Civilian>
-            <HHTools_GhoulSettlement_Child MayRequire="Ludeon.RimWorld.Biotech">10</HHTools_GhoulSettlement_Child>
-            <HHTools_GhoulSettlement_Fighter>6</HHTools_GhoulSettlement_Fighter>
-            <HHTools_GhoulSettlement_Trader>4</HHTools_GhoulSettlement_Trader>
-            <HHTools_GhoulSettlement_Leader>2</HHTools_GhoulSettlement_Leader>
-          </options>
-        </li>
-        <li>
-          <kindDef>Trader</kindDef>
-          <traders>
-            <HHTools_GhoulSettlement_Trader>1</HHTools_GhoulSettlement_Trader>
-          </traders>
-          <carriers>
-            <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
-            <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
-          </carriers>
-          <guards>
-            <HHTools_GhoulSettlement_Civilian>3</HHTools_GhoulSettlement_Civilian>
-            <HHTools_GhoulSettlement_Fighter>10</HHTools_GhoulSettlement_Fighter>
-            <HHTools_GhoulSettlement_Leader>1</HHTools_GhoulSettlement_Leader>
-          </guards>
-        </li>
-        <li>
-          <kindDef>Settlement</kindDef>
-          <options>
-            <HHTools_GhoulSettlement_Civilian>12</HHTools_GhoulSettlement_Civilian>
-            <HHTools_GhoulSettlement_Fighter>10</HHTools_GhoulSettlement_Fighter>
-            <HHTools_GhoulSettlement_Trader>3</HHTools_GhoulSettlement_Trader>
-            <HHTools_GhoulSettlement_Leader>2</HHTools_GhoulSettlement_Leader>
-          </options>
-        </li>
-        <li MayRequire="Ludeon.RimWorld.Ideology">
-          <kindDef>Miners</kindDef>
-          <commonality>1</commonality>
-          <options>
-            <HHTools_GhoulSettlement_Miner>1</HHTools_GhoulSettlement_Miner>
-          </options>
-        </li>
-        <li MayRequire="Ludeon.RimWorld.Ideology">
-          <kindDef>Hunters</kindDef>
-          <commonality>1</commonality>
-          <options>
-            <HHTools_GhoulSettlement_Hunter>1</HHTools_GhoulSettlement_Hunter>
-          </options>
-        </li>
-        <li MayRequire="Ludeon.RimWorld.Ideology">
-          <kindDef>Loggers</kindDef>
-          <commonality>1</commonality>
-          <options>
-            <HHTools_GhoulSettlement_Logger>1</HHTools_GhoulSettlement_Logger>
-          </options>
-        </li>
-        <li MayRequire="Ludeon.RimWorld.Ideology">
-          <kindDef>Farmers</kindDef>
-          <commonality>1</commonality>
-          <options>
-            <HHTools_GhoulSettlement_Farmer>1</HHTools_GhoulSettlement_Farmer>
-          </options>
-        </li>
-      </pawnGroupMakers>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
     <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]</xpath>
     <value>
       <pawnGroupMakers Inherit="False">
@@ -742,8 +646,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -812,8 +714,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -892,8 +792,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -978,8 +876,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>
@@ -1064,8 +960,6 @@
           </traders>
           <carriers>
             <Horse>2</Horse>
-            <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-            <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
             <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
           </carriers>
           <guards>

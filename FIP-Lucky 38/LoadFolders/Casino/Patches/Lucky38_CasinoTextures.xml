@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="HC_SlotMachineRed"]/graphicData/texPath</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineRed"]/graphicData/texPath</xpath>
+          <value>
+            <texPath>FIP-Lucky38/Casino/SlotMachineRed</texPath>
+          </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineRed"]/graphicData</xpath>
+          <value>
+            <texPath>FIP-Lucky38/Casino/SlotMachineRed</texPath>
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="HC_SlotMachineRed"]/uiIconPath</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineRed"]/uiIconPath</xpath>
+          <value>
+            <uiIconPath>FIP-Lucky38/Casino/SlotMachineRedUI</uiIconPath>
+          </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineRed"]</xpath>
+          <value>
+            <uiIconPath>FIP-Lucky38/Casino/SlotMachineRedUI</uiIconPath>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="HC_SlotMachineGreen"]/graphicData/texPath</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineGreen"]/graphicData/texPath</xpath>
+          <value>
+            <texPath>FIP-Lucky38/Casino/SlotMachineGreen</texPath>
+          </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineGreen"]/graphicData</xpath>
+          <value>
+            <texPath>FIP-Lucky38/Casino/SlotMachineGreen</texPath>
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="HC_SlotMachineGreen"]/uiIconPath</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineGreen"]/uiIconPath</xpath>
+          <value>
+            <uiIconPath>FIP-Lucky38/Casino/SlotMachineGreenUI</uiIconPath>
+          </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineGreen"]</xpath>
+          <value>
+            <uiIconPath>FIP-Lucky38/Casino/SlotMachineGreenUI</uiIconPath>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="HC_SlotMachineBlue"]/graphicData/texPath</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineBlue"]/graphicData/texPath</xpath>
+          <value>
+            <texPath>FIP-Lucky38/Casino/SlotMachineBlue</texPath>
+          </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineBlue"]/graphicData</xpath>
+          <value>
+            <texPath>FIP-Lucky38/Casino/SlotMachineBlue</texPath>
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="HC_SlotMachineBlue"]/uiIconPath</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineBlue"]/uiIconPath</xpath>
+          <value>
+            <uiIconPath>FIP-Lucky38/Casino/SlotMachineBlueUI</uiIconPath>
+          </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="HC_SlotMachineBlue"]</xpath>
+          <value>
+            <uiIconPath>FIP-Lucky38/Casino/SlotMachineBlueUI</uiIconPath>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

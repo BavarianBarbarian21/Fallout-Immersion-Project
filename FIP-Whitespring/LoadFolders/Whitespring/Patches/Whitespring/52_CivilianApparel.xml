@@ -1,0 +1,23 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[starts-with(defName,"Empire_") or starts-with(defName,"VFEE_Empire_")]/apparelDisallowTags[not(li="Whitespring_CivilianCorset")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/PawnKindDef[starts-with(defName,"Empire_") or starts-with(defName,"VFEE_Empire_")]/apparelDisallowTags[not(li="Whitespring_CivilianCorset")]</xpath>
+      <value>
+        <li>Whitespring_CivilianCorset</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[starts-with(defName,"Empire_") or starts-with(defName,"VFEE_Empire_")][not(apparelDisallowTags)]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/PawnKindDef[starts-with(defName,"Empire_") or starts-with(defName,"VFEE_Empire_")][not(apparelDisallowTags)]</xpath>
+      <value>
+        <apparelDisallowTags>
+          <li>Whitespring_CivilianCorset</li>
+        </apparelDisallowTags>
+      </value>
+    </match>
+  </Operation>
+</Patch>

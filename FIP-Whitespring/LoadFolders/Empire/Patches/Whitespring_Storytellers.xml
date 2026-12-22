@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Whitespring.PatchOperationIfImmersiveStorytellers">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/StorytellerDef[defName="VFEE_AriadneArchduchess"]</xpath>
+        <match Class="PatchOperationConditional">
+          <xpath>Defs/StorytellerDef[defName="VFEE_AriadneArchduchess"]/listVisible</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/StorytellerDef[defName="VFEE_AriadneArchduchess"]/listVisible</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/StorytellerDef[defName="VFEE_AriadneArchduchess"]</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </nomatch>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/StorytellerDef[defName="VFED_Damocles"]</xpath>
+        <match Class="PatchOperationConditional">
+          <xpath>Defs/StorytellerDef[defName="VFED_Damocles"]/listVisible</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/StorytellerDef[defName="VFED_Damocles"]/listVisible</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/StorytellerDef[defName="VFED_Damocles"]</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </nomatch>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

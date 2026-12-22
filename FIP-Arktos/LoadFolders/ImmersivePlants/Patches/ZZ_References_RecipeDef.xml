@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/RecipeDef[defName='VCE_Make_ChemfuelFromCanola']/ingredients/li/filter/thingDefs/li[text()='VCE_RawCanola']</xpath>
+        <value>
+          <li>FCP_Raw_Maize</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/RecipeDef[defName='VCE_Make_ChemfuelFromCanola']/fixedIngredientFilter/thingDefs/li[text()='VCE_RawCanola']</xpath>
+        <value>
+          <li>FCP_Raw_Maize</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

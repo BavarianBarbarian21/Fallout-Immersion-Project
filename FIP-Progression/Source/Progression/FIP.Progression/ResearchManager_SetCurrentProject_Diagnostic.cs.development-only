@@ -1,0 +1,17 @@
+using HarmonyLib;
+using RimWorld;
+using Verse;
+
+namespace FIP.Progression;
+
+[HarmonyPatch(typeof(ResearchManager), "SetCurrentProject")]
+public static class ResearchManager_SetCurrentProject_Diagnostic
+{
+	public static void Postfix(ResearchManager __instance, ResearchProjectDef proj)
+	{
+		if (Prefs.DevMode && Current.ProgramState == ProgramState.Playing)
+		{
+			Log.Message(string.Format("[FIP-Progression] SetCurrentProject({0}) baseCost={1} -> currentProj={2}", proj?.defName ?? "null", proj?.baseCost, __instance.currentProj?.defName ?? "null"));
+		}
+	}
+}

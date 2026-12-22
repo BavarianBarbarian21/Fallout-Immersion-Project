@@ -1,0 +1,141 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <FactionDef ParentName="FactionBase">
+    <pawnSingular>settler</pawnSingular>
+    <pawnsPlural>settlers</pawnsPlural>
+    <categoryTag>Outlander</categoryTag>
+    <factionIconPath>World_Icon/FCP_Wasteland_Settlers_World_Icon</factionIconPath>
+    <allowedCultures>
+      <li>FCP_Culture_Wastelander</li>
+    </allowedCultures>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>FCP_Backstory_Wastelander</li>
+          <li>FCP_Backstory_Wastelander_Child</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <allowedArrivalTemperatureRange>-40~45</allowedArrivalTemperatureRange>
+    <maxPawnCostPerTotalPointsCurve>
+      <points>
+        <li>(0,35)</li>
+        <li>(70, 50)</li>
+        <li>(700, 100)</li>
+        <li>(1300, 150)</li>
+        <li>(100000, 10000)</li>
+      </points>
+    </maxPawnCostPerTotalPointsCurve>
+    <settlementTexturePath>World/WorldObjects/DefaultSettlement</settlementTexturePath>
+    <defName>FIPNV_NewVegas</defName>
+    <label>New Vegas</label>
+    <fixedName>New Vegas</fixedName>
+    <description>Mr. House rules New Vegas from the Lucky 38. Securitrons protect the Strip and its adjoining Freeside and Westside districts.</description>
+    <techLevel>Industrial</techLevel>
+    <leaderTitle>chief executive</leaderTitle>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+    <settlementGenerationWeight>0.15</settlementGenerationWeight>
+    <canSiege>false</canSiege>
+    <canStageAttacks>false</canStageAttacks>
+    <permanentEnemy>false</permanentEnemy>
+    <settlementNameMaker>FCP_Namer_Settlement_Wastelanders</settlementNameMaker>
+    <fixedLeaderKinds>
+      <li>FCP_Pawnkind_Wasteland_Settler_Mayor</li>
+    </fixedLeaderKinds>
+    <pawnGroupMakers>
+      <li>
+        <kindDef>Combat</kindDef>
+        <options>
+          <RobCo_SecuritronMkI>8</RobCo_SecuritronMkI>
+          <RobCo_SecuritronMkII>2</RobCo_SecuritronMkII>
+        </options>
+      </li>
+      <li>
+        <kindDef>Peaceful</kindDef>
+        <options>
+          <FCP_Pawnkind_Wastelander_Citizen>10</FCP_Pawnkind_Wastelander_Citizen>
+        </options>
+      </li>
+      <li>
+        <kindDef>Settlement</kindDef>
+        <options>
+          <FCP_Pawnkind_Wastelander_Citizen>15</FCP_Pawnkind_Wastelander_Citizen>
+          <RobCo_SecuritronMkI>6</RobCo_SecuritronMkI>
+          <RobCo_SecuritronMkII>2</RobCo_SecuritronMkII>
+        </options>
+      </li>
+    </pawnGroupMakers>
+    <baseTraderKinds Inherit="False" />
+    <raidsForbidden>true</raidsForbidden>
+    <canRequestTraders>false</canRequestTraders>
+    <modExtensions>
+      <li Class="FCP.Factions.FactionExtension_SettlementControl">
+        <maxSettlements>1</maxSettlements>
+        <preferredHilliness>
+          <li>Flat</li>
+          <li>SmallHills</li>
+        </preferredHilliness>
+        <allowedBiomes>
+          <li>TemperateForest</li>
+          <li>Desert</li>
+          <li>AridShrubland</li>
+          <li>BorealForest</li>
+          <li>TemperateSwamp</li>
+          <li>TropicalRainforest</li>
+          <li>TropicalSwamp</li>
+        </allowedBiomes>
+        <namedSettlements>
+          <li>
+            <name>New Vegas</name>
+            <prefab>FIPNV_City</prefab>
+            <forcedMapSize>(250, 1, 250)</forcedMapSize>
+            <guaranteedPawnKinds>
+              <RobCo_SecuritronMkI>6</RobCo_SecuritronMkI>
+              <RobCo_SecuritronMkII>2</RobCo_SecuritronMkII>
+              <FCP_Pawnkind_Wastelander_Citizen>12</FCP_Pawnkind_Wastelander_Citizen>
+            </guaranteedPawnKinds>
+            <guaranteedCharacters>
+              <li>FIPNV_Character_Mick</li>
+              <li>FIPNV_Character_Ralph</li>
+              <li>FIPNV_Character_Gloria</li>
+              <li>FIPNV_Character_Wrangler</li>
+              <li>FIPNV_Character_JeanBaptiste</li>
+            </guaranteedCharacters>
+            <traders>
+              <li>
+                <traderName>Mick’s</traderName>
+                <traderKind>FIPNV_Trader_Mick</traderKind>
+              </li>
+              <li>
+                <traderName>Ralph’s</traderName>
+                <traderKind>FIPNV_Trader_Ralph</traderKind>
+              </li>
+              <li>
+                <traderName>Silver Rush</traderName>
+                <traderKind>FIPNV_Trader_Gloria</traderKind>
+              </li>
+              <li>
+                <traderName>Gun Runners</traderName>
+                <traderKind>FIPNV_Trader_GunRunners</traderKind>
+              </li>
+              <li>
+                <traderName>Westside Co-op</traderName>
+                <traderKind>FIPNV_Trader_Coop</traderKind>
+              </li>
+              <li>
+                <traderName>Atomic Wrangler</traderName>
+                <traderKind>FIPNV_Trader_Wrangler</traderKind>
+              </li>
+              <li>
+                <traderName>New Vegas Clinic</traderName>
+                <traderKind>FIPNV_Trader_Clinic</traderKind>
+              </li>
+            </traders>
+          </li>
+        </namedSettlements>
+      </li>
+    </modExtensions>
+  </FactionDef>
+</Defs>

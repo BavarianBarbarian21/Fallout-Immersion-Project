@@ -1,0 +1,25 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Hubris.PatchOperationIfImmersiveStorytellers">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/StorytellerDef[defName="VPE_Basilicus"]</xpath>
+        <match Class="PatchOperationConditional">
+          <xpath>Defs/StorytellerDef[defName="VPE_Basilicus"]/listVisible</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/StorytellerDef[defName="VPE_Basilicus"]/listVisible</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/StorytellerDef[defName="VPE_Basilicus"]</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </nomatch>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

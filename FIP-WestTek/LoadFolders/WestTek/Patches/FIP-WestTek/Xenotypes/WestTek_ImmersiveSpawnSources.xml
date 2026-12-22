@@ -1,0 +1,481 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='Genie']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Genie']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Genie']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='Hussar']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Hussar']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Hussar']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='Neanderthal']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Neanderthal']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Neanderthal']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='Pigskin']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Pigskin']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Pigskin']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='Impid']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Impid']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Impid']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='Waster']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Waster']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Waster']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='Yttakin']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Yttakin']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Yttakin']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='Highmate']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Highmate']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Highmate']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='Starjack']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Starjack']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='Starjack']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='VRE_Ekkimian']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='VRE_Ekkimian']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='VRE_Ekkimian']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/XenotypeDef[defName='VRE_Bruxa']</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='VRE_Bruxa']/factionlessGenerationWeight</xpath>
+        </li>
+        <li Class="FIP.WestTek.PatchOperationAddUnlessRestoreXenotypes">
+          <success>Always</success>
+          <xpath>/Defs/XenotypeDef[defName='VRE_Bruxa']</xpath>
+          <value>
+            <factionlessGenerationWeight>0</factionlessGenerationWeight>
+          </value>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[@Name='OutlanderFactionBase']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[@Name='OutlanderFactionBase']//xenotypeChances/Genie</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[@Name='OutlanderFactionBase']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[@Name='OutlanderFactionBase']//xenotypeChances/Starjack</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Pirate']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Pirate']//xenotypeChances/Waster</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Pirate']//xenotypeChances/Pigskin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Pirate']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Pirate']//xenotypeChances/Impid</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Pirate']//xenotypeChances/Genie</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Pirate']//xenotypeChances/Yttakin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Pirate']//xenotypeChances/Starjack</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[defName='Town_Trader']//xenotypeChances/Highmate</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='SpaceRefugeeBase']//xenotypeChances/Highmate</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[defName='Slave']//xenotypeChances/Highmate</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='RefugeeBase']//xenotypeChances/Highmate</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Beggars']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Beggars']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Beggars']//xenotypeChances/Pigskin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Beggars']//xenotypeChances/Yttakin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Beggars']//xenotypeChances/Genie</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Beggars']//xenotypeChances/Highmate</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='Beggars']//xenotypeChances/Starjack</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='TribeRoughNeanderthal']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='PirateYttakin']//xenotypeChances/Yttakin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='TribeSavageImpid']//xenotypeChances/Impid</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='OutlanderRoughPig']//xenotypeChances/Pigskin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='PirateWaster']//xenotypeChances/Waster</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='PirateWaster']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='PirateWaster']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='PirateWaster']//xenotypeChances/Genie</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='PirateWaster']//xenotypeChances/Pigskin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='PirateWaster']//xenotypeChances/Yttakin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='PirateWaster']//xenotypeChances/Impid</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='PirateWaster']//xenotypeChances/Starjack</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='HoraxianBase']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='HoraxianBase']//xenotypeChances/Genie</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='HoraxianBase']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='MutantBase']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='MutantBase']//xenotypeChances/Waster</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='MutantBase']//xenotypeChances/Pigskin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='MutantBase']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='MutantBase']//xenotypeChances/Impid</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='MutantBase']//xenotypeChances/Genie</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='MutantBase']//xenotypeChances/Yttakin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='MutantBase']//xenotypeChances/Starjack</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[defName='TradersGuild_Heavy']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[@Name='TradersGuildEliteBase']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[@Name='VFEM2_VikingBase']//xenotypeChances/Yttakin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[@Name='VFEM2_VikingBase']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[@Name='VFEM2_MedievalFactionBase']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[@Name='VFEM2_MedievalFactionBase']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='VFEM2_MerchantGuild']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='VFEM2_MerchantGuild']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerCivil']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerCivil']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerCivil']//xenotypeChances/Impid</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerCivil']//xenotypeChances/Pigskin</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerRough']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerRough']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerRough']//xenotypeChances/Impid</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerSavage']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerSavage']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='SettlerSavage']//xenotypeChances/Impid</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='VFEE_Deserters']//xenotypeChances/Hussar</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/FactionDef[defName='VFEE_Deserters']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[defName='AncientSoldierBoss']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[defName='AncientMallGuards']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[defName='AncientSlaughter']//xenotypeChances/Neanderthal</xpath>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+    <success>Always</success>
+    <xpath>/Defs/PawnKindDef[defName='AncientSlaughter']//xenotypeChances/Hussar</xpath>
+  </Operation>
+</Patch>

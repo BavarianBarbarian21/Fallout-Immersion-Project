@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>/Defs/DesignationCategoryDef[defName='Zone']/specialDesignatorClasses/li[text()='VanillaPlantsExpandedMorePlants.Designator_SandyGrowingZone']</xpath>
+      </li>
+      <li Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>/Defs/DesignationCategoryDef[defName='Zone']/specialDesignatorClasses/li[text()='VanillaPlantsExpandedMorePlants.Designator_AquaticGrowingZone']</xpath>
+      </li>
+      <li Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>/Defs/DesignationCategoryDef[defName='Ferny_Farming']/specialDesignatorClasses/li[text()='VanillaPlantsExpandedMorePlants.Designator_SandyGrowingZone']</xpath>
+      </li>
+      <li Class="PatchOperationRemove">
+        <success>Always</success>
+        <xpath>/Defs/DesignationCategoryDef[defName='Ferny_Farming']/specialDesignatorClasses/li[text()='VanillaPlantsExpandedMorePlants.Designator_AquaticGrowingZone']</xpath>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

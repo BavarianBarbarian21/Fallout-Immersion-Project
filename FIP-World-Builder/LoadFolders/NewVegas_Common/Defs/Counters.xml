@@ -1,0 +1,113 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <ThingDef Name="FIPNV_CounterBase" ParentName="BuildingBase" Abstract="True">
+    <thingClass>Building</thingClass>
+    <label>shop counter</label>
+    <category>Building</category>
+    <altitudeLayer>Building</altitudeLayer>
+    <passability>PassThroughOnly</passability>
+    <useHitPoints>true</useHitPoints>
+    <selectable>true</selectable>
+    <size>(1,2)</size>
+    <graphicData>
+      <texPath>Things/Building/Furniture/Table1x2</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <drawSize>(3,4)</drawSize>
+    </graphicData>
+    <statBases>
+      <MaxHitPoints>200</MaxHitPoints>
+      <Mass>20</Mass>
+      <Flammability>0.5</Flammability>
+    </statBases>
+    <hasInteractionCell>true</hasInteractionCell>
+    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
+  </ThingDef>
+  <ThingDef ParentName="FIPNV_CounterBase">
+    <defName>FIPNV_Counter_Mick</defName>
+    <label>Mick’s</label>
+    <description>Trade with Mick’s. The stock is shared with this settlement’s world-map shop.</description>
+    <comps>
+      <li Class="NewVegas.CompProperties_Shop">
+        <trader>FIPNV_Trader_Mick</trader>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FIPNV_CounterBase">
+    <defName>FIPNV_Counter_Ralph</defName>
+    <label>Ralph’s</label>
+    <description>Trade with Ralph’s. The stock is shared with this settlement’s world-map shop.</description>
+    <comps>
+      <li Class="NewVegas.CompProperties_Shop">
+        <trader>FIPNV_Trader_Ralph</trader>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FIPNV_CounterBase">
+    <defName>FIPNV_Counter_Gloria</defName>
+    <label>Silver Rush</label>
+    <description>Trade with Silver Rush. The stock is shared with this settlement’s world-map shop.</description>
+    <comps>
+      <li Class="NewVegas.CompProperties_Shop">
+        <trader>FIPNV_Trader_Gloria</trader>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FIPNV_CounterBase">
+    <defName>FIPNV_Counter_GunRunners</defName>
+    <label>Gun Runners</label>
+    <description>Trade with Gun Runners. The stock is shared with this settlement’s world-map shop.</description>
+    <comps>
+      <li Class="NewVegas.CompProperties_Shop">
+        <trader>FIPNV_Trader_GunRunners</trader>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FIPNV_CounterBase">
+    <defName>FIPNV_Counter_Coop</defName>
+    <label>Westside Co-op</label>
+    <description>Trade with Westside Co-op. The stock is shared with this settlement’s world-map shop.</description>
+    <comps>
+      <li Class="NewVegas.CompProperties_Shop">
+        <trader>FIPNV_Trader_Coop</trader>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FIPNV_CounterBase">
+    <defName>FIPNV_Counter_Wrangler</defName>
+    <label>Atomic Wrangler</label>
+    <description>Trade with Atomic Wrangler. The stock is shared with this settlement’s world-map shop.</description>
+    <comps>
+      <li Class="NewVegas.CompProperties_Shop">
+        <trader>FIPNV_Trader_Wrangler</trader>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FIPNV_CounterBase">
+    <defName>FIPNV_Counter_Clinic</defName>
+    <label>New Vegas Clinic</label>
+    <description>Trade with New Vegas Clinic. The stock is shared with this settlement’s world-map shop.</description>
+    <comps>
+      <li Class="NewVegas.CompProperties_Shop">
+        <trader>FIPNV_Trader_Clinic</trader>
+      </li>
+    </comps>
+  </ThingDef>
+  <ThingDef ParentName="FIPNV_CounterBase">
+    <defName>FIPNV_HouseTerminal</defName>
+    <label>Lucky 38 — Mr. House</label>
+    <description>Mr. House monitors New Vegas from the Lucky 38. This terminal provides access to his public dossier.</description>
+    <graphicData>
+      <texPath>Things/Building/Production/FCP_Terminals/FCP_Table_Mounted_Terminal/FCP_Clean_Terminal_Table_Off</texPath>
+      <graphicClass>Graphic_Multi</graphicClass>
+      <damageData>
+        <cornerTL>Damage/Corner</cornerTL>
+        <cornerTR>Damage/Corner</cornerTR>
+        <cornerBL>Damage/Corner</cornerBL>
+        <cornerBR>Damage/Corner</cornerBR>
+      </damageData>
+    </graphicData>
+    <comps>
+      <li Class="NewVegas.CompProperties_HouseTerminal" />
+    </comps>
+  </ThingDef>
+</Defs>

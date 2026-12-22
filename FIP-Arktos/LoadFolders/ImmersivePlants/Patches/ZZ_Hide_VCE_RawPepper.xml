@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VCE_RawPepper']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/tradeability</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/tradeability</xpath>
+                <value>
+                  <tradeability>None</tradeability>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']</xpath>
+                <value>
+                  <tradeability>None</tradeability>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/generateAllowChance</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/generateAllowChance</xpath>
+                <value>
+                  <generateAllowChance>0</generateAllowChance>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']</xpath>
+                <value>
+                  <generateAllowChance>0</generateAllowChance>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/generateCommonality</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/generateCommonality</xpath>
+                <value>
+                  <generateCommonality>0</generateCommonality>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']</xpath>
+                <value>
+                  <generateCommonality>0</generateCommonality>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/thingSetMakerTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/thingSetMakerTags</xpath>
+                <value>
+                  <thingSetMakerTags Inherit="False"/>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']</xpath>
+                <value>
+                  <thingSetMakerTags Inherit="False"/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/tradeTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/tradeTags</xpath>
+                <value>
+                  <tradeTags Inherit="False"/>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']</xpath>
+                <value>
+                  <tradeTags Inherit="False"/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/thingCategories</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']/thingCategories</xpath>
+                <value>
+                  <thingCategories Inherit="False"/>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VCE_RawPepper']</xpath>
+                <value>
+                  <thingCategories Inherit="False"/>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

@@ -1,0 +1,92 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_RedDesertPlants']/plantKinds/li[text()='VEE_Plant_HoodiaCactus']</xpath>
+        <value>
+          <li>Plant_SaguaroCactus</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_RedDesertPlants']/modExtensions/li[@Class='VEF.Maps.TileMutatorExtension']/plantDefsWithCommonality/li/plantDef[text()='VEE_Plant_HoodiaCactus']</xpath>
+        <value>
+          <plantDef>Plant_SaguaroCactus</plantDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_VolcanicSandDesertFlora']/plantKinds/li[text()='VEE_Plant_HoodiaCactus']</xpath>
+        <value>
+          <li>Plant_SaguaroCactus</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_VolcanicSandDesertFlora']/plantKinds/li[text()='Plant_Agave']</xpath>
+        <value>
+          <li>FCP_Plant_Nevada_Agave</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_VolcanicSandDesertFlora']/modExtensions/li[@Class='VEF.Maps.TileMutatorExtension']/plantDefsWithCommonality/li/plantDef[text()='VEE_Plant_HoodiaCactus']</xpath>
+        <value>
+          <plantDef>Plant_SaguaroCactus</plantDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_FirewoodTrees']/plantKinds/li[text()='Plant_Agave']</xpath>
+        <value>
+          <li>FCP_Plant_Nevada_Agave</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_FirewoodTrees']/plantKinds/li[text()='Plant_Berry']</xpath>
+        <value>
+          <li>FCP_Plant_Tarberry</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_WildWheat']/plantKinds/li[text()='VCE_Wheat']</xpath>
+        <value>
+          <li>FCP_Plant_Razorgrain</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_WildCereals']/modExtensions/li[@Class='VEF.Maps.TileMutatorExtension']/plantDefsWithCommonality/li/plantDef[text()='VCE_Buckwheat']</xpath>
+        <value>
+          <plantDef>FCP_Plant_Razorgrain</plantDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_WildCereals']/modExtensions/li[@Class='VEF.Maps.TileMutatorExtension']/plantDefsWithCommonality/li/plantDef[text()='VCE_Barley']</xpath>
+        <value>
+          <plantDef>FCP_Plant_Razorgrain</plantDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_WildCereals']/modExtensions/li[@Class='VEF.Maps.TileMutatorExtension']/plantDefsWithCommonality/li/plantDef[text()='VCE_Sorghum']</xpath>
+        <value>
+          <plantDef>FCP_Plant_Razorgrain</plantDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/TileMutatorDef[defName='VEE_WildCereals']/modExtensions/li[@Class='VEF.Maps.TileMutatorExtension']/plantDefsWithCommonality/li/plantDef[text()='VCE_Oats']</xpath>
+        <value>
+          <plantDef>FCP_Plant_Razorgrain</plantDef>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

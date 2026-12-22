@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Defs>
-
   <TraitDef>
     <defName>WestTek_NightkinSchizophrenia</defName>
     <description>Violent hallucinations and dissociation associated with advanced Nightkin instability.</description>
@@ -16,7 +15,6 @@
       </li>
     </degreeDatas>
   </TraitDef>
-
   <AbilityDef>
     <defName>WestTek_NightkinInvisibility</defName>
     <label>nightkin invisibility</label>
@@ -52,7 +50,6 @@
       </li>
     </comps>
   </AbilityDef>
-
   <GeneDef ParentName="WestTek_Gene_Base">
     <defName>WestTek_Gene_Nightkin</defName>
     <label>nightkin stealth field</label>
@@ -77,6 +74,15 @@
       <MeleeHitChance>0.05</MeleeHitChance>
     </statOffsets>
     <biostatMet>2</biostatMet>
+    <exclusionTags Inherit="False">
+      <li>WestTek_NightkinState</li>
+    </exclusionTags>
+    <randomBrightnessFactor>0</randomBrightnessFactor>
+    <modExtensions>
+      <li Class="FIP.WestTek.WestTekBodyAppearanceExtension">
+        <useSkinColorOverride>true</useSkinColorOverride>
+        <colorPriority>100</colorPriority>
+      </li>
+    </modExtensions>
   </GeneDef>
-
 </Defs>

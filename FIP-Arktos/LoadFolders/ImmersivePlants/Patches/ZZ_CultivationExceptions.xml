@@ -1,0 +1,114 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VBE_Plant_Coffee']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VBE_Plant_Coffee']/plant/sowTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='VBE_Plant_Coffee']/plant/sowTags</xpath>
+                <value>
+                  <sowTags Inherit="False">
+                    <li>Ground</li>
+                    <li>Hydroponic</li>
+                  </sowTags>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VBE_Plant_Coffee']/plant</xpath>
+                <value>
+                  <sowTags Inherit="False">
+                    <li>Ground</li>
+                    <li>Hydroponic</li>
+                  </sowTags>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VBE_Plant_Tea']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VBE_Plant_Tea']/plant/sowTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='VBE_Plant_Tea']/plant/sowTags</xpath>
+                <value>
+                  <sowTags Inherit="False">
+                    <li>Ground</li>
+                    <li>Hydroponic</li>
+                  </sowTags>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VBE_Plant_Tea']/plant</xpath>
+                <value>
+                  <sowTags Inherit="False">
+                    <li>Ground</li>
+                    <li>Hydroponic</li>
+                  </sowTags>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VCE_Sugarcane']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VCE_Sugarcane']/plant/sowTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='VCE_Sugarcane']/plant/sowTags</xpath>
+                <value>
+                  <sowTags Inherit="False">
+                    <li>Ground</li>
+                    <li>Hydroponic</li>
+                  </sowTags>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VCE_Sugarcane']/plant</xpath>
+                <value>
+                  <sowTags Inherit="False">
+                    <li>Ground</li>
+                    <li>Hydroponic</li>
+                  </sowTags>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingCategoryDef[defName='VCE_Fruit']</xpath>
+        <match Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName='FCP_Raw_Melon']/thingCategories</xpath>
+          <match Class="PatchOperationAdd">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName='FCP_Raw_Melon']/thingCategories[not(li='VCE_Fruit')]</xpath>
+            <value>
+              <li>VCE_Fruit</li>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <success>Always</success>
+            <xpath>/Defs/ThingDef[defName='FCP_Raw_Melon']</xpath>
+            <value>
+              <thingCategories>
+                <li>VCE_Fruit</li>
+              </thingCategories>
+            </value>
+          </nomatch>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

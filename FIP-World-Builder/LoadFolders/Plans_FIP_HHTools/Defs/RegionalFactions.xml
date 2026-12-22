@@ -1,0 +1,97 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <FactionDef ParentName="HHTools_Settler_Democratic">
+    <defName>FIPWB_UnityOfAustin</defName>
+    <label>Unity of Austin</label>
+    <description>Unity of Austin is a democratic federation of super mutants based in Austin and nearby communities. Its elected leadership maintains trade and mutual defence.</description>
+    <xenotypeSet MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">
+      <xenotypeChances>
+        <WestTek_Xenotype_SuperMutantSecond MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">0.75</WestTek_Xenotype_SuperMutantSecond>
+        <WestTek_Xenotype_SuperMutantFirst MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">0.25</WestTek_Xenotype_SuperMutantFirst>
+      </xenotypeChances>
+    </xenotypeSet>
+    <factionIconPath>FIP-H&amp;HTools/HHTools_Mutant</factionIconPath>
+    <fixedName>Unity of Austin</fixedName>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+  </FactionDef>
+  <FactionDef ParentName="HHTools_Settler_Despotic">
+    <defName>FIPWB_NewMariposa</defName>
+    <label>Children of the Cathedral Remnants</label>
+    <description>Surviving Cathedral super mutants hold scattered strongholds in the Central Valley and at Broken Hills.</description>
+    <xenotypeSet MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">
+      <xenotypeChances>
+        <WestTek_Xenotype_SuperMutantSecond MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">0.75</WestTek_Xenotype_SuperMutantSecond>
+        <WestTek_Xenotype_SuperMutantFirst MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">0.25</WestTek_Xenotype_SuperMutantFirst>
+      </xenotypeChances>
+    </xenotypeSet>
+    <factionIconPath>FIP-H&amp;HTools/HHTools_Mutant</factionIconPath>
+    <fixedName>Children of the Cathedral Remnants</fixedName>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+  </FactionDef>
+  <FactionDef ParentName="HHTools_Raider">
+    <defName>FIPWB_MasterRemnants</defName>
+    <label>Master Remnants</label>
+    <description>Scattered remnants of the Master, these mutant raider bands occupy isolated camps across the wastes and prey on caravans and settlements.</description>
+    <xenotypeSet MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">
+      <xenotypeChances>
+        <WestTek_Xenotype_SuperMutantSecond MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">0.75</WestTek_Xenotype_SuperMutantSecond>
+        <WestTek_Xenotype_SuperMutantFirst MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">0.25</WestTek_Xenotype_SuperMutantFirst>
+      </xenotypeChances>
+    </xenotypeSet>
+    <factionIconPath>FIP-H&amp;HTools/HHTools_Mutant</factionIconPath>
+    <fixedName>Master Remnants</fixedName>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+  </FactionDef>
+  <FactionDef ParentName="HHTools_FalloutTribalClan">
+    <defName>FIPWB_SlanterTribe</defName>
+    <label>S’Lanter Tribe</label>
+    <description>An independent S’Lanter tribe living near Vault City, with small clan settlements away from the busiest trade routes.</description>
+    <xenotypeSet MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">
+      <xenotypeChances>
+        <WestTek_Xenotype_SLanter MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">1</WestTek_Xenotype_SLanter>
+      </xenotypeChances>
+    </xenotypeSet>
+    <factionIconPath>FIP-H&amp;HTools/HHTools_Mutant</factionIconPath>
+    <fixedName>S’Lanter Tribe</fixedName>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+  </FactionDef>
+  <FactionDef ParentName="HHTools_FalloutTribalClan">
+    <defName>FIPWB_Oasis</defName>
+    <label>Oasis</label>
+    <description>Oasis is a secluded Numen community near Zion, sheltered in a surviving pocket of green country.</description>
+    <xenotypeSet MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">
+      <xenotypeChances>
+        <WestTek_Xenotype_Numen MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">1</WestTek_Xenotype_Numen>
+      </xenotypeChances>
+    </xenotypeSet>
+    <factionIconPath>FIP-H&amp;HTools/HHTools_Mutant</factionIconPath>
+    <fixedName>Oasis</fixedName>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+  </FactionDef>
+  <FactionDef ParentName="HHTools_Settler_Despotic">
+    <defName>FIPWB_NorthernMariposa</defName>
+    <label>New Mariposa</label>
+    <description>An autocratic super mutant faction spread across the Snake River and Boise region. Its strongholds are separated neighbours rather than a single dense territorial cluster.</description>
+    <xenotypeSet MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">
+      <xenotypeChances>
+        <WestTek_Xenotype_SuperMutantSecond MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">0.75</WestTek_Xenotype_SuperMutantSecond>
+        <WestTek_Xenotype_SuperMutantFirst MayRequireAnyOf="FIP.WestTek,FIP.WestTek.Test">0.25</WestTek_Xenotype_SuperMutantFirst>
+      </xenotypeChances>
+    </xenotypeSet>
+    <factionIconPath>FIP-H&amp;HTools/HHTools_Mutant</factionIconPath>
+    <fixedName>New Mariposa</fixedName>
+    <requiredCountAtGameStart>1</requiredCountAtGameStart>
+    <startingCountAtWorldCreation>1</startingCountAtWorldCreation>
+    <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
+  </FactionDef>
+</Defs>

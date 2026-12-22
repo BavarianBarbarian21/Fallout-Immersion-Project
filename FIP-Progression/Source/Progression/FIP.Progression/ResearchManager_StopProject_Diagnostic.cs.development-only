@@ -1,0 +1,17 @@
+using HarmonyLib;
+using RimWorld;
+using Verse;
+
+namespace FIP.Progression;
+
+[HarmonyPatch(typeof(ResearchManager), "StopProject")]
+public static class ResearchManager_StopProject_Diagnostic
+{
+	public static void Postfix(ResearchProjectDef proj)
+	{
+		if (Prefs.DevMode && Current.ProgramState == ProgramState.Playing)
+		{
+			Log.Message("[FIP-Progression] StopProject(" + (proj?.defName ?? "null") + ")");
+		}
+	}
+}

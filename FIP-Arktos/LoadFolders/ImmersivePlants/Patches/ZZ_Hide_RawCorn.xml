@@ -1,0 +1,105 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='RawCorn']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='RawCorn']/tradeability</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='RawCorn']/tradeability</xpath>
+                <value>
+                  <tradeability>None</tradeability>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='RawCorn']</xpath>
+                <value>
+                  <tradeability>None</tradeability>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='RawCorn']/generateAllowChance</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='RawCorn']/generateAllowChance</xpath>
+                <value>
+                  <generateAllowChance>0</generateAllowChance>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='RawCorn']</xpath>
+                <value>
+                  <generateAllowChance>0</generateAllowChance>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='RawCorn']/generateCommonality</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='RawCorn']/generateCommonality</xpath>
+                <value>
+                  <generateCommonality>0</generateCommonality>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='RawCorn']</xpath>
+                <value>
+                  <generateCommonality>0</generateCommonality>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='RawCorn']/thingSetMakerTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='RawCorn']/thingSetMakerTags</xpath>
+                <value>
+                  <thingSetMakerTags Inherit="False"/>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='RawCorn']</xpath>
+                <value>
+                  <thingSetMakerTags Inherit="False"/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='RawCorn']/tradeTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='RawCorn']/tradeTags</xpath>
+                <value>
+                  <tradeTags Inherit="False"/>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='RawCorn']</xpath>
+                <value>
+                  <tradeTags Inherit="False"/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='RawCorn']/thingCategories</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='RawCorn']/thingCategories</xpath>
+                <value>
+                  <thingCategories Inherit="False"/>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='RawCorn']</xpath>
+                <value>
+                  <thingCategories Inherit="False"/>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

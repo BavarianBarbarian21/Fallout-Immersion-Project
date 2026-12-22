@@ -1,6 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Patch>
-
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/*[defName="VFED_Apparel_BombPack"]/apparel/tags</xpath>
     <match Class="PatchOperationAdd">
@@ -31,7 +30,6 @@
       </nomatch>
     </nomatch>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/*[defName="VFED_Apparel_InvisibilityEngulfer"]/apparel/tags</xpath>
     <match Class="PatchOperationAdd">
@@ -62,17 +60,16 @@
       </nomatch>
     </nomatch>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/*[defName="VFED_Gun_ChargeCycler"]/weaponTags</xpath>
     <match Class="PatchOperationAdd">
       <xpath>/Defs/*[defName="VFED_Gun_ChargeCycler"]/weaponTags</xpath>
       <value>
-          <li>FIPW_Pool_CircleOfSteel</li>
-          <li>FIPW_Pool_Enclave</li>
-          <li>FIPW_Pool_VaultHighTech</li>
-          <li>FIPW_Role_Laser</li>
-          <li>FIPW_T4_Elite</li>
+        <li>FIPW_Pool_CircleOfSteel</li>
+        <li>FIPW_Pool_Enclave</li>
+        <li>FIPW_Pool_VaultHighTech</li>
+        <li>FIPW_Role_Laser</li>
+        <li>FIPW_T4_Elite</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
@@ -88,17 +85,16 @@
       </value>
     </nomatch>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/*[defName="VFED_Gun_Fletchling"]/weaponTags</xpath>
     <match Class="PatchOperationAdd">
       <xpath>/Defs/*[defName="VFED_Gun_Fletchling"]/weaponTags</xpath>
       <value>
-          <li>FIPW_Pool_CircleOfSteel</li>
-          <li>FIPW_Pool_Enclave</li>
-          <li>FIPW_Pool_VaultHighTech</li>
-          <li>FIPW_Role_Laser</li>
-          <li>FIPW_T4_Elite</li>
+        <li>FIPW_Pool_CircleOfSteel</li>
+        <li>FIPW_Pool_Enclave</li>
+        <li>FIPW_Pool_VaultHighTech</li>
+        <li>FIPW_Role_Laser</li>
+        <li>FIPW_T4_Elite</li>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
@@ -114,5 +110,4 @@
       </value>
     </nomatch>
   </Operation>
-
 </Patch>

@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>native</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='GR_Moleman']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='GR_Moleman']/race</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='GR_Moleman']</xpath>
+                <value>
+                  <race/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='GR_Moleman']/tradeTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='GR_Moleman']/tradeTags</xpath>
+                <value>
+                  <tradeTags Inherit="False">
+                    <li>FIP_ExcludedWildlife</li>
+                    <li>VEE_Exclude</li>
+                  </tradeTags>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='GR_Moleman']</xpath>
+                <value>
+                  <tradeTags Inherit="False">
+                    <li>FIP_ExcludedWildlife</li>
+                    <li>VEE_Exclude</li>
+                  </tradeTags>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='GR_Moleman']/race/neverIncludeInQuests</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='GR_Moleman']/race/neverIncludeInQuests</xpath>
+                <value>
+                  <neverIncludeInQuests>true</neverIncludeInQuests>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='GR_Moleman']/race</xpath>
+                <value>
+                  <neverIncludeInQuests>true</neverIncludeInQuests>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='GR_Moleman']/race/packAnimal</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='GR_Moleman']/race/packAnimal</xpath>
+                <value>
+                  <packAnimal>false</packAnimal>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='GR_Moleman']/race</xpath>
+                <value>
+                  <packAnimal>false</packAnimal>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/PawnKindDef[defName='GR_Moleman']</xpath>
+              <match Class="PatchOperationSequence">
+                <operations>
+                  <li Class="PatchOperationConditional">
+                    <xpath>/Defs/PawnKindDef[defName='GR_Moleman']/canArriveManhunter</xpath>
+                    <match Class="PatchOperationReplace">
+                      <xpath>/Defs/PawnKindDef[defName='GR_Moleman']/canArriveManhunter</xpath>
+                      <value>
+                        <canArriveManhunter>false</canArriveManhunter>
+                      </value>
+                    </match>
+                    <nomatch Class="PatchOperationAdd">
+                      <xpath>/Defs/PawnKindDef[defName='GR_Moleman']</xpath>
+                      <value>
+                        <canArriveManhunter>false</canArriveManhunter>
+                      </value>
+                    </nomatch>
+                  </li>
+                </operations>
+              </match>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/wildAnimals/GR_Moleman</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/coastalWildAnimals/GR_Moleman</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/pollutionWildAnimals/GR_Moleman</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/allowedPackAnimals/li[text()='GR_Moleman']</xpath>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='GR_Moleman']/race/petness</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='GR_Moleman']/race/petness</xpath>
+                <value>
+                  <petness>0</petness>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='GR_Moleman']/race</xpath>
+                <value>
+                  <petness>0</petness>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

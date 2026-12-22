@@ -1,0 +1,116 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[@Name="HHTools_Greenway_IdeoBase"]</xpath>
+    <value>
+      <allowedMemes>
+        <li>Greenway_Government_Democratic</li>
+        <li>Greenway_Government_Despotic</li>
+        <li>Greenway_Government_Raider</li>
+        <li>Greenway_Government_Tribal</li>
+        <li>Greenway_Religion_ChildrenOfAtom</li>
+        <li>Greenway_Religion_ChildrenOfTheCathedral</li>
+        <li>Greenway_Religion_ChildrenOfKrvibi</li>
+        <li>Greenway_Religion_Hubology</li>
+        <li>Greenway_Religion_FollowerOfTheApocalypse</li>
+        <li>Greenway_Religion_CanaaniteChurch</li>
+        <li>Greenway_Religion_AbbeyOfTheRoad</li>
+        <li>Greenway_Religion_OrderOfOurLadyOfTheWaters</li>
+        <li>Greenway_Religion_Syncretic</li>
+        <li>Greenway_Religion_Karma</li>
+        <li>Greenway_Religion_Native</li>
+        <li>Greenway_Religion_Shi</li>
+        <li>Greenway_WorkingCamps</li>
+        <li>Greenway_ViceCity</li>
+        <li>Greenway_IndenturedServitude</li>
+        <li>Greenway_MutantSlaves</li>
+        <li>Greenway_SecondClassMutants</li>
+        <li>Greenway_DesertRanger</li>
+        <li>Greenway_Railroad</li>
+        <li>Greenway_Greaser</li>
+        <li>Greenway_MutantCitizenship</li>
+        <li>Greenway_MutantMasters</li>
+        <li>Greenway_MutantPurge</li>
+        <li>Greenway_Utobitha</li>
+        <li>Greenway_FollowerSupport</li>
+        <li>Greenway_JetRoad</li>
+        <li>Greenway_EnclaveScientistsInExile</li>
+        <li>Greenway_BookBurning</li>
+        <li>Greenway_ChemTrade</li>
+        <li>Greenway_BrahminBarons</li>
+        <li>Greenway_PurityLaw</li>
+        <li>Greenway_CannibalistFamilies</li>
+        <li>Greenway_SurvivalistLifestyle</li>
+        <li>Greenway_CloudResidue</li>
+      </allowedMemes>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[@Name="HHTools_Settler_Democratic"]</xpath>
+    <value>
+      <requiredMemes>
+        <li>Greenway_Government_Democratic</li>
+      </requiredMemes>
+      <structureMemeWeights>
+        <Greenway_Religion_ChildrenOfAtom>1</Greenway_Religion_ChildrenOfAtom>
+        <Greenway_Religion_ChildrenOfTheCathedral>1</Greenway_Religion_ChildrenOfTheCathedral>
+        <Greenway_Religion_Hubology>2</Greenway_Religion_Hubology>
+        <Greenway_Religion_CanaaniteChurch>2</Greenway_Religion_CanaaniteChurch>
+        <Greenway_Religion_AbbeyOfTheRoad>4</Greenway_Religion_AbbeyOfTheRoad>
+        <Greenway_Religion_OrderOfOurLadyOfTheWaters>4</Greenway_Religion_OrderOfOurLadyOfTheWaters>
+        <Greenway_Religion_FollowerOfTheApocalypse>4</Greenway_Religion_FollowerOfTheApocalypse>
+        <Greenway_Religion_Karma>1</Greenway_Religion_Karma>
+        <Greenway_Religion_Shi>1</Greenway_Religion_Shi>
+      </structureMemeWeights>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[@Name="HHTools_Settler_Despotic"]</xpath>
+    <value>
+      <requiredMemes Inherit="False">
+        <li>Greenway_Government_Despotic</li>
+      </requiredMemes>
+      <structureMemeWeights>
+        <Greenway_Religion_ChildrenOfAtom>4</Greenway_Religion_ChildrenOfAtom>
+        <Greenway_Religion_ChildrenOfTheCathedral>3</Greenway_Religion_ChildrenOfTheCathedral>
+        <Greenway_Religion_Hubology>3</Greenway_Religion_Hubology>
+        <Greenway_Religion_CanaaniteChurch>1</Greenway_Religion_CanaaniteChurch>
+        <Greenway_Religion_AbbeyOfTheRoad>1</Greenway_Religion_AbbeyOfTheRoad>
+        <Greenway_Religion_OrderOfOurLadyOfTheWaters>1</Greenway_Religion_OrderOfOurLadyOfTheWaters>
+        <Greenway_Religion_Karma>1</Greenway_Religion_Karma>
+        <Greenway_Religion_Shi>3</Greenway_Religion_Shi>
+      </structureMemeWeights>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[@Name="HHTools_Raider"]</xpath>
+    <value>
+      <requiredMemes Inherit="False">
+        <li>Greenway_Government_Raider</li>
+      </requiredMemes>
+      <structureMemeWeights>
+        <Greenway_Religion_ChildrenOfAtom>4</Greenway_Religion_ChildrenOfAtom>
+        <Greenway_Religion_ChildrenOfTheCathedral>1</Greenway_Religion_ChildrenOfTheCathedral>
+        <Greenway_Religion_ChildrenOfKrvibi>1</Greenway_Religion_ChildrenOfKrvibi>
+        <Greenway_Religion_Hubology>2</Greenway_Religion_Hubology>
+        <Greenway_Religion_Syncretic>2</Greenway_Religion_Syncretic>
+        <Greenway_Religion_Shi>2</Greenway_Religion_Shi>
+      </structureMemeWeights>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[@Name="HHTools_FalloutTribalClan"]</xpath>
+    <value>
+      <requiredMemes>
+        <li>Greenway_Government_Tribal</li>
+      </requiredMemes>
+      <structureMemeWeights>
+        <Greenway_Religion_ChildrenOfAtom>1</Greenway_Religion_ChildrenOfAtom>
+        <Greenway_Religion_ChildrenOfKrvibi>2</Greenway_Religion_ChildrenOfKrvibi>
+        <Greenway_Religion_Syncretic>5</Greenway_Religion_Syncretic>
+        <Greenway_Religion_Karma>2</Greenway_Religion_Karma>
+        <Greenway_Religion_Native>5</Greenway_Religion_Native>
+      </structureMemeWeights>
+    </value>
+  </Operation>
+</Patch>

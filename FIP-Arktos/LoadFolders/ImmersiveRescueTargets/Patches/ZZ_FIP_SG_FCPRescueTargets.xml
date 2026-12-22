@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>native</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>Defs/QuestScriptDef[starts-with(defName,"FCP_Quest_PawnRescueAnimal") or @Name="FCP_Quest_PawnRescueAnimal_Base"]//pawnKindDef[text()="Hare"]</xpath>
+        <value>
+          <pawnKindDef>FCP_Animal_Rad_Rabbit</pawnKindDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>Defs/QuestScriptDef[starts-with(defName,"FCP_Quest_PawnRescueAnimal") or @Name="FCP_Quest_PawnRescueAnimal_Base"]//pawnKindDef[text()="Bear_Grizzly"]</xpath>
+        <value>
+          <pawnKindDef>FCP_Animal_Yao_Guai</pawnKindDef>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

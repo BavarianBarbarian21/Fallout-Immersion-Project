@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/InstructionDef[defName='AddBillSimpleMeal']/giveOnActivateDef[text()='RawPotatoes']</xpath>
+        <value>
+          <giveOnActivateDef>FCP_Raw_Tato</giveOnActivateDef>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

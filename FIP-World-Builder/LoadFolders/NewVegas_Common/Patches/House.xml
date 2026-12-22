@@ -1,0 +1,31 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FCP.Core.CharacterDef[defName="FCP_Character_Mr_House"]/faction</xpath>
+    <value>
+      <faction>FIPNV_NewVegas</faction>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FCP.Core.CharacterDef[defName="FCP_Character_Mr_House"]/roles</xpath>
+    <value>
+      <roles>
+        <li Class="FCP.Core.CharacterRole_FactionLeader">
+          <seniority>100</seniority>
+        </li>
+      </roles>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FCP.Core.CharacterDef[defName="FCP_Character_Mr_House"]/definitions/li[@Class="FCP.Core.CharacterStoryDefinition"]/age</xpath>
+    <value>
+      <age>60</age>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/FCP.Core.CharacterDef[defName="FCP_Character_Mr_House"]/definitions/li[@Class="FCP.Core.CharacterStoryDefinition"]</xpath>
+    <value>
+      <chronologicalAge>262</chronologicalAge>
+    </value>
+  </Operation>
+</Patch>

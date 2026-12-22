@@ -5,7 +5,7 @@
     <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/graphicData</xpath>
     <value>
       <graphicData>
-        <texPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherB</texPath>
+        <texPath>FIP-Greenway/Treefather/Greenway_TreefatherB</texPath>
         <graphicClass>Graphic_Single</graphicClass>
         <shadowData><volume>(0.21, 0.6, 0.21)</volume></shadowData>
       </graphicData>
@@ -13,24 +13,24 @@
   </Operation>
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/immatureGraphicPath</xpath>
-    <value><immatureGraphicPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherB</immatureGraphicPath></value>
+    <value><immatureGraphicPath>FIP-Greenway/Treefather/Greenway_TreefatherB</immatureGraphicPath></value>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/snowOverlayGraphicPath</xpath>
     <match Class="PatchOperationReplace">
       <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/snowOverlayGraphicPath</xpath>
-      <value><snowOverlayGraphicPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherB</snowOverlayGraphicPath></value>
+      <value><snowOverlayGraphicPath>FIP-Greenway/Treefather/Greenway_TreefatherB</snowOverlayGraphicPath></value>
     </match>
   </Operation>
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/immatureSnowOverlayGraphicPath</xpath>
     <match Class="PatchOperationReplace">
       <xpath>Defs/ThingDef[defName="Plant_TreeGauranlen"]/plant/immatureSnowOverlayGraphicPath</xpath>
-      <value><immatureSnowOverlayGraphicPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherB</immatureSnowOverlayGraphicPath></value>
+      <value><immatureSnowOverlayGraphicPath>FIP-Greenway/Treefather/Greenway_TreefatherB</immatureSnowOverlayGraphicPath></value>
     </match>
   </Operation>
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="ChoppedStump_Gauranlen"]/graphicData/texPath</xpath>
-    <value><texPath>FIP-Greenway/Tree/Treefather/Greenway_TreefatherC</texPath></value>
+    <value><texPath>FIP-Greenway/Treefather/Greenway_TreefatherC</texPath></value>
   </Operation>
 </Patch>

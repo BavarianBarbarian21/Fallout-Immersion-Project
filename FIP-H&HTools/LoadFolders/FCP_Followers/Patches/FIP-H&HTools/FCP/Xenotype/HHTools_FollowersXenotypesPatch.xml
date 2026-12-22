@@ -1,81 +1,39 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Patch>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/XenotypeDef[defName="FCP_Xenotype_Ghoul"]</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/FactionDef[defName="FCP_Faction_Followers"]/xenotypeSet</xpath>
-      <value>
-        <xenotypeSet>
-          <xenotypeChances>
-            <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.35</WestTek_Xenotype_TwoCalifornia>
-            <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_NatL>
-            <WestTek_Xenotype_NuevoTexico MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_NuevoTexico>
-            <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.05</Baseliner>
-            <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.05</WestTek_Xenotype_Atlantic>
-            <WestTek_Xenotype_Cascadia MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_Cascadia>
-            <FCP_Xenotype_Ghoul MayRequire="Rick.FCP.Ghouls">0.02</FCP_Xenotype_Ghoul>
-            <WestTek_Xenotype_SuperMutantFirst MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_SuperMutantFirst>
-            <WestTek_Xenotype_SuperMutantSecond MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_SuperMutantSecond>
-          </xenotypeChances>
-        </xenotypeSet>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationReplace">
-      <xpath>Defs/FactionDef[defName="FCP_Faction_Followers"]/xenotypeSet</xpath>
-      <value>
-        <xenotypeSet>
-          <xenotypeChances>
-            <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.35</WestTek_Xenotype_TwoCalifornia>
-            <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_NatL>
-            <WestTek_Xenotype_NuevoTexico MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_NuevoTexico>
-            <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.05</Baseliner>
-            <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.05</WestTek_Xenotype_Atlantic>
-            <WestTek_Xenotype_Cascadia MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_Cascadia>
-            <WestTek_Xenotype_Ghoul MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_Ghoul>
-            <WestTek_Xenotype_SuperMutantFirst MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_SuperMutantFirst>
-            <WestTek_Xenotype_SuperMutantSecond MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_SuperMutantSecond>
-          </xenotypeChances>
-        </xenotypeSet>
-      </value>
-    </nomatch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/FactionDef[defName="FCP_Faction_Followers"]/xenotypeSet</xpath>
+    <value>
+      <xenotypeSet>
+        <xenotypeChances>
+          <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.35</WestTek_Xenotype_TwoCalifornia>
+          <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_NatL>
+          <WestTek_Xenotype_NuevoTexico MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_NuevoTexico>
+          <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.05</Baseliner>
+          <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.05</WestTek_Xenotype_Atlantic>
+          <WestTek_Xenotype_Cascadia MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_Cascadia>
+          <FCP_Xenotype_Ghoul MayRequire="Rick.FCP.Ghouls">0.02</FCP_Xenotype_Ghoul>
+          <WestTek_Xenotype_SuperMutantFirst MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_SuperMutantFirst>
+          <WestTek_Xenotype_SuperMutantSecond MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_SuperMutantSecond>
+        </xenotypeChances>
+      </xenotypeSet>
+    </value>
   </Operation>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/XenotypeDef[defName="FCP_Xenotype_Ghoul"]</xpath>
-    <match Class="PatchOperationAdd">
-      <xpath>Defs/FactionDef[defName="FCP_Faction_Followers_Player"]</xpath>
-      <value>
-        <xenotypeSet>
-          <xenotypeChances>
-            <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.35</WestTek_Xenotype_TwoCalifornia>
-            <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_NatL>
-            <WestTek_Xenotype_NuevoTexico MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_NuevoTexico>
-            <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.05</Baseliner>
-            <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.05</WestTek_Xenotype_Atlantic>
-            <WestTek_Xenotype_Cascadia MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_Cascadia>
-            <FCP_Xenotype_Ghoul MayRequire="Rick.FCP.Ghouls">0.02</FCP_Xenotype_Ghoul>
-            <WestTek_Xenotype_SuperMutantFirst MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_SuperMutantFirst>
-            <WestTek_Xenotype_SuperMutantSecond MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_SuperMutantSecond>
-          </xenotypeChances>
-        </xenotypeSet>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationAdd">
-      <xpath>Defs/FactionDef[defName="FCP_Faction_Followers_Player"]</xpath>
-      <value>
-        <xenotypeSet>
-          <xenotypeChances>
-            <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.35</WestTek_Xenotype_TwoCalifornia>
-            <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_NatL>
-            <WestTek_Xenotype_NuevoTexico MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_NuevoTexico>
-            <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.05</Baseliner>
-            <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.05</WestTek_Xenotype_Atlantic>
-            <WestTek_Xenotype_Cascadia MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_Cascadia>
-            <WestTek_Xenotype_Ghoul MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_Ghoul>
-            <WestTek_Xenotype_SuperMutantFirst MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_SuperMutantFirst>
-            <WestTek_Xenotype_SuperMutantSecond MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_SuperMutantSecond>
-          </xenotypeChances>
-        </xenotypeSet>
-      </value>
-    </nomatch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/FactionDef[defName="FCP_Faction_Followers_Player"]</xpath>
+    <value>
+      <xenotypeSet>
+        <xenotypeChances>
+          <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.35</WestTek_Xenotype_TwoCalifornia>
+          <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.25</WestTek_Xenotype_NatL>
+          <WestTek_Xenotype_NuevoTexico MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_NuevoTexico>
+          <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.05</Baseliner>
+          <WestTek_Xenotype_Atlantic MayRequire="FIP.WestTek">0.05</WestTek_Xenotype_Atlantic>
+          <WestTek_Xenotype_Cascadia MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_Cascadia>
+          <FCP_Xenotype_Ghoul MayRequire="Rick.FCP.Ghouls">0.02</FCP_Xenotype_Ghoul>
+          <WestTek_Xenotype_SuperMutantFirst MayRequire="FIP.WestTek">0.02</WestTek_Xenotype_SuperMutantFirst>
+          <WestTek_Xenotype_SuperMutantSecond MayRequire="FIP.WestTek">0.03</WestTek_Xenotype_SuperMutantSecond>
+        </xenotypeChances>
+      </xenotypeSet>
+    </value>
   </Operation>
 </Patch>

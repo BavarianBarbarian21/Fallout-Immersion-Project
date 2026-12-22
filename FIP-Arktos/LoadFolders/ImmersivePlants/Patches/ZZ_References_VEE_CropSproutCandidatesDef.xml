@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/VEE.CropSproutCandidatesDef[defName='VEE_CropSproutCandidatesDef']/cropSproutCandidates/li[text()='Plant_Potato']</xpath>
+        <value>
+          <li>FCP_Plant_Tato</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/VEE.CropSproutCandidatesDef[defName='VEE_CropSproutCandidatesDef']/cropSproutCandidates/li[text()='Plant_Corn']</xpath>
+        <value>
+          <li>FCP_Plant_Maize</li>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

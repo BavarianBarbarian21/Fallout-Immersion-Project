@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- FCP_BaseGun already inherits this component from FCP_Gun_NoRecipe_Base.
+       A second instance writes /codedPawn twice and breaks native save loading. -->
+  <Operation Class="PatchOperationRemove">
+    <success>Always</success>
+    <xpath>Defs/ThingDef[@Name="FCP_BaseGun"]/comps/li[@Class="CompProperties_Biocodable"]</xpath>
+  </Operation>
+</Patch>

@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>native</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/QuestScriptDef[defName='OpportunitySite_AlphaThrumbo_Giver']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/QuestScriptDef[defName='OpportunitySite_AlphaThrumbo_Giver']/rootSelectionWeight</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/QuestScriptDef[defName='OpportunitySite_AlphaThrumbo_Giver']/rootSelectionWeight</xpath>
+                <value>
+                  <rootSelectionWeight>0</rootSelectionWeight>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/QuestScriptDef[defName='OpportunitySite_AlphaThrumbo_Giver']</xpath>
+                <value>
+                  <rootSelectionWeight>0</rootSelectionWeight>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/QuestScriptDef[defName='OpportunitySite_AlphaThrumbo_Giver']/randomlySelectable</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/QuestScriptDef[defName='OpportunitySite_AlphaThrumbo_Giver']/randomlySelectable</xpath>
+                <value>
+                  <randomlySelectable>false</randomlySelectable>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/QuestScriptDef[defName='OpportunitySite_AlphaThrumbo_Giver']</xpath>
+                <value>
+                  <randomlySelectable>false</randomlySelectable>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

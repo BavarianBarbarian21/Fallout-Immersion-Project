@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/AncientMarket_Libraray.CustomMapDataDef[defName='AM_Reserve']/thingDatas/li/def[text()='Plant_Berry']</xpath>
+        <value>
+          <def>FCP_Plant_Tarberry</def>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/AncientMarket_Libraray.CustomMapDataDef[defName='AM_Street_C']/thingDatas/li/def[text()='Plant_Berry']</xpath>
+        <value>
+          <def>FCP_Plant_Tarberry</def>
+        </value>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TraderKindDef[defName="FIPNV_Trader_Gloria"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_MultiDef">
+        <countRange>2~4</countRange>
+        <thingDefs>
+          <li>FCP_Gun_Laser_Pistol</li>
+          <li>FCP_Gun_Laser_Rifle</li>
+          <li>FCP_Gun_Plasma_Pistol</li>
+        </thingDefs>
+      </li>
+    </value>
+  </Operation>
+</Patch>

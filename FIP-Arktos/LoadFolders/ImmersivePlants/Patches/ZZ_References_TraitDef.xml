@@ -1,0 +1,38 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/TraitDef[defName='Undergrounder']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/TraitDef[defName='Undergrounder']/degreeDatas/li/possessions</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/TraitDef[defName='Undergrounder']/degreeDatas/li</xpath>
+                <value>
+                  <possessions/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName='Undergrounder']/degreeDatas/li/possessions/RawFungus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/TraitDef[defName='Undergrounder']/degreeDatas/li/possessions/FCP_Raw_Glowing_Mushroom</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/TraitDef[defName='Undergrounder']/degreeDatas/li/possessions</xpath>
+              <value>
+                <FCP_Raw_Glowing_Mushroom>30~60</FCP_Raw_Glowing_Mushroom>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

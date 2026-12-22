@@ -1,0 +1,16 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/MapGeneratorDef[defName="FCP_MapGen_Settlement_Prefab"]/genSteps</xpath>
+    <value>
+      <li>FIPNV_CityPrepare</li>
+      <li>FIPNV_CityFinish</li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/ThingDef[defName="HC_SlotMachineRed" or defName="HC_SlotMachineGreen" or defName="HC_SlotMachineBlue"]/comps</xpath>
+    <value>
+      <li Class="NewVegas.CompProperties_VisitorMachine" />
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,489 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Huron"]/label</xpath>
+    <value>
+      <label>Duchy of Franconia</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Huron"]/fixedName</xpath>
+    <value>
+      <fixedName>Duchy of Franconia</fixedName>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Cascadia_Tribal"]/label</xpath>
+    <value>
+      <label>Free Franks</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Cascadia_Tribal"]/fixedName</xpath>
+    <value>
+      <fixedName>Free Franks</fixedName>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_NuevoTexico_Raider"]/label</xpath>
+    <value>
+      <label>The Corpse</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_NuevoTexico_Raider"]/fixedName</xpath>
+    <value>
+      <fixedName>The Corpse</fixedName>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_NuevoTexico_Rough"]/label</xpath>
+    <value>
+      <label>Costa Cafeinada</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_NuevoTexico_Rough"]/fixedName</xpath>
+    <value>
+      <fixedName>Costa Cafeinada</fixedName>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_New_Order"]/label</xpath>
+    <value>
+      <label>Archdiocese of New Orleans</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_New_Order"]/fixedName</xpath>
+    <value>
+      <fixedName>Archdiocese of New Orleans</fixedName>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Piedmont"]/label</xpath>
+    <value>
+      <label>Atlas</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Piedmont"]/fixedName</xpath>
+    <value>
+      <fixedName>Atlas</fixedName>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Tidewater"]/label</xpath>
+    <value>
+      <label>Poachers</label>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Tidewater"]/fixedName</xpath>
+    <value>
+      <fixedName>Poachers</fixedName>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Huron"]/description</xpath>
+    <value>
+      <description>The Duchy of Franconia is a northern community centred on Franconia. Its settlements retain the tribal council structure of the original faction.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Cascadia_Tribal"]/description</xpath>
+    <value>
+      <description>The Free Franks are independent northern tribal communities along the river country, governed by clan councils.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_NuevoTexico_Raider"]/description</xpath>
+    <value>
+      <description>The Corpse are raiders based at The Corpse, in the ruins of Corpus Christi. Their camps control crossings along the Rio Grande.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_NuevoTexico_Rough"]/description</xpath>
+    <value>
+      <description>Costa Cafeinada is an autocratic community on the Mexican Pacific coast, governed by a central ruler.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_New_Order"]/description</xpath>
+    <value>
+      <description>The Archdiocese of New Orleans is an autocratic religious community centred on New Orleans and its surrounding bayous.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Piedmont"]/description</xpath>
+    <value>
+      <description>Atlas is an autocratic industrial community centred on Atlanta, with workshops and outposts in the surrounding countryside.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/FactionDef[defName="HHTools_Tidewater"]/description</xpath>
+    <value>
+      <description>The Poachers are tribal communities along the Atlantic coastal lowlands, surviving through hunting and trade.</description>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]/requiredCountAtGameStart</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]/requiredCountAtGameStart</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]/startingCountAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]/startingCountAtWorldCreation</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]/maxConfigurableAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]/maxConfigurableAtWorldCreation</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]/displayInFactionSelection</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]/displayInFactionSelection</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Ghoul"]</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]/requiredCountAtGameStart</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]/requiredCountAtGameStart</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]/startingCountAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]/startingCountAtWorldCreation</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]/maxConfigurableAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]/maxConfigurableAtWorldCreation</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]/displayInFactionSelection</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]/displayInFactionSelection</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_SuperMutant"]</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]/requiredCountAtGameStart</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]/requiredCountAtGameStart</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]/startingCountAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]/startingCountAtWorldCreation</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]/maxConfigurableAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]/maxConfigurableAtWorldCreation</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]/displayInFactionSelection</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]/displayInFactionSelection</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Army"]</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]/requiredCountAtGameStart</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]/requiredCountAtGameStart</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]/startingCountAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]/startingCountAtWorldCreation</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]/maxConfigurableAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]/maxConfigurableAtWorldCreation</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]/displayInFactionSelection</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]/displayInFactionSelection</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Slanter"]</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]/requiredCountAtGameStart</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]/requiredCountAtGameStart</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]/startingCountAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]/startingCountAtWorldCreation</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]/maxConfigurableAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]/maxConfigurableAtWorldCreation</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]/displayInFactionSelection</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]/displayInFactionSelection</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Numen"]</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]/requiredCountAtGameStart</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]/requiredCountAtGameStart</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]</xpath>
+      <value>
+        <requiredCountAtGameStart>0</requiredCountAtGameStart>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]/startingCountAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]/startingCountAtWorldCreation</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]</xpath>
+      <value>
+        <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]/maxConfigurableAtWorldCreation</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]/maxConfigurableAtWorldCreation</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]</xpath>
+      <value>
+        <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]/displayInFactionSelection</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]/displayInFactionSelection</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>/Defs/FactionDef[defName="HHTools_Mutant_Critter"]</xpath>
+      <value>
+        <displayInFactionSelection>false</displayInFactionSelection>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

@@ -1,0 +1,30 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>native</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/IncidentDef[defName='GR_ManhunterMonstrosities']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/IncidentDef[defName='GR_ManhunterMonstrosities']/baseChance</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/IncidentDef[defName='GR_ManhunterMonstrosities']/baseChance</xpath>
+                <value>
+                  <baseChance>0</baseChance>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/IncidentDef[defName='GR_ManhunterMonstrosities']</xpath>
+                <value>
+                  <baseChance>0</baseChance>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

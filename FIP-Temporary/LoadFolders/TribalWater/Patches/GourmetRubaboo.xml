@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/RecipeDef[defName="Make_GourmetRubaboo"]/ingredientValueGetterClass[text()="VanillaCookingExpanded.IngredientValueGetter_NutritionWithExtraIngredient"]</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/RecipeDef[defName="Make_GourmetRubaboo"]/ingredientValueGetterClass[text()="VanillaCookingExpanded.IngredientValueGetter_NutritionWithExtraIngredient"]</xpath>
+      <value>
+        <ingredientValueGetterClass>VEF.Cooking.IngredientValueGetter_NutritionWithExtraIngredient</ingredientValueGetterClass>
+      </value>
+    </match>
+  </Operation>
+</Patch>

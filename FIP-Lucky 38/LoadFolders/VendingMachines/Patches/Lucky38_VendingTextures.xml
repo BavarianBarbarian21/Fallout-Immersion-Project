@@ -1,0 +1,111 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="VendingMachine"]/graphicData/texPath</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="VendingMachine"]/graphicData/texPath</xpath>
+          <value>
+            <texPath>FIP-Lucky38/Casino/VendingMachine/VendingMachine</texPath>
+          </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="VendingMachine"]/graphicData</xpath>
+          <value>
+            <texPath>FIP-Lucky38/Casino/VendingMachine/VendingMachine</texPath>
+          </value>
+        </nomatch>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName="VendingMachine"]/uiIconPath</xpath>
+        <match Class="PatchOperationReplace">
+          <xpath>/Defs/ThingDef[defName="VendingMachine"]/uiIconPath</xpath>
+          <value>
+            <uiIconPath>FIP-Lucky38/Casino/VendingMachine/VendingMachineUI</uiIconPath>
+          </value>
+        </match>
+        <nomatch Class="PatchOperationAdd">
+          <xpath>/Defs/ThingDef[defName="VendingMachine"]</xpath>
+          <value>
+            <uiIconPath>FIP-Lucky38/Casino/VendingMachine/VendingMachineUI</uiIconPath>
+          </value>
+        </nomatch>
+      </li>
+    </operations>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="RimFridgeVendingMachine"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RimFridgeVendingMachine"]/graphicData/texPath</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RimFridgeVendingMachine"]/graphicData/texPath</xpath>
+            <value>
+              <texPath>FIP-Lucky38/Casino/FridgeVendingMachine/FridgeVendingMachine</texPath>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RimFridgeVendingMachine"]/graphicData</xpath>
+            <value>
+              <texPath>FIP-Lucky38/Casino/FridgeVendingMachine/FridgeVendingMachine</texPath>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="RimFridgeVendingMachine"]/uiIconPath</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="RimFridgeVendingMachine"]/uiIconPath</xpath>
+            <value>
+              <uiIconPath>FIP-Lucky38/Casino/FridgeVendingMachine/FridgeVendingMachineUI</uiIconPath>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="RimFridgeVendingMachine"]</xpath>
+            <value>
+              <uiIconPath>FIP-Lucky38/Casino/FridgeVendingMachine/FridgeVendingMachineUI</uiIconPath>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>/Defs/ThingDef[defName="OwlFridgeVendingMachine"]</xpath>
+    <match Class="PatchOperationSequence">
+      <operations>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="OwlFridgeVendingMachine"]/graphicData/texPath</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="OwlFridgeVendingMachine"]/graphicData/texPath</xpath>
+            <value>
+              <texPath>FIP-Lucky38/Casino/FridgeVendingMachine/FridgeVendingMachine</texPath>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="OwlFridgeVendingMachine"]/graphicData</xpath>
+            <value>
+              <texPath>FIP-Lucky38/Casino/FridgeVendingMachine/FridgeVendingMachine</texPath>
+            </value>
+          </nomatch>
+        </li>
+        <li Class="PatchOperationConditional">
+          <xpath>/Defs/ThingDef[defName="OwlFridgeVendingMachine"]/uiIconPath</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>/Defs/ThingDef[defName="OwlFridgeVendingMachine"]/uiIconPath</xpath>
+            <value>
+              <uiIconPath>FIP-Lucky38/Casino/FridgeVendingMachine/FridgeVendingMachineUI</uiIconPath>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>/Defs/ThingDef[defName="OwlFridgeVendingMachine"]</xpath>
+            <value>
+              <uiIconPath>FIP-Lucky38/Casino/FridgeVendingMachine/FridgeVendingMachineUI</uiIconPath>
+            </value>
+          </nomatch>
+        </li>
+      </operations>
+    </match>
+  </Operation>
+</Patch>

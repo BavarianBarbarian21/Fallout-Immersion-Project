@@ -1,0 +1,1198 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='BorealForest']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Tundra']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='ColdBog']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='TemperateForest']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='TemperateSwamp']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='AridShrubland']/foragedFood[text()='RawAgave']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Nevada_Agave</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Desert']/foragedFood[text()='RawAgave']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Nevada_Agave</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Glowforest']/foragedFood[text()='RawFungus']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Glowing_Mushroom</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Grasslands']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='LavaField']/foragedFood[text()='RawAgave']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Nevada_Agave</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Scarlands']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Arktos_Appalachia']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Arktos_Swampland']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Arktos_Dustpan']/foragedFood[text()='RawAgave']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Nevada_Agave</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Arktos_BrahminRange']/foragedFood[text()='RawBerries']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Tarberry</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/BiomeDef[defName='Arktos_RustBelt']/foragedFood[text()='RawAgave']</xpath>
+        <value>
+          <foragedFood>FCP_Raw_Nevada_Agave</foragedFood>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='BorealForest']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='BorealForest']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='BorealForest']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='BorealForest']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='BorealForest']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='BorealForest']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.16</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Tundra']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Tundra']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Tundra']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Tundra']/wildPlants/Plant_Astragalus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Tundra']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Tundra']/wildPlants/FCP_Plant_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Tundra']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Broc_Flower>0.1</FCP_Plant_Broc_Flower>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Tundra']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Tundra']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.07</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='ColdBog']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='ColdBog']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='ColdBog']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='ColdBog']/wildPlants/Plant_Astragalus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='ColdBog']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='ColdBog']/wildPlants/FCP_Plant_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='ColdBog']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Broc_Flower>0.1</FCP_Plant_Broc_Flower>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='ColdBog']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='ColdBog']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.07</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='TemperateForest']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='TemperateForest']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='TemperateForest']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TemperateForest']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TemperateForest']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='TemperateForest']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.25</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='TemperateSwamp']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='TemperateSwamp']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='TemperateSwamp']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TemperateSwamp']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TemperateSwamp']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='TemperateSwamp']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.05</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='TropicalRainforest']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='TropicalRainforest']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants/Plant_Alocasia</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants/Plant_Clivia</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants/Plant_Rafflesia</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants/FCP_Plant_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Mutated_Fern>0.8008</FCP_Plant_Mutated_Fern>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants/FCP_Plant_Carrot_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Carrot_Flower>0.07</FCP_Plant_Carrot_Flower>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='TropicalRainforest']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.05</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='TropicalSwamp']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='TropicalSwamp']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants/Plant_Alocasia</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants/Plant_Clivia</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants/Plant_Rafflesia</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants/FCP_Plant_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Mutated_Fern>0.8008</FCP_Plant_Mutated_Fern>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants/FCP_Plant_Carrot_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Carrot_Flower>0.07</FCP_Plant_Carrot_Flower>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='TropicalSwamp']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.05</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='AridShrubland']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='AridShrubland']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='AridShrubland']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='AridShrubland']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='AridShrubland']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='AridShrubland']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='AridShrubland']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.2</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='AridShrubland']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='AridShrubland']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.10</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Desert']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Desert']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Desert']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Desert']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Desert']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Desert']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.65</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='ExtremeDesert']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='ExtremeDesert']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='ExtremeDesert']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='ExtremeDesert']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='ExtremeDesert']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='ExtremeDesert']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.25</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='GlacialPlain']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='GlacialPlain']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='GlacialPlain']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='GlacialPlain']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='GlacialPlain']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='GlacialPlain']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.16</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Grasslands']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Grasslands']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Grasslands']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Grasslands']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Grasslands']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Grasslands']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.05</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='LavaField']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='LavaField']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='LavaField']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='LavaField']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='LavaField']/wildPlants/Plant_Berry</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='LavaField']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='LavaField']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.05</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='LavaField']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='LavaField']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.025</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Scarlands']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Scarlands']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Scarlands']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Scarlands']/wildPlants/Plant_Berry_Leafless</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Scarlands']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Scarlands']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.02</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_GlacialPlain']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_GlacialPlain']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_GlacialPlain']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_GlacialPlain']/wildPlants/Plant_Astragalus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_GlacialPlain']/wildPlants/FCP_Plant_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_GlacialPlain']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Broc_Flower>0.10</FCP_Plant_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Tundra']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Tundra']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Tundra']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Tundra']/wildPlants/Plant_Astragalus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Tundra']/wildPlants/FCP_Plant_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Tundra']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Broc_Flower>0.16</FCP_Plant_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Preserve']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Preserve']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Preserve']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Preserve']/wildPlants/Plant_Astragalus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Preserve']/wildPlants/FCP_Plant_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Preserve']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Broc_Flower>0.10</FCP_Plant_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_CentralValley']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_CentralValley']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_CentralValley']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_CentralValley']/wildPlants/Plant_Astragalus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_CentralValley']/wildPlants/FCP_Plant_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_CentralValley']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Broc_Flower>0.08</FCP_Plant_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_BrahminWoods']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_BrahminWoods']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_BrahminWoods']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_BrahminWoods']/wildPlants/Plant_Astragalus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_BrahminWoods']/wildPlants/FCP_Plant_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_BrahminWoods']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Broc_Flower>0.10</FCP_Plant_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Mojave']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mojave']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Mojave']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mojave']/wildPlants/VCE_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mojave']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mojave']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mojave']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.69</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Canyon']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Canyon']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Canyon']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Canyon']/wildPlants/VCE_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Canyon']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Canyon']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Canyon']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.48</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Sequoia']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Sequoia']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Sequoia']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Sequoia']/wildPlants/Plant_Astragalus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Sequoia']/wildPlants/FCP_Plant_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Sequoia']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Broc_Flower>0.10</FCP_Plant_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Divide']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Divide']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Divide']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Divide']/wildPlants/Plant_Berry_Leafless</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Divide']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Divide']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Divide']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.34</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Divide']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Divide']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.03</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Mesa']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mesa']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Mesa']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mesa']/wildPlants/VCE_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mesa']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mesa']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Mesa']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.54</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Ruin']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Ruin']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Ruin']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Ruin']/wildPlants/Plant_Berry_Leafless</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Ruin']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Ruin']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Ruin']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.14</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Ruin']/wildPlants/FCP_Plant_Tarberry</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Ruin']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Tarberry>0.09</FCP_Plant_Tarberry>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Wasteland']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Wasteland']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Wasteland']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Wasteland']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Wasteland']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Wasteland']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.22</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Malpais']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Malpais']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Malpais']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Malpais']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Malpais']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Malpais']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.22</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_Dustpan']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Dustpan']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_Dustpan']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Dustpan']/wildPlants/VCE_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Dustpan']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_Dustpan']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_Dustpan']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.69</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_BrahminRange']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_BrahminRange']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_BrahminRange']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_BrahminRange']/wildPlants/Plant_Astragalus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_BrahminRange']/wildPlants/FCP_Plant_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_BrahminRange']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Broc_Flower>0.10</FCP_Plant_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/BiomeDef[defName='Arktos_RustBelt']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/BiomeDef[defName='Arktos_RustBelt']/wildPlants</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/BiomeDef[defName='Arktos_RustBelt']</xpath>
+                <value>
+                  <wildPlants/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_RustBelt']/wildPlants/Plant_Agave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef[defName='Arktos_RustBelt']/wildPlants/FCP_Plant_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/BiomeDef[defName='Arktos_RustBelt']/wildPlants</xpath>
+              <value>
+                <FCP_Plant_Nevada_Agave>0.22</FCP_Plant_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

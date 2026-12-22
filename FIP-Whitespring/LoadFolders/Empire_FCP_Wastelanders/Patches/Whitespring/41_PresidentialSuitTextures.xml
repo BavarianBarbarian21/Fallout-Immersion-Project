@@ -1,0 +1,39 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VFE_Apparel_StellicRobe"]/graphicData</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="VFE_Apparel_StellicRobe"]/graphicData/texPath</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VFE_Apparel_StellicRobe"]/graphicData/texPath</xpath>
+        <value>
+          <texPath>Things/Apparel/Wasteland_Apparel/PreWarFancySuitClean/FCP_Pre_War_Fancy_Suit_Clean</texPath>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="VFE_Apparel_StellicRobe"]/graphicData</xpath>
+        <value>
+          <texPath>Things/Apparel/Wasteland_Apparel/PreWarFancySuitClean/FCP_Pre_War_Fancy_Suit_Clean</texPath>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="VFE_Apparel_StellicRobe"]/apparel</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="VFE_Apparel_StellicRobe"]/apparel/wornGraphicPath</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="VFE_Apparel_StellicRobe"]/apparel/wornGraphicPath</xpath>
+        <value>
+          <wornGraphicPath>Things/Apparel/Wasteland_Apparel/PreWarFancySuitClean/FCP_Pre_War_Fancy_Suit_Clean</wornGraphicPath>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="VFE_Apparel_StellicRobe"]/apparel</xpath>
+        <value>
+          <wornGraphicPath>Things/Apparel/Wasteland_Apparel/PreWarFancySuitClean/FCP_Pre_War_Fancy_Suit_Clean</wornGraphicPath>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+</Patch>

@@ -1,0 +1,19 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Defs>
+  <JobDef>
+    <defName>FIPNV_TradeAtShop</defName>
+    <driverClass>NewVegas.JobDriver_TradeAtShop</driverClass>
+    <reportString>Trading at TargetA.</reportString>
+    <casualInterruptible>true</casualInterruptible>
+  </JobDef>
+  <GenStepDef>
+    <defName>FIPNV_CityPrepare</defName>
+    <order>445</order>
+    <genStep Class="NewVegas.GenStep_CityPrepare" />
+  </GenStepDef>
+  <GenStepDef>
+    <defName>FIPNV_CityFinish</defName>
+    <order>470</order>
+    <genStep Class="NewVegas.GenStep_CityFinish" />
+  </GenStepDef>
+</Defs>

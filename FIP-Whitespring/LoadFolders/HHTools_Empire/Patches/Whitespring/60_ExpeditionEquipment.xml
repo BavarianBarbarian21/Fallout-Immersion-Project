@@ -1,0 +1,43 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[weaponTags/li="FIPW_Pool_CircleOfSteel" and not(starts-with(defName,"VQE_"))]/weaponTags[not(li="FIPW_Whitespring_Expedition")]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[weaponTags/li="FIPW_Pool_CircleOfSteel" and not(starts-with(defName,"VQE_"))]/weaponTags[not(li="FIPW_Whitespring_Expedition")]</xpath>
+      <value>
+        <li>FIPW_Whitespring_Expedition</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="FCP_Apparel_BoS_Knight_Under_Armor" or defName="FCP_Apparel_BoS_Soldier_Undersuit" or defName="FCP_Apparel_BoS_Officer_Undersuit" or defName="VFEE_Apparel_DeserterHelmet" or defName="VFEE_Apparel_ArmorDeserter" or defName="VFED_Apparel_BombPack" or defName="VFED_Apparel_InvisibilityEngulfer"]/apparel/tags[not(li="FIPA_Whitespring_Expedition") ]</xpath>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="FCP_Apparel_BoS_Knight_Under_Armor" or defName="FCP_Apparel_BoS_Soldier_Undersuit" or defName="FCP_Apparel_BoS_Officer_Undersuit" or defName="VFEE_Apparel_DeserterHelmet" or defName="VFEE_Apparel_ArmorDeserter" or defName="VFED_Apparel_BombPack" or defName="VFED_Apparel_InvisibilityEngulfer"]/apparel/tags[not(li="FIPA_Whitespring_Expedition") ]</xpath>
+      <value>
+        <li>FIPA_Whitespring_Expedition</li>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[starts-with(defName,"VFEE_Deserter")]/weaponTags</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/PawnKindDef[starts-with(defName,"VFEE_Deserter")]/weaponTags</xpath>
+      <value>
+        <weaponTags Inherit="False">
+          <li>FIPW_Whitespring_Expedition</li>
+        </weaponTags>
+      </value>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[starts-with(defName,"VFEE_Deserter")]/apparelTags</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/PawnKindDef[starts-with(defName,"VFEE_Deserter")]/apparelTags</xpath>
+      <value>
+        <apparelTags Inherit="False">
+          <li>FIPA_Whitespring_Expedition</li>
+        </apparelTags>
+      </value>
+    </match>
+  </Operation>
+</Patch>

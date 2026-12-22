@@ -1,0 +1,93 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationFramePathPrefix</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationFramePathPrefix</xpath>
+      <value>
+        <flyingAnimationFramePathPrefix>FIP-Arktos/Animals/Insects/Ant_swarm/Flying/body_Flying_</flyingAnimationFramePathPrefix>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/PawnKindDef[defName="Locust"]</xpath>
+      <value>
+        <flyingAnimationFramePathPrefix>FIP-Arktos/Animals/Insects/Ant_swarm/Flying/body_Flying_</flyingAnimationFramePathPrefix>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationFrameCount</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationFrameCount</xpath>
+      <value>
+        <flyingAnimationFrameCount>5</flyingAnimationFrameCount>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/PawnKindDef[defName="Locust"]</xpath>
+      <value>
+        <flyingAnimationFrameCount>5</flyingAnimationFrameCount>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationTicksPerFrame</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationTicksPerFrame</xpath>
+      <value>
+        <flyingAnimationTicksPerFrame>2</flyingAnimationTicksPerFrame>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/PawnKindDef[defName="Locust"]</xpath>
+      <value>
+        <flyingAnimationTicksPerFrame>2</flyingAnimationTicksPerFrame>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationDrawSize</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationDrawSize</xpath>
+      <value>
+        <flyingAnimationDrawSize>1.65</flyingAnimationDrawSize>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/PawnKindDef[defName="Locust"]</xpath>
+      <value>
+        <flyingAnimationDrawSize>1.65</flyingAnimationDrawSize>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationDrawSizeIsMultiplier</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationDrawSizeIsMultiplier</xpath>
+      <value>
+        <flyingAnimationDrawSizeIsMultiplier>false</flyingAnimationDrawSizeIsMultiplier>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/PawnKindDef[defName="Locust"]</xpath>
+      <value>
+        <flyingAnimationDrawSizeIsMultiplier>false</flyingAnimationDrawSizeIsMultiplier>
+      </value>
+    </nomatch>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationInheritColors</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/PawnKindDef[defName="Locust"]/flyingAnimationInheritColors</xpath>
+      <value>
+        <flyingAnimationInheritColors>true</flyingAnimationInheritColors>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/PawnKindDef[defName="Locust"]</xpath>
+      <value>
+        <flyingAnimationInheritColors>true</flyingAnimationInheritColors>
+      </value>
+    </nomatch>
+  </Operation>
+</Patch>

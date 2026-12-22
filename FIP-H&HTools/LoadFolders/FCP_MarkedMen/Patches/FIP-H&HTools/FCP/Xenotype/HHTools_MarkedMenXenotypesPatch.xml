@@ -1,32 +1,16 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Patch>
-  <Operation Class="PatchOperationConditional">
-    <xpath>Defs/XenotypeDef[defName="FCP_Xenotype_Ghoul"]</xpath>
-    <match Class="PatchOperationReplace">
-      <xpath>Defs/FactionDef[defName="FCP_Faction_MarkedMen"]/xenotypeSet</xpath>
-      <value>
-        <xenotypeSet>
-          <xenotypeChances>
-            <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.4</WestTek_Xenotype_TwoCalifornia>
-            <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_NatL>
-            <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.2</Baseliner>
-            <FCP_Xenotype_Ghoul MayRequire="Rick.FCP.Ghouls">0.2</FCP_Xenotype_Ghoul>
-          </xenotypeChances>
-        </xenotypeSet>
-      </value>
-    </match>
-    <nomatch Class="PatchOperationReplace">
-      <xpath>Defs/FactionDef[defName="FCP_Faction_MarkedMen"]/xenotypeSet</xpath>
-      <value>
-        <xenotypeSet>
-          <xenotypeChances>
-            <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.4</WestTek_Xenotype_TwoCalifornia>
-            <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_NatL>
-            <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.2</Baseliner>
-            <WestTek_Xenotype_Ghoul MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_Ghoul>
-          </xenotypeChances>
-        </xenotypeSet>
-      </value>
-    </nomatch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>Defs/FactionDef[defName="FCP_Faction_MarkedMen"]/xenotypeSet</xpath>
+    <value>
+      <xenotypeSet>
+        <xenotypeChances>
+          <WestTek_Xenotype_TwoCalifornia MayRequire="FIP.WestTek">0.4</WestTek_Xenotype_TwoCalifornia>
+          <WestTek_Xenotype_NatL MayRequire="FIP.WestTek">0.2</WestTek_Xenotype_NatL>
+          <Baseliner MayRequire="Ludeon.RimWorld.Biotech">0.2</Baseliner>
+          <FCP_Xenotype_Ghoul MayRequire="Rick.FCP.Ghouls">0.2</FCP_Xenotype_Ghoul>
+        </xenotypeChances>
+      </xenotypeSet>
+    </value>
   </Operation>
 </Patch>

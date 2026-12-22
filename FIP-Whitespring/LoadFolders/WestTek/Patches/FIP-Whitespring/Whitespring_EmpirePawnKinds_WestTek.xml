@@ -1,8 +1,5 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='utf-8'?>
 <Patch>
-  <!-- Xenotypes -->
-
-  <!-- Second Class -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/PawnKindDef[defName="Slave_Empire" or defName="Empire_Common_Lodger" or defName="Empire_Common_Laborer" or defName="Empire_Fighter_Trooper"]/xenotypeSet</xpath>
     <value>
@@ -14,8 +11,6 @@
       </xenotypeSet>
     </value>
   </Operation>
-
-  <!-- First Class -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/PawnKindDef[defName="Empire_Common_Trader" or defName="Empire_Fighter_Grenadier" or defName="Empire_Fighter_Janissary" or defName="Empire_Fighter_Champion" or defName="Empire_Fighter_Cataphract" or @Name="StellicGuardBase" or defName="Empire_Royal_NobleWimp" or defName="Empire_Royal_Yeoman" or defName="Empire_Royal_Acolyte" or defName="Empire_Royal_Knight" or defName="Empire_Royal_Praetor" or defName="Empire_Royal_Baron" or defName="Empire_Royal_Count" or defName="Empire_Royal_Duke" or defName="Empire_Royal_Consul" or defName="Empire_Royal_Stellarch" or defName="Empire_Royal_Bestower"]/xenotypeSet</xpath>
     <value>

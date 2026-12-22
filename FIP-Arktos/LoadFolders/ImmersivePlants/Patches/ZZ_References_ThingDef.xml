@@ -1,0 +1,1025 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Agarilux']/plant/harvestedThingDef[text()='RawFungus']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Glowing_Mushroom</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Plant_Potato']/plant/harvestedThingDef[text()='RawPotatoes']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Tato</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Plant_Corn']/plant/harvestedThingDef[text()='RawCorn']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Maize</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Plant_Strawberry']/plant/harvestedThingDef[text()='RawBerries']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Tarberry</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Plant_Agave']/plant/harvestedThingDef[text()='RawAgave']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Nevada_Agave</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Plant_Astragalus']/plant/harvestedThingDef[text()='VFEM2_AstragalusFlowers']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Broc_Flower</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Plant_Berry']/plant/harvestedThingDef[text()='RawBerries']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Tarberry</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Plant_Alocasia']/plant/harvestedThingDef[text()='VFEM2_AlocasiaLeaves']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Mutated_Fern</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Plant_Clivia']/plant/harvestedThingDef[text()='VFEM2_CliviaPetals']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Carrot_Flower</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Plant_Rafflesia']/plant/harvestedThingDef[text()='VFEM2_RafflesiaLeaves']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Mutated_Fern</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='DarktorchFungus']/comps/li[@Class='CompProperties_Refuelable']/fuelFilter/thingDefs/li[text()='RawFungus']</xpath>
+        <value>
+          <li>FCP_Raw_Glowing_Mushroom</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Dryad_Berrymaker']/descriptionHyperlinks/ThingDef[text()='RawBerries']</xpath>
+        <value>
+          <ThingDef>FCP_Raw_Tarberry</ThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='Dryad_Berrymaker']/comps/li[@Class='CompProperties_Spawner']/thingToSpawn[text()='RawBerries']</xpath>
+        <value>
+          <thingToSpawn>FCP_Raw_Tarberry</thingToSpawn>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/fixedStorageSettings/filter/thingDefs/li[text()='VFEM2_RafflesiaLeaves']</xpath>
+        <value>
+          <li>FCP_Raw_Mutated_Fern</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/fixedStorageSettings/filter/thingDefs/li[text()='VFEM2_AstragalusFlowers']</xpath>
+        <value>
+          <li>FCP_Raw_Broc_Flower</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/fixedStorageSettings/filter/thingDefs/li[text()='VFEM2_CliviaPetals']</xpath>
+        <value>
+          <li>FCP_Raw_Carrot_Flower</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/fixedStorageSettings/filter/thingDefs/li[text()='VFEM2_AlocasiaLeaves']</xpath>
+        <value>
+          <li>FCP_Raw_Mutated_Fern</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/fixedStorageSettings/filter/thingDefs/li[text()='RawAgave']</xpath>
+        <value>
+          <li>FCP_Raw_Nevada_Agave</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/defaultStorageSettings/filter/thingDefs/li[text()='VFEM2_RafflesiaLeaves']</xpath>
+        <value>
+          <li>FCP_Raw_Mutated_Fern</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/defaultStorageSettings/filter/thingDefs/li[text()='VFEM2_AstragalusFlowers']</xpath>
+        <value>
+          <li>FCP_Raw_Broc_Flower</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/defaultStorageSettings/filter/thingDefs/li[text()='VFEM2_CliviaPetals']</xpath>
+        <value>
+          <li>FCP_Raw_Carrot_Flower</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/defaultStorageSettings/filter/thingDefs/li[text()='VFEM2_AlocasiaLeaves']</xpath>
+        <value>
+          <li>FCP_Raw_Mutated_Fern</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_AilmentsShelf']/building/defaultStorageSettings/filter/thingDefs/li[text()='RawAgave']</xpath>
+        <value>
+          <li>FCP_Raw_Nevada_Agave</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_Plant_Grape']/plant/harvestedThingDef[text()='VFEM2_RawGrapes']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Mutfruit</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VDE_AwakenedDryad_Berrymaker']/comps/li[@Class='CompProperties_Spawner']/thingToSpawn[text()='RawBerries']</xpath>
+        <value>
+          <thingToSpawn>FCP_Raw_Tarberry</thingToSpawn>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VDE_AwakenedDryad_Berrymaker']/comps/li[@Class='VEF.AnimalBehaviours.CompProperties_BuildPeriodically']/defOfBuilding[text()='Plant_Berry']</xpath>
+        <value>
+          <defOfBuilding>FCP_Plant_Tarberry</defOfBuilding>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='GR_Bearwolf']/comps/li[@Class='VEF.AnimalBehaviours.CompProperties_DigWhenHungry']/customThingsToDig/li[text()='RawBerries']</xpath>
+        <value>
+          <li>FCP_Raw_Tarberry</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFE_PlanterBox']/building/defaultPlantToGrow[text()='Plant_Potato']</xpath>
+        <value>
+          <defaultPlantToGrow>FCP_Plant_Tato</defaultPlantToGrow>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFE_PlanterBox_Tilable']/building/defaultPlantToGrow[text()='Plant_Potato']</xpath>
+        <value>
+          <defaultPlantToGrow>FCP_Plant_Tato</defaultPlantToGrow>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Agave']/plant/harvestedThingDef[text()='RawAgave']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Nevada_Agave</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Onion']/plant/harvestedThingDef[text()='VCE_RawOnion']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Jalapeno</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Pumpkin']/plant/harvestedThingDef[text()='VCE_RawPumpkin']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Gourd</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Pepper']/plant/harvestedThingDef[text()='VCE_RawPepper']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Jalapeno</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Peas']/plant/harvestedThingDef[text()='VCE_RawPeas']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Eggplant']/plant/harvestedThingDef[text()='VCE_RawEggplant']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Gourd</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Cabbage']/plant/harvestedThingDef[text()='VCE_RawCabbage']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Beet']/plant/harvestedThingDef[text()='VCE_RawBeets']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Carrot</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Tomato']/plant/harvestedThingDef[text()='VCE_RawTomatoes']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Tato</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Celery']/plant/harvestedThingDef[text()='VCE_RawCelery']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Pineapple']/plant/harvestedThingDef[text()='VCE_RawPineapple']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Mutfruit</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Lettuce']/plant/harvestedThingDef[text()='VCE_RawLettuce']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_BrusselsSprout']/plant/harvestedThingDef[text()='VCE_RawBrusselsSprouts']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Cassava']/plant/harvestedThingDef[text()='VCE_RawCassava']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Tato</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_SweetPotato']/plant/harvestedThingDef[text()='VCE_RawSweetPotatoes']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Tato</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Radish']/plant/harvestedThingDef[text()='VCE_RawRadish']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Carrot</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Buckwheat']/plant/harvestedThingDef[text()='VCE_RawBuckwheat']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Razorgrain</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Peanut']/plant/harvestedThingDef[text()='VCE_RawPeanut']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_PeanutSecondary']/plant/harvestedThingDef[text()='VCE_RawPeanut']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Sunflower']/plant/harvestedThingDef[text()='VCE_RawSunflower']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Okra']/plant/harvestedThingDef[text()='VCE_RawOkra']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Garlic']/plant/harvestedThingDef[text()='VCE_RawGarlic']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Jalapeno</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Carrot']/plant/harvestedThingDef[text()='VCE_RawCarrot']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Carrot</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Beans']/plant/harvestedThingDef[text()='VCE_RawBeans']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Chickpea']/plant/harvestedThingDef[text()='VCE_RawChickpeas']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_BellPepper']/plant/harvestedThingDef[text()='VCE_RawBellPeppers']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Jalapeno</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Taro']/plant/harvestedThingDef[text()='VCE_RawTaro']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Tato</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Watercress']/plant/harvestedThingDef[text()='VCE_RawWatercress']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Lotus']/plant/harvestedThingDef[text()='VCE_RawLotus']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_WaterChestnut']/plant/harvestedThingDef[text()='VCE_RawWaterChestnut']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Tato</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Melon']/plant/harvestedThingDef[text()='VCE_RawMelon']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Melon</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Cucumber']/plant/harvestedThingDef[text()='VCE_RawCucumber']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Siltbean</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_ButternutSquash']/plant/harvestedThingDef[text()='VCE_RawButternutSquash']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Gourd</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Blueberry']/plant/harvestedThingDef[text()='VCE_RawBlueberries']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Cranberry</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Canola']/plant/harvestedThingDef[text()='VCE_RawCanola']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Maize</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VEE_Plant_MysticCap']/descriptionHyperlinks/ThingDef[text()='RawFungus']</xpath>
+        <value>
+          <ThingDef>FCP_Raw_Glowing_Mushroom</ThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VEE_Plant_JuniperBush']/plant/harvestedThingDef[text()='RawBerries']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Tarberry</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VCE_Wasabi']/plant/harvestedThingDef[text()='VCE_RawWasabi']</xpath>
+        <value>
+          <harvestedThingDef>FCP_Raw_Xander_Root</harvestedThingDef>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='AdvancedPassiveCooler']/comps/li[@Class='CompProperties_Refuelable']/fuelFilter/thingDefs/li[text()='RawBerries']</xpath>
+        <value>
+          <li>FCP_Raw_Tarberry</li>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='AdvancedPassiveCooler']/comps/li[@Class='CompProperties_Refuelable']/fuelFilter/thingDefs/li[text()='RawAgave']</xpath>
+        <value>
+          <li>FCP_Raw_Nevada_Agave</li>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='DarktorchFungus']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='DarktorchFungus']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='DarktorchFungus']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='DarktorchFungus']/costList/RawFungus</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='DarktorchFungus']/costList/FCP_Raw_Glowing_Mushroom</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='DarktorchFungus']/costList</xpath>
+              <value>
+                <FCP_Raw_Glowing_Mushroom>20</FCP_Raw_Glowing_Mushroom>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_ImmunizationDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_ImmunizationDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_ImmunizationDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_ImmunizationDraught']/costList/VFEM2_RafflesiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_ImmunizationDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_ImmunizationDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']/costList/VFEM2_RafflesiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_StrengthDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_StrengthDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_StrengthDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_StrengthDraught']/costList/VFEM2_CliviaPetals</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_StrengthDraught']/costList/VFEM2_RafflesiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_StrengthDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_StrengthDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>1</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_StrengthDraught']/costList/FCP_Raw_Carrot_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_StrengthDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Carrot_Flower>2</FCP_Raw_Carrot_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_EfficiencyDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_EfficiencyDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_EfficiencyDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_EfficiencyDraught']/costList/RawAgave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_EfficiencyDraught']/costList/VFEM2_CliviaPetals</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_EfficiencyDraught']/costList/FCP_Raw_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_EfficiencyDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Nevada_Agave>2</FCP_Raw_Nevada_Agave>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_EfficiencyDraught']/costList/FCP_Raw_Carrot_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_EfficiencyDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Carrot_Flower>2</FCP_Raw_Carrot_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']/costList/VFEM2_RafflesiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>1</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_TorturerDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_TorturerDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_TorturerDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_TorturerDraught']/costList/VFEM2_AlocasiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_TorturerDraught']/costList/VFEM2_RafflesiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_TorturerDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_TorturerDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_FertilityDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_FertilityDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_FertilityDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_FertilityDraught']/costList/VFEM2_CliviaPetals</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_FertilityDraught']/costList/FCP_Raw_Carrot_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_FertilityDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Carrot_Flower>2</FCP_Raw_Carrot_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']/costList/VFEM2_AlocasiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']/costList/VFEM2_AstragalusFlowers</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']/costList/FCP_Raw_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Broc_Flower>1</FCP_Raw_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_AmnesiaDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_AmnesiaDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_AmnesiaDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_AmnesiaDraught']/costList/RawAgave</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_AmnesiaDraught']/costList/FCP_Raw_Nevada_Agave</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_AmnesiaDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Nevada_Agave>1</FCP_Raw_Nevada_Agave>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']/costList/VFEM2_RafflesiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_PoisonDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_PoisonDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_PoisonDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_PoisonDraught']/costList/VFEM2_AlocasiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_PoisonDraught']/costList/VFEM2_RafflesiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_PoisonDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_PoisonDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']/costList/VFEM2_AlocasiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']/costList/VFEM2_AstragalusFlowers</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']/costList/VFEM2_RafflesiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']/costList/FCP_Raw_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_AntitoxDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Broc_Flower>2</FCP_Raw_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_RoyalJellyDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_RoyalJellyDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_RoyalJellyDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_RoyalJellyDraught']/costList/VFEM2_AlocasiaLeaves</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_RoyalJellyDraught']/costList/FCP_Raw_Mutated_Fern</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_RoyalJellyDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_ClarityDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='VFEM2_ClarityDraught']/costList</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='VFEM2_ClarityDraught']</xpath>
+                <value>
+                  <costList/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_ClarityDraught']/costList/VFEM2_AstragalusFlowers</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_ClarityDraught']/costList/FCP_Raw_Broc_Flower</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_ClarityDraught']/costList</xpath>
+              <value>
+                <FCP_Raw_Broc_Flower>2</FCP_Raw_Broc_Flower>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

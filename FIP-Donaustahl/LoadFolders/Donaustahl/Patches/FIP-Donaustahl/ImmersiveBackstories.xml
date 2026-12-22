@@ -1,0 +1,44 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Donaustahl.PatchOperationIfImmersive">
+    <setting>backstories</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/BackstoryDef[defName="VBE_Oracle"]</xpath>
+        <match Class="PatchOperationConditional">
+          <xpath>Defs/BackstoryDef[defName="VBE_Oracle"]/shuffleable</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/BackstoryDef[defName="VBE_Oracle"]/shuffleable</xpath>
+            <value>
+              <shuffleable>false</shuffleable>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/BackstoryDef[defName="VBE_Oracle"]</xpath>
+            <value>
+              <shuffleable>false</shuffleable>
+            </value>
+          </nomatch>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/BackstoryDef[defName="VBE_MedievalPage"]</xpath>
+        <match Class="PatchOperationConditional">
+          <xpath>Defs/BackstoryDef[defName="VBE_MedievalPage"]/shuffleable</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/BackstoryDef[defName="VBE_MedievalPage"]/shuffleable</xpath>
+            <value>
+              <shuffleable>false</shuffleable>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/BackstoryDef[defName="VBE_MedievalPage"]</xpath>
+            <value>
+              <shuffleable>false</shuffleable>
+            </value>
+          </nomatch>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

@@ -1,0 +1,128 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>vanillaAnimalsExpanded</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race</xpath>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']</xpath>
+                <value>
+                  <race/>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/tradeTags</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/tradeTags</xpath>
+                <value>
+                  <tradeTags Inherit="False">
+                    <li>FIP_ExcludedWildlife</li>
+                    <li>VEE_Exclude</li>
+                  </tradeTags>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']</xpath>
+                <value>
+                  <tradeTags Inherit="False">
+                    <li>FIP_ExcludedWildlife</li>
+                    <li>VEE_Exclude</li>
+                  </tradeTags>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race/neverIncludeInQuests</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race/neverIncludeInQuests</xpath>
+                <value>
+                  <neverIncludeInQuests>true</neverIncludeInQuests>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race</xpath>
+                <value>
+                  <neverIncludeInQuests>true</neverIncludeInQuests>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race/packAnimal</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race/packAnimal</xpath>
+                <value>
+                  <packAnimal>false</packAnimal>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race</xpath>
+                <value>
+                  <packAnimal>false</packAnimal>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/PawnKindDef[defName='AEXP_CatSomali']</xpath>
+              <match Class="PatchOperationSequence">
+                <operations>
+                  <li Class="PatchOperationConditional">
+                    <xpath>/Defs/PawnKindDef[defName='AEXP_CatSomali']/canArriveManhunter</xpath>
+                    <match Class="PatchOperationReplace">
+                      <xpath>/Defs/PawnKindDef[defName='AEXP_CatSomali']/canArriveManhunter</xpath>
+                      <value>
+                        <canArriveManhunter>false</canArriveManhunter>
+                      </value>
+                    </match>
+                    <nomatch Class="PatchOperationAdd">
+                      <xpath>/Defs/PawnKindDef[defName='AEXP_CatSomali']</xpath>
+                      <value>
+                        <canArriveManhunter>false</canArriveManhunter>
+                      </value>
+                    </nomatch>
+                  </li>
+                </operations>
+              </match>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/wildAnimals/AEXP_CatSomali</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/coastalWildAnimals/AEXP_CatSomali</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/pollutionWildAnimals/AEXP_CatSomali</xpath>
+            </li>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/BiomeDef/allowedPackAnimals/li[text()='AEXP_CatSomali']</xpath>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race/petness</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race/petness</xpath>
+                <value>
+                  <petness>0</petness>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/ThingDef[defName='AEXP_CatSomali']/race</xpath>
+                <value>
+                  <petness>0</petness>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

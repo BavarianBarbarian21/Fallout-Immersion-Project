@@ -1,0 +1,15 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Patch>
+  <Operation Class="PatchOperationRemove">
+    <xpath>/Defs/BiomeDef/wildAnimals/FCP_Animal_Beachlurk</xpath>
+  </Operation>
+  <Operation Class="PatchOperationRemove">
+    <xpath>/Defs/BiomeDef/coastalWildAnimals/FCP_Animal_Lakelurk</xpath>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/BiomeDef[defName="Arktos_Marina"]/wildAnimals[not(FCP_Animal_Lakelurk)]</xpath>
+    <value>
+      <FCP_Animal_Lakelurk>0.08</FCP_Animal_Lakelurk>
+    </value>
+  </Operation>
+</Patch>

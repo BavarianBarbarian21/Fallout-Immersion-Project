@@ -1,0 +1,417 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Coronet"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/stuffCategories</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/stuffCategories</xpath>
+        <value>
+          <stuffCategories Inherit="False">
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]</xpath>
+        <value>
+          <stuffCategories Inherit="False">
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Coronet"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/costStuffCount</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/costStuffCount</xpath>
+        <value>
+          <costStuffCount>45</costStuffCount>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]</xpath>
+        <value>
+          <costStuffCount>45</costStuffCount>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Coronet"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/smeltable</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/smeltable</xpath>
+        <value>
+          <smeltable>false</smeltable>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]</xpath>
+        <value>
+          <smeltable>false</smeltable>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/statBases</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/statBases/WorkToMake</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/statBases/WorkToMake</xpath>
+        <value>
+          <WorkToMake>6000</WorkToMake>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/statBases</xpath>
+        <value>
+          <WorkToMake>6000</WorkToMake>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/statBases</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/statBases/Mass</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/statBases/Mass</xpath>
+        <value>
+          <Mass>0.25</Mass>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/statBases</xpath>
+        <value>
+          <Mass>0.25</Mass>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/recipeUsers</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/recipeUsers</xpath>
+        <value>
+          <recipeUsers Inherit="False">
+            <li>ElectricTailoringBench</li>
+            <li>HandTailoringBench</li>
+          </recipeUsers>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker</xpath>
+        <value>
+          <recipeUsers Inherit="False">
+            <li>ElectricTailoringBench</li>
+            <li>HandTailoringBench</li>
+          </recipeUsers>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/effectWorking</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/effectWorking</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/soundWorking</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/soundWorking</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/defaultIngredientFilter</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Apparel_Coronet"]/recipeMaker/defaultIngredientFilter</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Crown"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Crown"]/stuffCategories</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]/stuffCategories</xpath>
+        <value>
+          <stuffCategories Inherit="False">
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]</xpath>
+        <value>
+          <stuffCategories Inherit="False">
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Crown"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Crown"]/costStuffCount</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]/costStuffCount</xpath>
+        <value>
+          <costStuffCount>60</costStuffCount>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]</xpath>
+        <value>
+          <costStuffCount>60</costStuffCount>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Crown"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Crown"]/smeltable</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]/smeltable</xpath>
+        <value>
+          <smeltable>false</smeltable>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]</xpath>
+        <value>
+          <smeltable>false</smeltable>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Crown"]/statBases</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Crown"]/statBases/WorkToMake</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]/statBases/WorkToMake</xpath>
+        <value>
+          <WorkToMake>9000</WorkToMake>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]/statBases</xpath>
+        <value>
+          <WorkToMake>9000</WorkToMake>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Crown"]/statBases</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Crown"]/statBases/Mass</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]/statBases/Mass</xpath>
+        <value>
+          <Mass>0.25</Mass>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]/statBases</xpath>
+        <value>
+          <Mass>0.25</Mass>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/recipeUsers</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/recipeUsers</xpath>
+        <value>
+          <recipeUsers Inherit="False">
+            <li>ElectricTailoringBench</li>
+            <li>HandTailoringBench</li>
+          </recipeUsers>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker</xpath>
+        <value>
+          <recipeUsers Inherit="False">
+            <li>ElectricTailoringBench</li>
+            <li>HandTailoringBench</li>
+          </recipeUsers>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/effectWorking</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/effectWorking</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/soundWorking</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/soundWorking</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/defaultIngredientFilter</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Apparel_Crown"]/recipeMaker/defaultIngredientFilter</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/stuffCategories</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/stuffCategories</xpath>
+        <value>
+          <stuffCategories Inherit="False">
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]</xpath>
+        <value>
+          <stuffCategories Inherit="False">
+            <li>Fabric</li>
+            <li>Leathery</li>
+          </stuffCategories>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/costStuffCount</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/costStuffCount</xpath>
+        <value>
+          <costStuffCount>80</costStuffCount>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]</xpath>
+        <value>
+          <costStuffCount>80</costStuffCount>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/smeltable</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/smeltable</xpath>
+        <value>
+          <smeltable>false</smeltable>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]</xpath>
+        <value>
+          <smeltable>false</smeltable>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/statBases</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/statBases/WorkToMake</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/statBases/WorkToMake</xpath>
+        <value>
+          <WorkToMake>12000</WorkToMake>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/statBases</xpath>
+        <value>
+          <WorkToMake>12000</WorkToMake>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/statBases</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/statBases/Mass</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/statBases/Mass</xpath>
+        <value>
+          <Mass>0.25</Mass>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/statBases</xpath>
+        <value>
+          <Mass>0.25</Mass>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker/recipeUsers</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker/recipeUsers</xpath>
+        <value>
+          <recipeUsers Inherit="False">
+            <li>ElectricTailoringBench</li>
+            <li>HandTailoringBench</li>
+          </recipeUsers>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker</xpath>
+        <value>
+          <recipeUsers Inherit="False">
+            <li>ElectricTailoringBench</li>
+            <li>HandTailoringBench</li>
+          </recipeUsers>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker/effectWorking</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker/effectWorking</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker/soundWorking</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker/soundWorking</xpath>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker/defaultIngredientFilter</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/ThingDef[defName="Apparel_CrownStellic"]/recipeMaker/defaultIngredientFilter</xpath>
+    </match>
+  </Operation>
+</Patch>

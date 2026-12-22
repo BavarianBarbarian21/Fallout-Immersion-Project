@@ -4,7 +4,7 @@
     <xpath>/Defs/ThingDef[defName="VBE_RawCoffee"]/graphicData</xpath>
     <value>
       <graphicData>
-        <texPath>FIP-Lucky 38/Cans/Lucky38_Can</texPath>
+        <texPath>FIP-Lucky38/Cans</texPath>
         <graphicClass>Graphic_StackCount</graphicClass>
       </graphicData>
     </value>
@@ -13,7 +13,7 @@
     <xpath>/Defs/ThingDef[defName="VBE_RawTea"]/graphicData</xpath>
     <value>
       <graphicData>
-        <texPath>FIP-Lucky 38/Cans/Lucky38_Can</texPath>
+        <texPath>FIP-Lucky38/Cans</texPath>
         <graphicClass>Graphic_StackCount</graphicClass>
       </graphicData>
     </value>
@@ -22,21 +22,9 @@
     <xpath>/Defs/ThingDef[defName="VBE_RawTobacco"]/graphicData</xpath>
     <value>
       <graphicData>
-        <texPath>FIP-Lucky 38/Cans/Lucky38_Can</texPath>
+        <texPath>FIP-Lucky38/Cans</texPath>
         <graphicClass>Graphic_StackCount</graphicClass>
       </graphicData>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/ThingDef[defName="VBE_Plant_Coffee"]/plant/sowTags</xpath>
-    <value>
-      <sowTags/>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/ThingDef[defName="VBE_Plant_Tea"]/plant/sowTags</xpath>
-    <value>
-      <sowTags/>
     </value>
   </Operation>
   <Operation Class="PatchOperationReplace">
@@ -67,22 +55,24 @@
     </value>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/RecipeDef/ingredients/li/filter/thingDefs[li="VBE_RawTea"]</xpath>
+    <xpath>/Defs/RecipeDef[defName!="VBE_MakeGreenTea"]/ingredients/li/filter/thingDefs[li="VBE_RawTea"]</xpath>
     <value>
       <li>FCP_Raw_Mutated_Fern</li>
     </value>
+    <success>Always</success>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/RecipeDef/fixedIngredientFilter/thingDefs[li="VBE_RawTea"]</xpath>
+    <xpath>/Defs/RecipeDef[defName!="VBE_MakeGreenTea"]/fixedIngredientFilter/thingDefs[li="VBE_RawTea"]</xpath>
     <value>
       <li>FCP_Raw_Mutated_Fern</li>
     </value>
+    <success>Always</success>
   </Operation>
   <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/RecipeDef/defaultIngredientFilter/thingDefs[li="VBE_RawTea"]</xpath>
+    <xpath>/Defs/RecipeDef[defName!="VBE_MakeGreenTea"]/defaultIngredientFilter/thingDefs[li="VBE_RawTea"]</xpath>
     <value>
       <li>FCP_Raw_Mutated_Fern</li>
     </value>
+    <success>Always</success>
   </Operation>
-
 </Patch>

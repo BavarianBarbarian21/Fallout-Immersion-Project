@@ -1,0 +1,62 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Donaustahl.PatchOperationIfImmersive">
+    <setting>storytellers</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/StorytellerDef[defName="Cassandra"]</xpath>
+        <match Class="PatchOperationConditional">
+          <xpath>Defs/StorytellerDef[defName="Cassandra"]/listVisible</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/StorytellerDef[defName="Cassandra"]/listVisible</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/StorytellerDef[defName="Cassandra"]</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </nomatch>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/StorytellerDef[defName="Phoebe"]</xpath>
+        <match Class="PatchOperationConditional">
+          <xpath>Defs/StorytellerDef[defName="Phoebe"]/listVisible</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/StorytellerDef[defName="Phoebe"]/listVisible</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/StorytellerDef[defName="Phoebe"]</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </nomatch>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>Defs/StorytellerDef[defName="Randy"]</xpath>
+        <match Class="PatchOperationConditional">
+          <xpath>Defs/StorytellerDef[defName="Randy"]/listVisible</xpath>
+          <match Class="PatchOperationReplace">
+            <xpath>Defs/StorytellerDef[defName="Randy"]/listVisible</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </match>
+          <nomatch Class="PatchOperationAdd">
+            <xpath>Defs/StorytellerDef[defName="Randy"]</xpath>
+            <value>
+              <listVisible>false</listVisible>
+            </value>
+          </nomatch>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

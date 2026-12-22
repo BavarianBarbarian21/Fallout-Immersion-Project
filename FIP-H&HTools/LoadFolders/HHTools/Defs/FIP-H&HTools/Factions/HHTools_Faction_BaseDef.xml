@@ -27,49 +27,7 @@
   <FactionDef ParentName="HHTools_Factionbase" Name="HHTools_Greenway_IdeoBase" Abstract="True">
     <defName>HHTools_Greenway_IdeoBase</defName>
     <classicIdeo>false</classicIdeo>
-    <!-- Greenway supplies the curated Fallout meme pool. Without Greenway this
-         entire field must be absent (not an empty whitelist), so RimWorld can
-         generate a normal Vanilla Ideology for the standalone dummy factions. -->
-    <allowedMemes MayRequire="FIP.Greenway">
-      <li MayRequire="FIP.Greenway">Greenway_Government_Democratic</li>
-      <li MayRequire="FIP.Greenway">Greenway_Government_Despotic</li>
-      <li MayRequire="FIP.Greenway">Greenway_Government_Raider</li>
-      <li MayRequire="FIP.Greenway">Greenway_Government_Tribal</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_ChildrenOfAtom</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_ChildrenOfTheCathedral</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_ChildrenOfKrvibi</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_Hubology</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_FollowerOfTheApocalypse</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_CanaaniteChurch</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_AbbeyOfTheRoad</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_OrderOfOurLadyOfTheWaters</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_Syncretic</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_Karma</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_Native</li>
-      <li MayRequire="FIP.Greenway">Greenway_Religion_Shi</li>
-      <li MayRequire="FIP.Greenway">Greenway_WorkingCamps</li>
-      <li MayRequire="FIP.Greenway">Greenway_ViceCity</li>
-      <li MayRequire="FIP.Greenway">Greenway_IndenturedServitude</li>
-      <li MayRequire="FIP.Greenway">Greenway_MutantSlaves</li>
-      <li MayRequire="FIP.Greenway">Greenway_SecondClassMutants</li>
-      <li MayRequire="FIP.Greenway">Greenway_DesertRanger</li>
-      <li MayRequire="FIP.Greenway">Greenway_Railroad</li>
-      <li MayRequire="FIP.Greenway">Greenway_Greaser</li>
-      <li MayRequire="FIP.Greenway">Greenway_MutantCitizenship</li>
-      <li MayRequire="FIP.Greenway">Greenway_MutantMasters</li>
-      <li MayRequire="FIP.Greenway">Greenway_MutantPurge</li>
-      <li MayRequire="FIP.Greenway">Greenway_Utobitha</li>
-      <li MayRequire="FIP.Greenway">Greenway_FollowerSupport</li>
-      <li MayRequire="FIP.Greenway">Greenway_JetRoad</li>
-      <li MayRequire="FIP.Greenway">Greenway_EnclaveScientistsInExile</li>
-      <li MayRequire="FIP.Greenway">Greenway_BookBurning</li>
-      <li MayRequire="FIP.Greenway">Greenway_ChemTrade</li>
-      <li MayRequire="FIP.Greenway">Greenway_BrahminBarons</li>
-      <li MayRequire="FIP.Greenway">Greenway_PurityLaw</li>
-      <li MayRequire="FIP.Greenway">Greenway_CannibalistFamilies</li>
-      <li MayRequire="FIP.Greenway">Greenway_SurvivalistLifestyle</li>
-      <li MayRequire="FIP.Greenway">Greenway_CloudResidue</li>
-    </allowedMemes>
+    <!-- Greenway ideology fields are supplied by the optional Greenway load folder. -->
   </FactionDef>
 
 
@@ -81,25 +39,11 @@
         <system>Civilized</system>
       </li>
     </modExtensions>
-    <requiredMemes MayRequire="FIP.Greenway">
-      <li MayRequire="FIP.Greenway">Greenway_Government_Democratic</li>
-    </requiredMemes>
     <pawnSingular>settler</pawnSingular>
     <pawnsPlural>settlers</pawnsPlural>
     <categoryTag>Outlander</categoryTag>
     <leaderTitle>overseer</leaderTitle>
     <factionIconPath>FIP-H&amp;HTools/HHTools_Democracy</factionIconPath>
-    <structureMemeWeights MayRequire="FIP.Greenway">
-      <Greenway_Religion_ChildrenOfAtom MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfAtom>
-      <Greenway_Religion_ChildrenOfTheCathedral MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfTheCathedral>
-      <Greenway_Religion_Hubology MayRequire="FIP.Greenway">2</Greenway_Religion_Hubology>
-      <Greenway_Religion_CanaaniteChurch MayRequire="FIP.Greenway">2</Greenway_Religion_CanaaniteChurch>
-      <Greenway_Religion_AbbeyOfTheRoad MayRequire="FIP.Greenway">4</Greenway_Religion_AbbeyOfTheRoad>
-      <Greenway_Religion_OrderOfOurLadyOfTheWaters MayRequire="FIP.Greenway">4</Greenway_Religion_OrderOfOurLadyOfTheWaters>
-      <Greenway_Religion_FollowerOfTheApocalypse MayRequire="FIP.Greenway">4</Greenway_Religion_FollowerOfTheApocalypse>
-      <Greenway_Religion_Karma MayRequire="FIP.Greenway">1</Greenway_Religion_Karma>
-      <Greenway_Religion_Shi MayRequire="FIP.Greenway">1</Greenway_Religion_Shi>
-    </structureMemeWeights>
     <backstoryFilters>
       <li>
         <categories>
@@ -147,8 +91,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -213,9 +155,6 @@
         <representativePawnKind>HHTools_Settlement_Leader</representativePawnKind>
       </li>
     </modExtensions>
-    <requiredMemes Inherit="False" MayRequire="FIP.Greenway">
-      <li MayRequire="FIP.Greenway">Greenway_Government_Despotic</li>
-    </requiredMemes>
     <factionNameMaker>HHTools_FactionNameMaker_Despotic</factionNameMaker>
     <baseTraderKinds Inherit="False"/>
     <naturalEnemy>true</naturalEnemy>
@@ -226,16 +165,6 @@
     <configurationListOrderPriority>7</configurationListOrderPriority>
     <listOrderPriority>7</listOrderPriority>
     <factionIconPath>FIP-H&amp;HTools/HHTools_Despotic</factionIconPath>
-    <structureMemeWeights MayRequire="FIP.Greenway">
-      <Greenway_Religion_ChildrenOfAtom MayRequire="FIP.Greenway">4</Greenway_Religion_ChildrenOfAtom>
-      <Greenway_Religion_ChildrenOfTheCathedral MayRequire="FIP.Greenway">3</Greenway_Religion_ChildrenOfTheCathedral>
-      <Greenway_Religion_Hubology MayRequire="FIP.Greenway">3</Greenway_Religion_Hubology>
-      <Greenway_Religion_CanaaniteChurch MayRequire="FIP.Greenway">1</Greenway_Religion_CanaaniteChurch>
-      <Greenway_Religion_AbbeyOfTheRoad MayRequire="FIP.Greenway">1</Greenway_Religion_AbbeyOfTheRoad>
-      <Greenway_Religion_OrderOfOurLadyOfTheWaters MayRequire="FIP.Greenway">1</Greenway_Religion_OrderOfOurLadyOfTheWaters>
-      <Greenway_Religion_Karma MayRequire="FIP.Greenway">1</Greenway_Religion_Karma>
-      <Greenway_Religion_Shi MayRequire="FIP.Greenway">3</Greenway_Religion_Shi>
-    </structureMemeWeights>
   </FactionDef>
 
   <!-- Raider -->
@@ -254,17 +183,6 @@
     <factionIconPath>FIP-H&amp;HTools/HHTools_Raider</factionIconPath>
     <factionNameMaker>HHTools_FactionNameMaker_Raider</factionNameMaker>
     <permanentEnemy>true</permanentEnemy>
-    <requiredMemes Inherit="False" MayRequire="FIP.Greenway">
-      <li MayRequire="FIP.Greenway">Greenway_Government_Raider</li>
-    </requiredMemes>
-    <structureMemeWeights MayRequire="FIP.Greenway">
-      <Greenway_Religion_ChildrenOfAtom MayRequire="FIP.Greenway">4</Greenway_Religion_ChildrenOfAtom>
-      <Greenway_Religion_ChildrenOfTheCathedral MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfTheCathedral>
-      <Greenway_Religion_ChildrenOfKrvibi MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfKrvibi>
-      <Greenway_Religion_Hubology MayRequire="FIP.Greenway">2</Greenway_Religion_Hubology>
-      <Greenway_Religion_Syncretic MayRequire="FIP.Greenway">2</Greenway_Religion_Syncretic>
-      <Greenway_Religion_Shi MayRequire="FIP.Greenway">2</Greenway_Religion_Shi>
-    </structureMemeWeights>
     <backstoryFilters>
       <li>
         <categories>
@@ -294,8 +212,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -356,9 +272,6 @@
         <representativePawnKind>HHTools_TribalChiefRanged</representativePawnKind>
       </li>
     </modExtensions>
-    <requiredMemes MayRequire="FIP.Greenway">
-      <li MayRequire="FIP.Greenway">Greenway_Government_Tribal</li>
-    </requiredMemes>
     <pawnSingular>tribal</pawnSingular>
     <pawnsPlural>tribals</pawnsPlural>
     <categoryTag>Tribal</categoryTag>
@@ -368,13 +281,6 @@
     <configurationListOrderPriority>9</configurationListOrderPriority>
     <listOrderPriority>9</listOrderPriority>
     <factionNameMaker>HHTools_FactionNameMaker_Tribal</factionNameMaker>
-    <structureMemeWeights MayRequire="FIP.Greenway">
-      <Greenway_Religion_ChildrenOfAtom MayRequire="FIP.Greenway">1</Greenway_Religion_ChildrenOfAtom>
-      <Greenway_Religion_ChildrenOfKrvibi MayRequire="FIP.Greenway">2</Greenway_Religion_ChildrenOfKrvibi>
-      <Greenway_Religion_Syncretic MayRequire="FIP.Greenway">5</Greenway_Religion_Syncretic>
-      <Greenway_Religion_Karma MayRequire="FIP.Greenway">2</Greenway_Religion_Karma>
-      <Greenway_Religion_Native MayRequire="FIP.Greenway">5</Greenway_Religion_Native>
-    </structureMemeWeights>
     <backstoryFilters>
       <li>
         <categories>
@@ -431,8 +337,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -519,8 +423,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -597,8 +499,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -675,8 +575,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -753,8 +651,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -821,8 +717,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -889,8 +783,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -967,8 +859,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>
@@ -1051,8 +941,6 @@
         </traders>
                 <carriers>
           <Horse>2</Horse>
-          <FCP_Animal_Radstag MayRequire="Rick.FCP.Animals">1</FCP_Animal_Radstag>
-          <FCP_Animal_Bighorner MayRequire="Rick.FCP.Animals">4</FCP_Animal_Bighorner>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
         <guards>

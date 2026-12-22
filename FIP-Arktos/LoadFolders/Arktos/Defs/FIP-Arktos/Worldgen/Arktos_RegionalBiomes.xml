@@ -1,0 +1,600 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<Defs>
+  <BiomeDef ParentName="Arktos_Nature">
+    <defName>Arktos_Appalachia</defName>
+    <label>appalachia</label>
+    <description>Forested eastern ridges, sheltered valleys and old mountain roads.</description>
+    <workerClass>FIP.Arktos.BiomeWorker_Redwood</workerClass>
+    <texture>FIP-Arktos/Biomes/Arktos_Redwood</texture>
+    <animalDensity>2.3</animalDensity>
+    <plantDensity>0.4</plantDensity>
+    <forageability>0.7</forageability>
+    <foragedFood>RawBerries</foragedFood>
+    <wildPlantRegrowDays>27</wildPlantRegrowDays>
+    <lakeBeachTerrain>Marsh</lakeBeachTerrain>
+    <mudTerrain>Marsh</mudTerrain>
+    <wildPlants>
+      <Plant_Grass>5.0</Plant_Grass>
+      <Plant_GrayGrass MayRequire="Ludeon.RimWorld.Biotech">2.0</Plant_GrayGrass>
+      <Plant_TallGrass>2.0</Plant_TallGrass>
+      <Plant_Moss>0.28</Plant_Moss>
+      <Plant_Berry>0.10</Plant_Berry>
+      <Plant_Brambles>0.10</Plant_Brambles>
+      <Plant_Bush>0.10</Plant_Bush>
+      <Plant_ShrubLow>0.14</Plant_ShrubLow>
+      <Plant_Dandelion>0.06</Plant_Dandelion>
+      <Plant_HealrootWild>0.03</Plant_HealrootWild>
+      <Plant_TreePine>0.10</Plant_TreePine>
+      <Plant_TreeBirch>0.06</Plant_TreeBirch>
+      <Plant_TreeMaple>0.04</Plant_TreeMaple>
+      <Plant_TreeWillow>0.02</Plant_TreeWillow>
+      <Plant_Rose>0.01</Plant_Rose>
+      <Plant_Daylily>0.01</Plant_Daylily>
+      <Plant_TreeBonsai MayRequire="Ludeon.RimWorld.Ideology">0.006</Plant_TreeBonsai>
+      <Plant_Willowgill MayRequire="Ludeon.RimWorld.Odyssey">0.01</Plant_Willowgill>
+    </wildPlants>
+    <maxFishPopulation>470</maxFishPopulation>
+    <fishTypes MayRequire="Ludeon.RimWorld.Odyssey">
+      <freshwater_Common>
+        <Fish_Bass MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bass>
+        <Fish_Salmon MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Salmon>
+      </freshwater_Common>
+      <freshwater_Uncommon>
+        <Fish_Catfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Catfish>
+        <Fish_Piranha MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Piranha>
+        <Fish_Cod MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Cod>
+        <Fish_Tuna MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tuna>
+        <Fish_Bluefish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bluefish>
+        <Fish_Guppy MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Guppy>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </freshwater_Uncommon>
+      <saltwater_Common>
+        <Fish_Salmon MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Salmon>
+        <Fish_Cod MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Cod>
+        <Fish_Bluefish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bluefish>
+      </saltwater_Common>
+      <saltwater_Uncommon>
+        <Fish_Dogfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Dogfish>
+        <Fish_Tuna MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tuna>
+        <Fish_Flounder MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Flounder>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </saltwater_Uncommon>
+      <rareCatchesSetMaker MayRequire="Ludeon.RimWorld.Odyssey">RareFishingCatches_Temperate</rareCatchesSetMaker>
+    </fishTypes>
+    <diseaseMtbDays>60</diseaseMtbDays>
+    <diseases>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
+    </diseases>
+    <wildAnimals>
+      <Cat>0.16</Cat>
+      <WildBoar>0.12</WildBoar>
+      <Cougar>0.10</Cougar>
+      <Goose>0.12</Goose>
+      <Lynx>0.16</Lynx>
+      <Raccoon>0.24</Raccoon>
+      <Fox_Red>0.22</Fox_Red>
+      <Squirrel>0.40</Squirrel>
+      <Wolf_Timber>0.12</Wolf_Timber>
+      <Turkey>0.16</Turkey>
+      <Badger MayRequire="Ludeon.RimWorld.Odyssey">0.16</Badger>
+      <Bluebird MayRequire="Ludeon.RimWorld.Odyssey">0.14</Bluebird>
+      <Heron MayRequire="Ludeon.RimWorld.Odyssey">0.08</Heron>
+      <Mink MayRequire="Ludeon.RimWorld.Odyssey">0.10</Mink>
+      <Otter MayRequire="Ludeon.RimWorld.Odyssey">0.12</Otter>
+      <Porcupine MayRequire="Ludeon.RimWorld.Odyssey">0.16</Porcupine>
+      <Quail MayRequire="Ludeon.RimWorld.Odyssey">0.14</Quail>
+      <Sparrow MayRequire="Ludeon.RimWorld.Odyssey">0.18</Sparrow>
+      <Vulture MayRequire="Ludeon.RimWorld.Odyssey">0.04</Vulture>
+      <Wolverine MayRequire="Ludeon.RimWorld.Odyssey">0.08</Wolverine>
+    </wildAnimals>
+    <coastalWildAnimals>
+      <SeaLion MayRequire="Ludeon.RimWorld.Odyssey">0.10</SeaLion>
+      <Seal MayRequire="Ludeon.RimWorld.Odyssey">0.12</Seal>
+      <HermitCrab MayRequire="Ludeon.RimWorld.Odyssey">0.08</HermitCrab>
+    </coastalWildAnimals>
+    <canAutoChoose>false</canAutoChoose>
+    <generatesNaturally>false</generatesNaturally>
+  </BiomeDef>
+  <BiomeDef ParentName="Arktos_Nature">
+    <defName>Arktos_Swampland</defName>
+    <label>swampland</label>
+    <description>Flooded lowlands, reed beds and humid woodland around the southern rivers.</description>
+    <workerClass>FIP.Arktos.BiomeWorker_CranberryBog</workerClass>
+    <texture>World/Biomes/Glowforest</texture>
+    <animalDensity>1.8</animalDensity>
+    <plantDensity>0.75</plantDensity>
+    <forageability>0.45</forageability>
+    <foragedFood>RawBerries</foragedFood>
+    <wildPlantRegrowDays>22</wildPlantRegrowDays>
+    <wildPlants>
+      <Plant_TallGrass>2.0</Plant_TallGrass>
+      <Plant_Moss>0.30</Plant_Moss>
+      <Plant_Bush>0.18</Plant_Bush>
+      <Plant_Brambles>0.14</Plant_Brambles>
+      <Plant_Berry>0.12</Plant_Berry>
+      <Plant_TreeWillow>0.06</Plant_TreeWillow>
+      <Plant_TreeCypress>0.08</Plant_TreeCypress>
+      <Plant_TreePoplar>0.05</Plant_TreePoplar>
+      <Glowstool>0.04</Glowstool>
+      <Agarilux>0.04</Agarilux>
+      <Bryolux>0.04</Bryolux>
+      <Plant_Timbershroom>0.40</Plant_Timbershroom>
+      <Plant_TreePolux MayRequire="Ludeon.RimWorld.Biotech">0.002</Plant_TreePolux>
+      <Plant_Reeds MayRequire="Ludeon.RimWorld.Odyssey">0.10</Plant_Reeds>
+      <Plant_Bulrush MayRequire="Ludeon.RimWorld.Odyssey">0.08</Plant_Bulrush>
+      <Plant_LilyPad MayRequire="Ludeon.RimWorld.Odyssey">0.10</Plant_LilyPad>
+      <Plant_Lotus MayRequire="Ludeon.RimWorld.Odyssey">0.08</Plant_Lotus>
+      <Plant_Nightgrass MayRequire="Ludeon.RimWorld.Odyssey">8.0</Plant_Nightgrass>
+      <Boomshroom MayRequire="Ludeon.RimWorld.Odyssey">0.08</Boomshroom>
+      <Plant_Psilocap MayRequire="Ludeon.RimWorld.Odyssey">0.08</Plant_Psilocap>
+      <Plant_Willowgill MayRequire="Ludeon.RimWorld.Odyssey">0.04</Plant_Willowgill>
+      <Plant_NightRafflesia MayRequire="Ludeon.RimWorld.Odyssey">0.02</Plant_NightRafflesia>
+      <Plant_TreeArchean MayRequire="Ludeon.RimWorld.Odyssey">0.001</Plant_TreeArchean>
+    </wildPlants>
+    <maxFishPopulation>560</maxFishPopulation>
+    <fishTypes MayRequire="Ludeon.RimWorld.Odyssey">
+      <freshwater_Common>
+        <Fish_Bass MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bass>
+        <Fish_Dogfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Dogfish>
+      </freshwater_Common>
+      <freshwater_Uncommon>
+        <Fish_Catfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Catfish>
+        <Fish_Marlin MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Marlin>
+        <Fish_Piranha MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Piranha>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </freshwater_Uncommon>
+      <saltwater_Common>
+        <Fish_Dogfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Dogfish>
+        <Fish_Bluefish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bluefish>
+      </saltwater_Common>
+      <saltwater_Uncommon>
+        <Fish_Tuna MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tuna>
+        <Fish_Flounder MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Flounder>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </saltwater_Uncommon>
+      <rareCatchesSetMaker MayRequire="Ludeon.RimWorld.Odyssey">RareFishingCatches_Temperate</rareCatchesSetMaker>
+    </fishTypes>
+    <diseaseMtbDays>45</diseaseMtbDays>
+    <diseases>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
+    </diseases>
+    <wildAnimals>
+      <Megasloth>0.06</Megasloth>
+      <Iguana>0.08</Iguana>
+      <Cobra>0.11</Cobra>
+      <WildBoar>0.12</WildBoar>
+      <Bullfrog MayRequire="Ludeon.RimWorld.Odyssey">0.24</Bullfrog>
+      <FIP_Axolotl>0.30</FIP_Axolotl>
+      <ColossusToad MayRequire="Ludeon.RimWorld.Odyssey">0.14</ColossusToad>
+      <Heron MayRequire="Ludeon.RimWorld.Odyssey">0.18</Heron>
+      <Otter MayRequire="Ludeon.RimWorld.Odyssey">0.18</Otter>
+      <Mink MayRequire="Ludeon.RimWorld.Odyssey">0.12</Mink>
+      <Swan MayRequire="Ludeon.RimWorld.Odyssey">0.10</Swan>
+      <Goose>0.16</Goose>
+      <Rat>0.24</Rat>
+      <Raccoon>0.20</Raccoon>
+    </wildAnimals>
+    <coastalWildAnimals>
+      <SeaLion MayRequire="Ludeon.RimWorld.Odyssey">0.10</SeaLion>
+      <Seal MayRequire="Ludeon.RimWorld.Odyssey">0.12</Seal>
+      <HermitCrab MayRequire="Ludeon.RimWorld.Odyssey">0.08</HermitCrab>
+    </coastalWildAnimals>
+    <lakeBeachTerrain>Marsh</lakeBeachTerrain>
+    <mudTerrain>Marsh</mudTerrain>
+    <canAutoChoose>false</canAutoChoose>
+    <generatesNaturally>false</generatesNaturally>
+    <movementDifficulty>2.5</movementDifficulty>
+  </BiomeDef>
+  <BiomeDef ParentName="Arktos_Nature">
+    <defName>Arktos_Dustpan</defName>
+    <label>dustpan</label>
+    <description>Dry inland basins with sparse scrub and exposed soil.</description>
+    <workerClass>FIP.Arktos.BiomeWorker_Mojave</workerClass>
+    <texture>FIP-Arktos/Biomes/Arktos_Mojave</texture>
+    <animalDensity>0.8</animalDensity>
+    <plantDensity>0.24</plantDensity>
+    <forageability>0.45</forageability>
+    <foragedFood>RawAgave</foragedFood>
+    <wildPlantRegrowDays>29</wildPlantRegrowDays>
+    <wildPlants>
+      <Plant_Grass>3.5</Plant_Grass>
+      <Plant_GrayGrass MayRequire="Ludeon.RimWorld.Biotech">2.5</Plant_GrayGrass>
+      <Plant_Agave>0.35</Plant_Agave>
+      <Plant_PincushionCactus>0.25</Plant_PincushionCactus>
+      <Plant_SaguaroCactus>0.10</Plant_SaguaroCactus>
+      <Plant_TreeDrago>0.06</Plant_TreeDrago>
+      <Plant_PebbleCactus MayRequire="Ludeon.RimWorld.Biotech">0.10</Plant_PebbleCactus>
+      <Plant_YellowGrass MayRequire="Ludeon.RimWorld.Odyssey">4.5</Plant_YellowGrass>
+      <Plant_YellowTallGrass MayRequire="Ludeon.RimWorld.Odyssey">2.5</Plant_YellowTallGrass>
+      <Plant_Thornvine MayRequire="Ludeon.RimWorld.Odyssey">0.12</Plant_Thornvine>
+    </wildPlants>
+    <maxFishPopulation>430</maxFishPopulation>
+    <fishTypes MayRequire="Ludeon.RimWorld.Odyssey">
+      <freshwater_Common>
+        <Fish_Tilapia MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tilapia>
+      </freshwater_Common>
+      <freshwater_Uncommon>
+        <Fish_Catfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Catfish>
+        <Fish_Bass MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bass>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </freshwater_Uncommon>
+      <saltwater_Common>
+        <Fish_Dogfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Dogfish>
+        <Fish_Tuna MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tuna>
+        <Fish_Flounder MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Flounder>
+      </saltwater_Common>
+      <saltwater_Uncommon>
+        <Fish_Bluefish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bluefish>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </saltwater_Uncommon>
+      <rareCatchesSetMaker MayRequire="Ludeon.RimWorld.Odyssey">RareFishingCatches_Hot</rareCatchesSetMaker>
+    </fishTypes>
+    <diseaseMtbDays>65</diseaseMtbDays>
+    <diseases>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
+    </diseases>
+    <terrainsByFertility>
+      <li>
+        <terrain>Sand</terrain>
+        <min>-999</min>
+        <max>0.48</max>
+      </li>
+      <li>
+        <terrain>Soil</terrain>
+        <min>0.48</min>
+        <max>0.93</max>
+      </li>
+      <li>
+        <terrain>SoilRich</terrain>
+        <min>0.93</min>
+        <max>999</max>
+      </li>
+    </terrainsByFertility>
+    <wildAnimals>
+      <Armadillo MayRequire="Ludeon.RimWorld.Odyssey">0.14</Armadillo>
+      <Iguana>0.14</Iguana>
+      <Tortoise>0.16</Tortoise>
+      <Arktos_CoralSnake>0.08</Arktos_CoralSnake>
+      <Cougar>0.06</Cougar>
+      <Quail MayRequire="Ludeon.RimWorld.Odyssey">0.14</Quail>
+      <Vulture MayRequire="Ludeon.RimWorld.Odyssey">0.16</Vulture>
+    </wildAnimals>
+    <coastalWildAnimals>
+      <SeaLion MayRequire="Ludeon.RimWorld.Odyssey">0.06</SeaLion>
+      <SeaTurtle MayRequire="Ludeon.RimWorld.Odyssey">0.06</SeaTurtle>
+    </coastalWildAnimals>
+    <canAutoChoose>false</canAutoChoose>
+    <generatesNaturally>false</generatesNaturally>
+  </BiomeDef>
+  <BiomeDef ParentName="Arktos_Nature">
+    <defName>Arktos_BrahminRange</defName>
+    <label>brahmin range</label>
+    <description>Open grazing country, scattered woodland and fertile river margins.</description>
+    <workerClass>FIP.Arktos.BiomeWorker_BrahminWoods</workerClass>
+    <texture>FIP-Arktos/Biomes/Arktos_BrahminWoods</texture>
+    <animalDensity>1.7</animalDensity>
+    <plantDensity>0.65</plantDensity>
+    <forageability>0.8</forageability>
+    <foragedFood>RawBerries</foragedFood>
+    <wildPlantRegrowDays>18</wildPlantRegrowDays>
+    <wildPlants>
+      <Plant_Grass>5.0</Plant_Grass>
+      <Plant_GrayGrass MayRequire="Ludeon.RimWorld.Biotech">2.0</Plant_GrayGrass>
+      <Plant_TallGrass>2.0</Plant_TallGrass>
+      <Plant_Bush>0.25</Plant_Bush>
+      <Plant_Brambles>0.20</Plant_Brambles>
+      <Plant_Berry>0.12</Plant_Berry>
+      <Plant_Dandelion>0.10</Plant_Dandelion>
+      <Plant_Astragalus>0.10</Plant_Astragalus>
+      <Plant_Moss>0.15</Plant_Moss>
+      <Plant_TreeOak>0.14</Plant_TreeOak>
+      <Plant_TreePine>0.16</Plant_TreePine>
+      <Plant_TreeBirch>0.10</Plant_TreeBirch>
+      <Plant_TreeMaple>0.08</Plant_TreeMaple>
+      <Plant_TreePoplar>0.04</Plant_TreePoplar>
+      <Plant_TreeWillow>0.02</Plant_TreeWillow>
+      <Plant_Rose>0.01</Plant_Rose>
+      <Plant_Daylily>0.01</Plant_Daylily>
+      <Plant_TreeBonsai MayRequire="Ludeon.RimWorld.Ideology">0.006</Plant_TreeBonsai>
+    </wildPlants>
+    <maxFishPopulation>500</maxFishPopulation>
+    <fishTypes MayRequire="Ludeon.RimWorld.Odyssey">
+      <freshwater_Common>
+        <Fish_Bass MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bass>
+        <Fish_Salmon MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Salmon>
+      </freshwater_Common>
+      <freshwater_Uncommon>
+        <Fish_Catfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Catfish>
+        <Fish_Cod MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Cod>
+        <Fish_Tuna MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tuna>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </freshwater_Uncommon>
+      <saltwater_Common>
+        <Fish_Dogfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Dogfish>
+        <Fish_Tuna MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tuna>
+        <Fish_Bluefish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bluefish>
+      </saltwater_Common>
+      <saltwater_Uncommon>
+        <Fish_Salmon MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Salmon>
+        <Fish_Flounder MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Flounder>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </saltwater_Uncommon>
+      <rareCatchesSetMaker MayRequire="Ludeon.RimWorld.Odyssey">RareFishingCatches_Temperate</rareCatchesSetMaker>
+    </fishTypes>
+    <diseaseMtbDays>50</diseaseMtbDays>
+    <diseases>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Malaria</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
+    </diseases>
+    <wildAnimals>
+      <Iguana>0.10</Iguana>
+      <Arktos_CoralSnake>0.10</Arktos_CoralSnake>
+      <WildBoar>0.14</WildBoar>
+      <Cougar>0.10</Cougar>
+      <Fox_Red>0.18</Fox_Red>
+      <Turkey>0.16</Turkey>
+      <Quail MayRequire="Ludeon.RimWorld.Odyssey">0.18</Quail>
+    </wildAnimals>
+    <coastalWildAnimals>
+      </coastalWildAnimals>
+    <canAutoChoose>false</canAutoChoose>
+    <generatesNaturally>false</generatesNaturally>
+    <movementDifficulty>1.1</movementDifficulty>
+  </BiomeDef>
+  <BiomeDef ParentName="Arktos_Urban">
+    <defName>Arktos_RustBelt</defName>
+    <label>rust belt</label>
+    <description>An industrial landscape of abandoned works, broken transport corridors and recovering scrub.</description>
+    <texture>FIP-Arktos/Biomes/Arktos_Wasteland</texture>
+    <animalDensity>0.02</animalDensity>
+    <plantDensity>0.4</plantDensity>
+    <forageability>0.35</forageability>
+    <foragedFood>RawAgave</foragedFood>
+    <wildPlantRegrowDays>32</wildPlantRegrowDays>
+    <wildPlants>
+      <Plant_Dandelion>0.10</Plant_Dandelion>
+      <Plant_Grass>4.0</Plant_Grass>
+      <Plant_TallGrass>2.0</Plant_TallGrass>
+      <Plant_Bush>0.20</Plant_Bush>
+      <Plant_Brambles>0.16</Plant_Brambles>
+      <Plant_Berry>0.04</Plant_Berry>
+      <Plant_Moss>0.08</Plant_Moss>
+      <Plant_Agave>0.12</Plant_Agave>
+      <Plant_GrayGrass MayRequire="Ludeon.RimWorld.Biotech">2.0</Plant_GrayGrass>
+      <Plant_Ripthorn MayRequire="Ludeon.RimWorld.Biotech">0.10</Plant_Ripthorn>
+      <Plant_Thornvine MayRequire="Ludeon.RimWorld.Odyssey">0.08</Plant_Thornvine>
+      <Plant_TreeSnagroot MayRequire="Ludeon.RimWorld.Odyssey">0.015</Plant_TreeSnagroot>
+      <Plant_YellowGrass MayRequire="Ludeon.RimWorld.Odyssey">1.5</Plant_YellowGrass>
+      <Plant_YellowTallGrass MayRequire="Ludeon.RimWorld.Odyssey">1.0</Plant_YellowTallGrass>
+    </wildPlants>
+    <maxFishPopulation>380</maxFishPopulation>
+    <fishTypes MayRequire="Ludeon.RimWorld.Odyssey">
+      <freshwater_Common>
+        <Fish_Bass MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bass>
+      </freshwater_Common>
+      <freshwater_Uncommon>
+        <Fish_Tilapia MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tilapia>
+        <Fish_Catfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Catfish>
+        <Fish_Frostfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Frostfish>
+        <Fish_Tuna MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tuna>
+        <Fish_Cod MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Cod>
+        <Fish_Flounder MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Flounder>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </freshwater_Uncommon>
+      <saltwater_Common>
+        <Fish_Dogfish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Dogfish>
+        <Fish_Flounder MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Flounder>
+        <Fish_Bluefish MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Bluefish>
+      </saltwater_Common>
+      <saltwater_Uncommon>
+        <Fish_Tuna MayRequire="Ludeon.RimWorld.Odyssey">1</Fish_Tuna>
+        <Fish_Toxfish MayRequire="Ludeon.RimWorld.Odyssey,Ludeon.RimWorld.Biotech">1</Fish_Toxfish>
+      </saltwater_Uncommon>
+      <rareCatchesSetMaker MayRequire="Ludeon.RimWorld.Odyssey">RareFishingCatches_Hot</rareCatchesSetMaker>
+    </fishTypes>
+    <diseaseMtbDays>70</diseaseMtbDays>
+    <diseases>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>55</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>55</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
+    </diseases>
+    <wildAnimals>
+      <Raccoon>0.35</Raccoon>
+      <Rat>0.10</Rat>
+      <Fox_Red>0.08</Fox_Red>
+      <Armadillo MayRequire="Ludeon.RimWorld.Odyssey">0.10</Armadillo>
+      <Iguana>0.10</Iguana>
+      <WildBoar>0.16</WildBoar>
+    </wildAnimals>
+    <pollutionWildAnimals>
+      </pollutionWildAnimals>
+    <coastalWildAnimals>
+      </coastalWildAnimals>
+    <extraGenSteps>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">CratersLarge</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">CratersMedium</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">CratersSmall</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">ScarlandsJunkClusters</li>
+      <li MayRequire="Ludeon.RimWorld.Odyssey">ScarlandsJunkPrefabs</li>
+    </extraGenSteps>
+    <pollutionOffset>0.01</pollutionOffset>
+    <canAutoChoose>false</canAutoChoose>
+    <generatesNaturally>false</generatesNaturally>
+  </BiomeDef>
+</Defs>

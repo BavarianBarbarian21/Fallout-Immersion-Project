@@ -1,0 +1,154 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']/costList/VFEM2_RawGlowstool</xpath>
+        <value>
+          <FCP_Raw_Glowing_Mushroom>2</FCP_Raw_Glowing_Mushroom>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']/costList/VFEM2_RawGlowstool</xpath>
+        <value>
+          <FCP_Raw_Glowing_Mushroom>1</FCP_Raw_Glowing_Mushroom>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']/costList/VFEM2_RawGlowstool</xpath>
+        <value>
+          <FCP_Raw_Glowing_Mushroom>2</FCP_Raw_Glowing_Mushroom>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']/costList/VFEM2_RawGlowstool</xpath>
+        <value>
+          <FCP_Raw_Glowing_Mushroom>2</FCP_Raw_Glowing_Mushroom>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']/costList/VFEM2_RawGlowstool</xpath>
+        <value>
+          <FCP_Raw_Glowing_Mushroom>1</FCP_Raw_Glowing_Mushroom>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace">
+        <success>Always</success>
+        <xpath>/Defs/ThingDef[defName='VFEM2_HemogenDraught']/costList/VFEM2_RawGlowstool</xpath>
+        <value>
+          <FCP_Raw_Glowing_Mushroom>2</FCP_Raw_Glowing_Mushroom>
+        </value>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']/costList</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_HealingDraught']</xpath>
+              <value>
+                <costList Inherit="False">
+                  <FCP_Raw_Glowing_Mushroom>2</FCP_Raw_Glowing_Mushroom>
+                  <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+                </costList>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']/costList</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_PainkillerDraught']</xpath>
+              <value>
+                <costList Inherit="False">
+                  <PsychoidLeaves>2</PsychoidLeaves>
+                  <FCP_Raw_Mutated_Fern>1</FCP_Raw_Mutated_Fern>
+                  <FCP_Raw_Glowing_Mushroom>1</FCP_Raw_Glowing_Mushroom>
+                </costList>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']/costList</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_InspirationDraught']</xpath>
+              <value>
+                <costList Inherit="False">
+                  <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+                  <FCP_Raw_Glowing_Mushroom>2</FCP_Raw_Glowing_Mushroom>
+                  <Ambrosia>1</Ambrosia>
+                </costList>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']/costList</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_StoneskinDraught']</xpath>
+              <value>
+                <costList Inherit="False">
+                  <FCP_Raw_Broc_Flower>1</FCP_Raw_Broc_Flower>
+                  <FCP_Raw_Glowing_Mushroom>2</FCP_Raw_Glowing_Mushroom>
+                  <Plasteel>2</Plasteel>
+                </costList>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']/costList</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <xpath>/Defs/ThingDef[defName='VFEM2_ComaDraught']</xpath>
+              <value>
+                <costList Inherit="False">
+                  <FCP_Raw_Glowing_Mushroom>1</FCP_Raw_Glowing_Mushroom>
+                  <FCP_Raw_Mutated_Fern>2</FCP_Raw_Mutated_Fern>
+                  <RawHops>2</RawHops>
+                </costList>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

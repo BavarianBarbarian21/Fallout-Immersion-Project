@@ -1,0 +1,45 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkTypeDef[defName="Hauling"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="RobCo_MisterHandy"]/race/mechEnabledWorkTypes[not(li="Hauling")]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="RobCo_MisterHandy"]/race/mechEnabledWorkTypes</xpath>
+        <value>
+          <li>Hauling</li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkTypeDef[defName="Gastronomy_Waiting"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="RobCo_MisterHandy"]/race/mechEnabledWorkTypes[not(li="Gastronomy_Waiting")]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="RobCo_MisterHandy"]/race/mechEnabledWorkTypes</xpath>
+        <value>
+          <li>Gastronomy_Waiting</li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/WorkTypeDef[defName="Storefront_Selling"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="RobCo_MisterHandy"]/race/mechEnabledWorkTypes[not(li="Storefront_Selling")]</xpath>
+      <match Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="RobCo_MisterHandy"]/race/mechEnabledWorkTypes</xpath>
+        <value>
+          <li>Storefront_Selling</li>
+        </value>
+      </match>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef/recipes/li[text()="Waiter"] | Defs/RecipeDef[defName="Waiter"]/recipeUsers</xpath>
+    <match Class="FIP.RobCo.PatchOperationRemoveUnlessRestoreMechanoids">
+      <xpath>Defs/ThingDef/recipes/li[text()="Waiter"] | Defs/RecipeDef[defName="Waiter"]/recipeUsers</xpath>
+    </match>
+  </Operation>
+</Patch>

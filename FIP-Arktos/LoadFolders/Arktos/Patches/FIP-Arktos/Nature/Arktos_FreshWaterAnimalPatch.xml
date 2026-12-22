@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version='1.0' encoding='UTF-8'?>
 <Patch>
   <!-- Axolotl -->
   <Operation Class="PatchOperationAdd">
@@ -7,20 +7,6 @@
       <FIP_Axolotl>0.18</FIP_Axolotl>
     </value>
   </Operation>
-
   <!-- Beachlurk -->
-  <Operation Class="PatchOperationRemove" MayRequire="Rick.FCP.Animals">
-    <xpath>/Defs/BiomeDef/wildAnimals/FCP_Animal_Beachlurk</xpath>
-  </Operation>
-
   <!-- Lakelurk -->
-  <Operation Class="PatchOperationRemove" MayRequire="Rick.FCP.Animals">
-    <xpath>/Defs/BiomeDef/coastalWildAnimals/FCP_Animal_Lakelurk</xpath>
-  </Operation>
-  <Operation Class="PatchOperationAdd" MayRequire="Rick.FCP.Animals">
-    <xpath>/Defs/BiomeDef[defName="Arktos_Marina"]/wildAnimals[not(FCP_Animal_Lakelurk)]</xpath>
-    <value>
-      <FCP_Animal_Lakelurk>0.08</FCP_Animal_Lakelurk>
-    </value>
-  </Operation>
 </Patch>

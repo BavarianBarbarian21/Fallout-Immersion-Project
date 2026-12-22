@@ -1,0 +1,29 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TraderKindDef[defName="FIPNV_Trader_Mick"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_MultiDef">
+        <countRange>2~4</countRange>
+        <thingDefs>
+          <li>FCP_Gun_10mm_Pistol</li>
+          <li>FCP_Gun_32_Hunting_Rifle</li>
+          <li>FCP_Gun_Combat_Shotgun</li>
+        </thingDefs>
+      </li>
+    </value>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/TraderKindDef[defName="FIPNV_Trader_GunRunners"]/stockGenerators</xpath>
+    <value>
+      <li Class="StockGenerator_MultiDef">
+        <countRange>2~4</countRange>
+        <thingDefs>
+          <li>FCP_Gun_10mm_Pistol</li>
+          <li>FCP_Gun_32_Hunting_Rifle</li>
+          <li>FCP_Gun_Combat_Shotgun</li>
+        </thingDefs>
+      </li>
+    </value>
+  </Operation>
+</Patch>

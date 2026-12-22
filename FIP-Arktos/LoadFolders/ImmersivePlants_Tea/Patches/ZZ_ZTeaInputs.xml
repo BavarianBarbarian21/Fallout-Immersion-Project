@@ -1,0 +1,282 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/RecipeDef[defName='VBE_MakeTea']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/RecipeDef[defName='VBE_MakeTea']/ingredients</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeTea']/ingredients</xpath>
+                <value>
+                  <ingredients Inherit="False">
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>FCP_Raw_Mutated_Fern</li>
+                        </thingDefs>
+                      </filter>
+                      <count>25</count>
+                    </li>
+                  </ingredients>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeTea']</xpath>
+                <value>
+                  <ingredients Inherit="False">
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>FCP_Raw_Mutated_Fern</li>
+                        </thingDefs>
+                      </filter>
+                      <count>25</count>
+                    </li>
+                  </ingredients>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/RecipeDef[defName='VBE_MakeTea']/fixedIngredientFilter</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeTea']/fixedIngredientFilter</xpath>
+                <value>
+                  <fixedIngredientFilter>
+                    <thingDefs>
+                      <li>FCP_Raw_Mutated_Fern</li>
+                    </thingDefs>
+                  </fixedIngredientFilter>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeTea']</xpath>
+                <value>
+                  <fixedIngredientFilter>
+                    <thingDefs>
+                      <li>FCP_Raw_Mutated_Fern</li>
+                    </thingDefs>
+                  </fixedIngredientFilter>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/RecipeDef[defName='VBE_MakeTeaFast']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/RecipeDef[defName='VBE_MakeTeaFast']/ingredients</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeTeaFast']/ingredients</xpath>
+                <value>
+                  <ingredients Inherit="False">
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>FCP_Raw_Mutated_Fern</li>
+                        </thingDefs>
+                      </filter>
+                      <count>25</count>
+                    </li>
+                  </ingredients>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeTeaFast']</xpath>
+                <value>
+                  <ingredients Inherit="False">
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>FCP_Raw_Mutated_Fern</li>
+                        </thingDefs>
+                      </filter>
+                      <count>25</count>
+                    </li>
+                  </ingredients>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/RecipeDef[defName='VBE_MakeTeaFast']/fixedIngredientFilter</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeTeaFast']/fixedIngredientFilter</xpath>
+                <value>
+                  <fixedIngredientFilter>
+                    <thingDefs>
+                      <li>FCP_Raw_Mutated_Fern</li>
+                    </thingDefs>
+                  </fixedIngredientFilter>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeTeaFast']</xpath>
+                <value>
+                  <fixedIngredientFilter>
+                    <thingDefs>
+                      <li>FCP_Raw_Mutated_Fern</li>
+                    </thingDefs>
+                  </fixedIngredientFilter>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/RecipeDef[defName='VBE_MakeGreenTea']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/RecipeDef[defName='VBE_MakeGreenTea']/ingredients</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeGreenTea']/ingredients</xpath>
+                <value>
+                  <ingredients Inherit="False">
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>VBE_RawTea</li>
+                        </thingDefs>
+                      </filter>
+                      <count>0.8</count>
+                    </li>
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>Lucky38_Syrup</li>
+                          <li>VCE_RawSugar</li>
+                        </thingDefs>
+                      </filter>
+                      <count>3</count>
+                    </li>
+                  </ingredients>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeGreenTea']</xpath>
+                <value>
+                  <ingredients Inherit="False">
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>VBE_RawTea</li>
+                        </thingDefs>
+                      </filter>
+                      <count>0.8</count>
+                    </li>
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>Lucky38_Syrup</li>
+                          <li>VCE_RawSugar</li>
+                        </thingDefs>
+                      </filter>
+                      <count>3</count>
+                    </li>
+                  </ingredients>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/RecipeDef[defName='VBE_MakeGreenTea']/fixedIngredientFilter</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeGreenTea']/fixedIngredientFilter</xpath>
+                <value>
+                  <fixedIngredientFilter>
+                    <thingDefs>
+                      <li>Lucky38_Syrup</li>
+                      <li>VBE_RawTea</li>
+                      <li>VCE_RawSugar</li>
+                    </thingDefs>
+                  </fixedIngredientFilter>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeGreenTea']</xpath>
+                <value>
+                  <fixedIngredientFilter>
+                    <thingDefs>
+                      <li>Lucky38_Syrup</li>
+                      <li>VBE_RawTea</li>
+                      <li>VCE_RawSugar</li>
+                    </thingDefs>
+                  </fixedIngredientFilter>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/RecipeDef[defName='VBE_MakeMintTea']</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/RecipeDef[defName='VBE_MakeMintTea']/ingredients</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeMintTea']/ingredients</xpath>
+                <value>
+                  <ingredients Inherit="False">
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>FCP_Raw_Carrot_Flower</li>
+                        </thingDefs>
+                      </filter>
+                      <count>3.8</count>
+                    </li>
+                  </ingredients>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeMintTea']</xpath>
+                <value>
+                  <ingredients Inherit="False">
+                    <li>
+                      <filter>
+                        <thingDefs>
+                          <li>FCP_Raw_Carrot_Flower</li>
+                        </thingDefs>
+                      </filter>
+                      <count>3.8</count>
+                    </li>
+                  </ingredients>
+                </value>
+              </nomatch>
+            </li>
+            <li Class="PatchOperationConditional">
+              <xpath>/Defs/RecipeDef[defName='VBE_MakeMintTea']/fixedIngredientFilter</xpath>
+              <match Class="PatchOperationReplace">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeMintTea']/fixedIngredientFilter</xpath>
+                <value>
+                  <fixedIngredientFilter>
+                    <thingDefs>
+                      <li>FCP_Raw_Carrot_Flower</li>
+                    </thingDefs>
+                  </fixedIngredientFilter>
+                </value>
+              </match>
+              <nomatch Class="PatchOperationAdd">
+                <xpath>/Defs/RecipeDef[defName='VBE_MakeMintTea']</xpath>
+                <value>
+                  <fixedIngredientFilter>
+                    <thingDefs>
+                      <li>FCP_Raw_Carrot_Flower</li>
+                    </thingDefs>
+                  </fixedIngredientFilter>
+                </value>
+              </nomatch>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>

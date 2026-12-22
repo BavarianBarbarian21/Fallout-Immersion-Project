@@ -1,0 +1,57 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Corset"]</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Corset"]/recipeMaker</xpath>
+        <value>
+          <recipeMaker>
+            <researchPrerequisite>ComplexClothing</researchPrerequisite>
+          </recipeMaker>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Corset"]</xpath>
+        <value>
+          <recipeMaker>
+            <researchPrerequisite>ComplexClothing</researchPrerequisite>
+          </recipeMaker>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="Apparel_Corset"]/apparel</xpath>
+    <match Class="PatchOperationConditional">
+      <xpath>Defs/ThingDef[defName="Apparel_Corset"]/apparel/tags</xpath>
+      <match Class="PatchOperationReplace">
+        <xpath>Defs/ThingDef[defName="Apparel_Corset"]/apparel/tags</xpath>
+        <value>
+          <tags Inherit="False">
+            <li>IndustrialBasic</li>
+            <li>Whitespring_CivilianCorset</li>
+          </tags>
+        </value>
+      </match>
+      <nomatch Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="Apparel_Corset"]/apparel</xpath>
+        <value>
+          <tags Inherit="False">
+            <li>IndustrialBasic</li>
+            <li>Whitespring_CivilianCorset</li>
+          </tags>
+        </value>
+      </nomatch>
+    </match>
+  </Operation>
+  <Operation Class="PatchOperationAdd">
+    <xpath>Defs/ThingDef[defName="Apparel_Corset"]</xpath>
+    <value>
+      <thingCategories Inherit="False">
+        <li>ApparelMisc</li>
+      </thingCategories>
+    </value>
+  </Operation>
+</Patch>

@@ -1,0 +1,9 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/PawnKindDef[starts-with(defName,"Empire_") or starts-with(defName,"VFEE_Empire_")]/labelFemale</xpath>
+    <match Class="PatchOperationRemove">
+      <xpath>Defs/PawnKindDef[starts-with(defName,"Empire_") or starts-with(defName,"VFEE_Empire_")]/labelFemale</xpath>
+    </match>
+  </Operation>
+</Patch>

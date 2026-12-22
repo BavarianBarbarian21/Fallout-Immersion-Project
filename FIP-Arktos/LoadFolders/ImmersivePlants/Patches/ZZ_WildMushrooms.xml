@@ -1,0 +1,262 @@
+<?xml version='1.0' encoding='utf-8'?>
+<Patch>
+  <Operation Class="FIP.Arktos.PatchOperationIfImmersive">
+    <setting>plants</setting>
+    <operations>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='FCP_Plant_Glowing_Mushroom']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='FCP_Plant_Glowing_Mushroom']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='FCP_Plant_Glowing_Mushroom']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VPE_Plant_Toxpuff']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Toxpuff']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Toxpuff']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VPE_Plant_Timbercap']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Timbercap']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Timbercap']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VPE_Plant_Stinker']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Stinker']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Stinker']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VPE_Plant_Bileceps']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Bileceps']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Bileceps']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VPE_Plant_Blisscap']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Blisscap']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Blisscap']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VPE_Plant_Healtruffle']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Healtruffle']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Healtruffle']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='Plant_Nutrifungus']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='Plant_Nutrifungus']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='Plant_Nutrifungus']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VCE_Tinctshroom']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VCE_Tinctshroom']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VCE_Tinctshroom']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VCE_Healshroom']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VCE_Healshroom']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VCE_Healshroom']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VEE_Plant_MysticCap']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VEE_Plant_MysticCap']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VEE_Plant_MysticCap']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='Glowstool']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='Glowstool']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='Glowstool']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='VPE_Plant_Glowcap']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Glowcap']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='VPE_Plant_Glowcap']/plant</xpath>
+              <value>
+                <sowTags Inherit="False">
+                  <li>Decorative</li>
+                </sowTags>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+      <li Class="PatchOperationConditional">
+        <xpath>/Defs/ThingDef[defName='Plant_Timbershroom']/plant</xpath>
+        <match Class="PatchOperationSequence">
+          <operations>
+            <li Class="PatchOperationRemove">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='Plant_Timbershroom']/plant/sowTags</xpath>
+            </li>
+            <li Class="PatchOperationAdd">
+              <success>Always</success>
+              <xpath>/Defs/ThingDef[defName='Plant_Timbershroom']/plant</xpath>
+              <value>
+                <sowTags Inherit="False"/>
+              </value>
+            </li>
+          </operations>
+        </match>
+      </li>
+    </operations>
+  </Operation>
+</Patch>
