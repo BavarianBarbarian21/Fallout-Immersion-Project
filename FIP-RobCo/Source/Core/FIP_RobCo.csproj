@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <TargetFramework>net472</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>FIP_RobCo</AssemblyName>
     <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
     <GenerateTargetFrameworkAttribute>false</GenerateTargetFrameworkAttribute>
@@ -9,22 +9,15 @@
     <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
     <NoWarn>$(NoWarn);0649</NoWarn>
     <FIPUsesLocalGameReferences>true</FIPUsesLocalGameReferences>
+    <RimWorldReferenceDirectory Condition="'$(RimWorldReferenceDirectory)' == ''">$(RIMWORLD_REFERENCE_DIR)</RimWorldReferenceDirectory>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="Assembly-CSharp">
       <HintPath>$(RimWorldReferenceDirectory)/Assembly-CSharp.dll</HintPath>
       <Private>false</Private>
     </Reference>
-    <Reference Include="UnityEngine.CoreModule">
-      <HintPath>$(RimWorldReferenceDirectory)/UnityEngine.CoreModule.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="netstandard">
-      <HintPath>$(RimWorldReferenceDirectory)/netstandard.dll</HintPath>
-      <Private>false</Private>
-    </Reference>
-    <Reference Include="UnityEngine.IMGUIModule">
-      <HintPath>$(RimWorldReferenceDirectory)/UnityEngine.IMGUIModule.dll</HintPath>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldReferenceDirectory)/UnityStubs.dll</HintPath>
       <Private>false</Private>
     </Reference>
   </ItemGroup>

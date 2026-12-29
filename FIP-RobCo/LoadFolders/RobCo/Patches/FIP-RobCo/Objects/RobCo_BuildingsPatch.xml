@@ -100,4 +100,19 @@
       <li>RobCo_SentrybotAnnihilator_Recipe</li>
     </value>
   </Operation>
+  <Operation Class="PatchOperationConditional">
+    <xpath>Defs/ThingDef[defName="SubcoreEncoder"]/uiIconPath</xpath>
+    <match Class="PatchOperationReplace">
+      <xpath>Defs/ThingDef[defName="SubcoreEncoder"]/uiIconPath</xpath>
+      <value>
+        <uiIconPath>FIP-RobCo/Buildings/SubcoreEncoder/RobCo_SubcoreEncoder_MenuIcon</uiIconPath>
+      </value>
+    </match>
+    <nomatch Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="SubcoreEncoder"]</xpath>
+      <value>
+        <uiIconPath>FIP-RobCo/Buildings/SubcoreEncoder/RobCo_SubcoreEncoder_MenuIcon</uiIconPath>
+      </value>
+    </nomatch>
+  </Operation>
 </Patch>

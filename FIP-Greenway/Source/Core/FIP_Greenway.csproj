@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <AssemblyName>FIP_Greenway</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <DebugType>none</DebugType>
+    <RimWorldReferenceDirectory Condition="'$(RimWorldReferenceDirectory)' == ''">$(RIMWORLD_REFERENCE_DIR)</RimWorldReferenceDirectory>
+    <HarmonyReferenceDirectory Condition="'$(HarmonyReferenceDirectory)' == ''">$(HARMONY_REFERENCE_DIR)</HarmonyReferenceDirectory>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="Assembly-CSharp">
+      <HintPath>$(RimWorldReferenceDirectory)/Assembly-CSharp.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+    <Reference Include="UnityStubs">
+      <HintPath>$(RimWorldReferenceDirectory)/UnityStubs.dll</HintPath>
+      <Private>false</Private>
+    </Reference>
+  </ItemGroup>
+</Project>

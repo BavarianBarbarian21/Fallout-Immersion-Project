@@ -1,4 +1,6 @@
 using System.Collections.Generic;
+using System.Linq;
+using UnityEngine;
 using RimWorld;
 using Verse;
 using Verse.AI;
@@ -7,6 +9,33 @@ namespace FIP.RobCo;
 
 public class CompAbilityReloadable : ThingComp
 {
+	public override IEnumerable<Gizmo> CompGetGizmosExtra()
+	{
+		if (!(parent is Pawn mech) || !mech.Faction.IsPlayerSafe())
+			yield break;
+		var ability = GetReloadableAbility(mech);
+		if (ability?.Props.ammoDef == null)
+			yield break;
+		var command = new Command_Target
+		{
+			defaultLabel = "RobCo_Reload".Translate(),
+			defaultDesc = "RobCo_ReloadMechAbility".Translate(mech.LabelShort, ability.Props.ammoDef.label),
+			icon = ContentFinder<Texture2D>.Get("FIP-RobCo/Misc/RobCo_Reload"),
+			targetingParams = TargetingParameters.ForColonist(),
+			action = target =>
+			{
+				var option = CompFloatMenuOptions(target.Pawn).LastOrDefault();
+				if (option?.action != null)
+					option.action();
+				else if (option != null)
+					Messages.Message(option.Label, MessageTypeDefOf.RejectInput, false);
+			}
+		};
+		if (ability.CurrentCharges >= ability.Props.maxCharges)
+			command.Disable("RobCo_FullyLoaded".Translate());
+		yield return command;
+	}
+
 	public override IEnumerable<FloatMenuOption> CompFloatMenuOptions(Pawn selPawn)
 	{
 		ThingWithComps thingWithComps = parent;

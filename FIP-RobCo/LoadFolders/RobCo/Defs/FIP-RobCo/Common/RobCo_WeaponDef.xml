@@ -184,6 +184,12 @@
       <speed>50</speed>
       <stoppingPower>0</stoppingPower>
     </projectile>
+    <graphicData>
+      <texPath>FIP-RobCo/Bullets/RobCo_NukeMissile</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <shaderType>Cutout</shaderType>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
   </ThingDef>
   <ThingDef ParentName="RobCo_BaseBullet">
     <defName>RobCo_Bullet_SecuritronLaser</defName>
@@ -224,7 +230,7 @@
     <defName>RobCo_ExterminatorFlamer</defName>
     <label>exterminator flamer</label>
     <description>Expends a charge to spray an extended-range incendiary burst.</description>
-    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <iconPath>FIP-RobCo/Misc/RobCo_FlamerUI</iconPath>
     <aiCanUse>true</aiCanUse>
     <ai_IsIncendiary>true</ai_IsIncendiary>
     <warmupStartSound>FireSpew_Warmup</warmupStartSound>
@@ -259,7 +265,7 @@
     <defName>RobCo_NapalmFlamer</defName>
     <label>napalm flamer</label>
     <description>Expends a napalm charge to spray an incendiary burst.</description>
-    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <iconPath>FIP-RobCo/Misc/RobCo_FlamerUI</iconPath>
     <aiCanUse>true</aiCanUse>
     <ai_IsIncendiary>true</ai_IsIncendiary>
     <warmupStartSound>FireSpew_Warmup</warmupStartSound>

@@ -187,14 +187,14 @@ public static class SyntheticPawnUtility
 		return GraphicDatabase.Get<Graphic_Multi>("FIP-RobCo/Robots/Synth/Gen1/RobCo_SynthT1", ShaderDatabase.Cutout, original?.drawSize ?? Vector2.one, Color.white);
 	}
 
-	public static Graphic Gen2BodyGraphic(Graphic original)
+	public static Graphic Gen2BodyGraphic(Pawn pawn, Graphic original)
 	{
-		return GraphicDatabase.Get<Graphic_Multi>("FIP-RobCo/Robots/Synth/Gen2/RobCo_SynthT2_body_Male", ShaderDatabase.Cutout, original?.drawSize ?? Vector2.one, Color.white);
+		return GraphicDatabase.Get<Graphic_Multi>("FIP-RobCo/Robots/Synth/Gen2/RobCo_SynthT2_body_Male" + (pawn.ageTracker.AgeBiologicalYearsFloat >= 30f ? "Damaged" : ""), ShaderDatabase.Cutout, original?.drawSize ?? Vector2.one, Color.white);
 	}
 
-	public static Graphic Gen2HeadGraphic(Graphic original)
+	public static Graphic Gen2HeadGraphic(Pawn pawn, Graphic original)
 	{
-		return GraphicDatabase.Get<Graphic_Multi>("FIP-RobCo/Robots/Synth/Gen2/RobCo_SynthT2_head_Male", ShaderDatabase.Cutout, original?.drawSize ?? Vector2.one, Color.white);
+		return GraphicDatabase.Get<Graphic_Multi>("FIP-RobCo/Robots/Synth/Gen2/RobCo_SynthT2_head_Male" + (pawn.ageTracker.AgeBiologicalYearsFloat >= 30f ? "Damaged" : ""), ShaderDatabase.Cutout, original?.drawSize ?? Vector2.one, Color.white);
 	}
 
 	public static Graphic ThinkTankGraphic(Pawn pawn, Graphic original)
