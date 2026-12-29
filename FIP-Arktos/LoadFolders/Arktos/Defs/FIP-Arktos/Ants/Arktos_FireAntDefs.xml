@@ -1,8 +1,5 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
-  <!-- Fire Ants -->
-
   <FactionDef ParentName="FactionBase">
     <defName>Arktos_FireAnts</defName>
     <label>Fire Ant Colony</label>
@@ -55,11 +52,9 @@
     <maxConfigurableAtWorldCreation>1</maxConfigurableAtWorldCreation>
     <configurationListOrderPriority>1001</configurationListOrderPriority>
   </FactionDef>
-
   <PawnKindDef Name="Arktos_FireAntKindBase" ParentName="InsectKindBase" Abstract="True">
     <defaultFactionDef>Arktos_FireAnts</defaultFactionDef>
   </PawnKindDef>
-
   <ThingDef ParentName="BaseInsect">
     <defName>Arktos_FireWorkerAnt</defName>
     <label>fire ant worker</label>
@@ -138,7 +133,6 @@
       <li>AnimalInsect</li>
     </tradeTags>
   </ThingDef>
-
   <PawnKindDef ParentName="Arktos_FireAntKindBase">
     <defName>Arktos_FireWorkerAnt</defName>
     <label>fire ant worker</label>
@@ -150,21 +144,25 @@
         <bodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_worker/body</texPath>
           <drawSize>1</drawSize>
-        <color>(188, 69, 31)</color></bodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_worker/dessicated_body</texPath>
           <drawSize>1</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_worker/body</texPath>
           <drawSize>1.25</drawSize>
-        <color>(188, 69, 31)</color></bodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_worker/dessicated_body</texPath>
           <drawSize>1.25</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
@@ -174,15 +172,16 @@
             <volume>(0.2, 0.3, 0.2)</volume>
             <offset>(0,0,0)</offset>
           </shadowData>
-        <color>(188, 69, 31)</color></bodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_worker/dessicated_body</texPath>
           <drawSize>1.5</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
     </lifeStages>
   </PawnKindDef>
-
   <ThingDef ParentName="BaseInsect">
     <defName>Arktos_FireAnt</defName>
     <label>fire ant soldier</label>
@@ -264,7 +263,6 @@
       <li>AnimalInsect</li>
     </tradeTags>
   </ThingDef>
-
   <PawnKindDef ParentName="Arktos_FireAntKindBase">
     <defName>Arktos_FireAnt</defName>
     <label>fire ant soldier</label>
@@ -276,21 +274,25 @@
         <bodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/body</texPath>
           <drawSize>1</drawSize>
-        <color>(188, 69, 31)</color></bodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/dessicated_body</texPath>
           <drawSize>1</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/body</texPath>
           <drawSize>1.25</drawSize>
-        <color>(188, 69, 31)</color></bodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/dessicated_body</texPath>
           <drawSize>1.25</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
@@ -300,15 +302,16 @@
             <volume>(0.4, 0.5, 0.37)</volume>
             <offset>(0,0,-0.15)</offset>
           </shadowData>
-        <color>(188, 69, 31)</color></bodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/dessicated_body</texPath>
           <drawSize>1.65</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
     </lifeStages>
   </PawnKindDef>
-
   <ThingDef ParentName="BaseInsect">
     <defName>Arktos_FireSoldierAnt</defName>
     <label>fire ant invader</label>
@@ -395,7 +398,6 @@
       <li>AnimalInsect</li>
     </tradeTags>
   </ThingDef>
-
   <PawnKindDef ParentName="Arktos_FireAntKindBase">
     <defName>Arktos_FireSoldierAnt</defName>
     <label>fire ant invader</label>
@@ -407,21 +409,25 @@
         <bodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/body</texPath>
           <drawSize>1.2</drawSize>
-        <color>(188, 69, 31)</color></bodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/dessicated_body</texPath>
           <drawSize>1.2</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/body</texPath>
           <drawSize>1.6</drawSize>
-        <color>(188, 69, 31)</color></bodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/dessicated_body</texPath>
           <drawSize>1.6</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
@@ -431,15 +437,16 @@
             <volume>(0.5, 0.7, 0.43)</volume>
             <offset>(0,0,-0.1)</offset>
           </shadowData>
-        <color>(188, 69, 31)</color></bodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_soldier/dessicated_body</texPath>
           <drawSize>2.5</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
     </lifeStages>
   </PawnKindDef>
-
   <ThingDef ParentName="BaseInsect" MayRequire="Ludeon.RimWorld.Odyssey">
     <defName>Arktos_FireAntLarva</defName>
     <label>fire ant larva</label>
@@ -511,7 +518,6 @@
       </li>
     </comps>
   </ThingDef>
-
   <PawnKindDef ParentName="Arktos_FireAntKindBase" MayRequire="Ludeon.RimWorld.Odyssey">
     <defName>Arktos_FireAntLarva</defName>
     <label>fire ant larva</label>
@@ -534,7 +540,6 @@
       </li>
     </lifeStages>
   </PawnKindDef>
-
   <ThingDef ParentName="BaseInsect" MayRequire="Ludeon.RimWorld.Odyssey">
     <defName>Arktos_FireAntQueen</defName>
     <label>fire ant queen</label>
@@ -629,7 +634,6 @@
       <InsectJelly>150</InsectJelly>
     </butcherProducts>
   </ThingDef>
-
   <PawnKindDef ParentName="Arktos_FireAntKindBase" MayRequire="Ludeon.RimWorld.Odyssey">
     <defName>Arktos_FireAntQueen</defName>
     <label>fire ant queen</label>
@@ -647,15 +651,16 @@
         <bodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/FireAntQueen/body</texPath>
           <drawSize>4</drawSize>
-        <color>(255,255,255)</color></bodyGraphicData>
+          <color>(255,255,255)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_uncolored_queen/dessicated_body</texPath>
           <drawSize>4</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
     </lifeStages>
   </PawnKindDef>
-
   <ThingDef ParentName="BaseInsect" MayRequire="Ludeon.RimWorld.Odyssey">
     <defName>Arktos_FireAntDrone</defName>
     <label>fire ant alate</label>
@@ -740,7 +745,6 @@
       <li>AnimalInsect</li>
     </tradeTags>
   </ThingDef>
-
   <PawnKindDef ParentName="Arktos_FireAntKindBase" MayRequire="Ludeon.RimWorld.Odyssey">
     <defName>Arktos_FireAntDrone</defName>
     <label>fire ant alate</label>
@@ -758,21 +762,25 @@
         <bodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/FireAntDrone/body</texPath>
           <drawSize>1.25</drawSize>
-        <color>(255,255,255)</color></bodyGraphicData>
+          <color>(255,255,255)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_swarm/dessicated_body</texPath>
           <drawSize>1.25</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/FireAntDrone/body</texPath>
           <drawSize>1.45</drawSize>
-        <color>(255,255,255)</color></bodyGraphicData>
+          <color>(255,255,255)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_swarm/dessicated_body</texPath>
           <drawSize>1.45</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
       <li>
         <bodyGraphicData>
@@ -782,15 +790,16 @@
             <volume>(0.2, 0.3, 0.2)</volume>
             <offset>(0,0,0)</offset>
           </shadowData>
-        <color>(255,255,255)</color></bodyGraphicData>
+          <color>(255,255,255)</color>
+        </bodyGraphicData>
         <dessicatedBodyGraphicData>
           <texPath>FIP-Arktos/Animals/Insects/Ant_swarm/dessicated_body</texPath>
           <drawSize>1.65</drawSize>
-        <color>(188, 69, 31)</color></dessicatedBodyGraphicData>
+          <color>(188, 69, 31)</color>
+        </dessicatedBodyGraphicData>
       </li>
     </lifeStages>
   </PawnKindDef>
-
   <ThingDef ParentName="BuildingNaturalBase">
     <defName>Arktos_FireAntHive</defName>
     <label>fire ant hive</label>
@@ -823,7 +832,7 @@
         <startsDormant>true</startsDormant>
         <canWakeUpFogged>false</canWakeUpFogged>
       </li>
-      <li Class="CompProperties_WakeUpDormant"/>
+      <li Class="CompProperties_WakeUpDormant" />
       <li Class="CompProperties_SpawnerPawn">
         <spawnablePawnKinds>
           <li>Arktos_FireWorkerAnt</li>
@@ -840,7 +849,7 @@
       <li Class="CompProperties_SelfhealHitpoints">
         <ticksPerHeal>6000</ticksPerHeal>
       </li>
-      <li Class="CompProperties_SpawnerHives"/>
+      <li Class="CompProperties_SpawnerHives" />
       <li Class="CompProperties_Spawner">
         <thingToSpawn>InsectJelly</thingToSpawn>
         <spawnCount>20</spawnCount>
@@ -874,7 +883,6 @@
       </li>
     </comps>
   </ThingDef>
-
   <ThingDef ParentName="CocoonBase">
     <defName>Arktos_CocoonFireSoldierAnt</defName>
     <label>fire ant invader cocoon</label>
@@ -904,7 +912,6 @@
       </li>
     </comps>
   </ThingDef>
-
   <ThingDef ParentName="CocoonBase">
     <defName>Arktos_CocoonFireWorkerAnt</defName>
     <label>fire ant worker cocoon</label>
@@ -933,7 +940,6 @@
       </li>
     </comps>
   </ThingDef>
-
   <ThingDef ParentName="CocoonBase">
     <defName>Arktos_CocoonFireAnt</defName>
     <label>fire ant soldier cocoon</label>
@@ -962,5 +968,4 @@
       </li>
     </comps>
   </ThingDef>
-
 </Defs>

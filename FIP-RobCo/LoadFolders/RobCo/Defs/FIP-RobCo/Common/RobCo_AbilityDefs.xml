@@ -1,281 +1,342 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<AbilityDef>
-		<defName>RobCo_LightFlamer</defName>
-		<label>light flamer</label>
-		<description>Expends a napalm charge to spray a close-range incendiary burst.</description>
-		<iconPath>UI/Abilities/FireSpew</iconPath>
-		<aiCanUse>true</aiCanUse>
-		<ai_IsIncendiary>true</ai_IsIncendiary>
-		<cooldownTicksRange>240~240</cooldownTicksRange>
-		<warmupStartSound>FireSpew_Warmup</warmupStartSound>
-		<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
-		<disableGizmoWhileUndrafted>true</disableGizmoWhileUndrafted>
-		<verbProperties>
-			<verbClass>Verb_CastAbility</verbClass>
-			<requireLineOfSight>true</requireLineOfSight>
-			<range>9.9</range>
-			<warmupTime>0.5</warmupTime>
-			<soundCast>FireSpew_Resolve</soundCast>
-			<targetParams>
-				<canTargetLocations>true</canTargetLocations>
-			</targetParams>
-		</verbProperties>
-		<comps>
-			<li Class="CompProperties_AbilityFireSpew">
-				<range>9.9</range>
-				<lineWidthEnd>3</lineWidthEnd>
-				<filthDef>Filth_Ash</filthDef>
-				<damAmount>12</damAmount>
-				<effecterDef>Fire_Spew</effecterDef>
-				<canHitFilledCells>true</canHitFilledCells>
-			</li>
-			<li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
-				<maxCharges>1</maxCharges>
-				<ammoDef>Chemfuel</ammoDef>
-				<ammoCountPerCharge>10</ammoCountPerCharge>
-				<soundReload>Standard_Reload</soundReload>
-				<chargeNoun>flamer charge</chargeNoun>
-			</li>
-		</comps>
-	</AbilityDef>
-
-	<AbilityDef>
-		<defName>RobCo_HeavyFlamer</defName>
-		<label>heavy flamer</label>
-		<description>Expends stored napalm to project a longer, hotter incendiary burst.</description>
-		<iconPath>UI/Abilities/FireSpew</iconPath>
-		<aiCanUse>true</aiCanUse>
-		<ai_IsIncendiary>true</ai_IsIncendiary>
-		<cooldownTicksRange>480~480</cooldownTicksRange>
-		<warmupStartSound>FireSpew_Warmup</warmupStartSound>
-		<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
-		<disableGizmoWhileUndrafted>true</disableGizmoWhileUndrafted>
-		<verbProperties>
-			<verbClass>Verb_CastAbility</verbClass>
-			<requireLineOfSight>true</requireLineOfSight>
-			<range>18</range>
-			<warmupTime>0.5</warmupTime>
-			<soundCast>FireSpew_Resolve</soundCast>
-			<targetParams>
-				<canTargetLocations>true</canTargetLocations>
-			</targetParams>
-		</verbProperties>
-		<comps>
-			<li Class="CompProperties_AbilityFireSpew">
-				<range>18</range>
-				<lineWidthEnd>3</lineWidthEnd>
-				<filthDef>Filth_Ash</filthDef>
-				<damAmount>12</damAmount>
-				<effecterDef>Fire_Spew</effecterDef>
-				<canHitFilledCells>true</canHitFilledCells>
-			</li>
-			<li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
-				<maxCharges>3</maxCharges>
-				<ammoDef>Chemfuel</ammoDef>
-				<ammoCountPerCharge>20</ammoCountPerCharge>
-				<soundReload>Standard_Reload</soundReload>
-				<chargeNoun>heavy flamer charge</chargeNoun>
-			</li>
-		</comps>
-	</AbilityDef>
-
-	<AbilityDef>
-		<defName>RobCo_SecuritronRocketSalvo</defName>
-		<label>rocket salvo</label>
-		<description>Launches a five-rocket saturation strike.</description>
-		<iconPath>FIP-RobCo/Weapons/Sentry/RobCo_SentryRocketLauncher</iconPath>
-		<aiCanUse>true</aiCanUse>
-		<cooldownTicksRange>1800~1800</cooldownTicksRange>
-		<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
-		<showPsycastEffects>false</showPsycastEffects>
-		<verbProperties>
-			<verbClass>Verb_CastAbility</verbClass>
-			<requireLineOfSight>false</requireLineOfSight>
-			<range>34</range>
-			<minRange>8</minRange>
-			<warmupTime>1.5</warmupTime>
-			<soundCast>Shot_IncendiaryLauncher</soundCast>
-			<targetParams>
-				<canTargetLocations>true</canTargetLocations>
-				<canTargetBuildings>true</canTargetBuildings>
-			</targetParams>
-		</verbProperties>
-		<comps>
-			<li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
-				<projectileDef>RobCo_Bullet_SecuritronRocket</projectileDef>
-				<forcedMissRadius>1.8</forcedMissRadius>
-				<ticksBetweenBurstShots>10</ticksBetweenBurstShots>
-				<burstShotCount>5</burstShotCount>
-				<usesCharges>false</usesCharges>
-			</li>
-		</comps>
-	</AbilityDef>
-
-	<AbilityDef>
-		<defName>RobCo_SentrybotRocketSalvo</defName>
-		<label>rocket salvo</label>
-		<description>Launches six demolition rockets in a saturation strike.</description>
-		<iconPath>FIP-RobCo/Weapons/Sentry/RobCo_SentryRocketLauncher</iconPath>
-		<aiCanUse>true</aiCanUse>
-		<cooldownTicksRange>1200~1200</cooldownTicksRange>
-		<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
-		<showPsycastEffects>false</showPsycastEffects>
-		<verbProperties>
-			<verbClass>Verb_CastAbility</verbClass>
-			<requireLineOfSight>false</requireLineOfSight>
-			<range>35.9</range>
-			<minRange>12</minRange>
-			<warmupTime>2.5</warmupTime>
-			<soundCast>InfernoCannon_Fire</soundCast>
-			<targetParams>
-				<canTargetLocations>true</canTargetLocations>
-				<canTargetBuildings>true</canTargetBuildings>
-			</targetParams>
-		</verbProperties>
-		<comps>
-			<li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
-				<projectileDef>RobCo_Bullet_SentryRocket</projectileDef>
-				<forcedMissRadius>2.9</forcedMissRadius>
-				<ticksBetweenBurstShots>20</ticksBetweenBurstShots>
-				<burstShotCount>6</burstShotCount>
-				<usesCharges>false</usesCharges>
-			</li>
-		</comps>
-	</AbilityDef>
-
-	<AbilityDef>
-		<defName>RobCo_DeathbotFlamer</defName>
-		<label>heavy flamer</label>
-		<description>Projects a short-range incendiary burst from the Deathbot's integrated flamer.</description>
-		<iconPath>UI/Abilities/FireSpew</iconPath>
-		<aiCanUse>true</aiCanUse>
-		<ai_IsIncendiary>true</ai_IsIncendiary>
-		<cooldownTicksRange>1200~1200</cooldownTicksRange>
-		<warmupStartSound>FireSpew_Warmup</warmupStartSound>
-		<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
-		<disableGizmoWhileUndrafted>true</disableGizmoWhileUndrafted>
-		<verbProperties>
-			<verbClass>Verb_CastAbility</verbClass>
-			<requireLineOfSight>true</requireLineOfSight>
-			<range>10</range>
-			<warmupTime>0.5</warmupTime>
-			<soundCast>FireSpew_Resolve</soundCast>
-			<targetParams>
-				<canTargetLocations>true</canTargetLocations>
-			</targetParams>
-		</verbProperties>
-		<comps>
-			<li Class="CompProperties_AbilityFireSpew">
-				<range>10</range>
-				<lineWidthEnd>3</lineWidthEnd>
-				<filthDef>Filth_Ash</filthDef>
-				<damAmount>12</damAmount>
-				<effecterDef>Fire_Spew</effecterDef>
-				<canHitFilledCells>true</canHitFilledCells>
-			</li>
-		</comps>
-	</AbilityDef>
-
-	<AbilityDef>
-		<defName>RobCo_LibertyPrimeNukeThrow</defName>
-		<label>mini-nuke throw</label>
-		<description>Hurls a mini-nuke in a high arc.</description>
-		<iconPath>FIP-RobCo/Misc/RobCo_NukeUI</iconPath>
-		<aiCanUse>true</aiCanUse>
-		<cooldownTicksRange>1800~1800</cooldownTicksRange>
-		<displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
-		<showPsycastEffects>false</showPsycastEffects>
-		<verbProperties>
-			<verbClass>Verb_CastAbility</verbClass>
-			<requireLineOfSight>false</requireLineOfSight>
-			<range>40</range>
-			<minRange>10</minRange>
-			<warmupTime>2.4</warmupTime>
-			<soundCast>Shot_IncendiaryLauncher</soundCast>
-			<targetParams>
-				<canTargetLocations>true</canTargetLocations>
-				<canTargetBuildings>true</canTargetBuildings>
-			</targetParams>
-		</verbProperties>
-		<comps>
-			<li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
-				<projectileDef>RobCo_Bullet_LibertyPrimeMiniNuke</projectileDef>
-				<forcedMissRadius>2.5</forcedMissRadius>
-				<burstShotCount>1</burstShotCount>
-				<maxCharges>2</maxCharges>
-				<soundReload>Standard_Reload</soundReload>
-				<chargeNoun>nuke</chargeNoun>
-				<ammoDef>Uranium</ammoDef>
-				<ammoCountPerCharge>50</ammoCountPerCharge>
-			</li>
-		</comps>
-	</AbilityDef>
-
-	<AbilityDef>
-		<defName>RobCo_AssaultronStealthField</defName>
-		<label>stealth field</label>
-		<description>Activates an onboard refraction field and briefly renders the unit almost impossible to see.</description>
-		<iconPath>FIP-RobCo/Misc/RobCo_AssaultronStealthUI</iconPath>
-		<aiCanUse>true</aiCanUse>
-		<hostile>false</hostile>
-		<targetRequired>false</targetRequired>
-		<casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
-		<cooldownTicksRange>60000~60000</cooldownTicksRange>
-		<statBases>
-			<Ability_Duration>15</Ability_Duration>
-		</statBases>
-		<verbProperties>
-			<verbClass>Verb_CastAbility</verbClass>
-			<drawAimPie>false</drawAimPie>
-			<requireLineOfSight>false</requireLineOfSight>
-			<nonInterruptingSelfCast>true</nonInterruptingSelfCast>
-			<warmupTime>0.5</warmupTime>
-			<range>0</range>
-			<targetable>false</targetable>
-			<targetParams>
-				<canTargetSelf>True</canTargetSelf>
-			</targetParams>
-		</verbProperties>
-		<comps>
-			<li Class="CompProperties_AbilityGiveHediff">
-				<compClass>CompAbilityEffect_GiveHediff</compClass>
-				<hediffDef>PsychicInvisibility</hediffDef>
-			</li>
-		</comps>
-	</AbilityDef>
-
-	<HediffDef>
-		<defName>RobCo_WarMachineLiberatorUplink</defName>
-		<label>war machine uplink</label>
-		<description>Receives a combat uplink from a nearby War Machine.</description>
-		<hediffClass>HediffWithComps</hediffClass>
-		<isBad>false</isBad>
-		<stages>
-			<li>
-				<label>war machine uplink</label>
-				<statOffsets>
-					<MeleeDamageFactor>1</MeleeDamageFactor>
-					<RangedCooldownFactor>-0.5</RangedCooldownFactor>
-					<IncomingDamageFactor>-0.5</IncomingDamageFactor>
-				</statOffsets>
-			</li>
-		</stages>
-	</HediffDef>
-
-	<HediffDef>
-		<defName>RobCo_EyebotTargetingUplink</defName>
-		<label>eyebot targeting uplink</label>
-		<description>Receives targeting data from a nearby Eyebot.</description>
-		<hediffClass>HediffWithComps</hediffClass>
-		<isBad>false</isBad>
-		<stages>
-			<li>
-				<label>eyebot targeting uplink</label>
-				<statOffsets>
-					<ShootingAccuracyPawn>5</ShootingAccuracyPawn>
-				</statOffsets>
-			</li>
-		</stages>
-	</HediffDef>
+  <AbilityDef>
+    <defName>RobCo_LightFlamer</defName>
+    <label>light flamer</label>
+    <description>Expends a napalm charge to spray a close-range incendiary burst.</description>
+    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <aiCanUse>true</aiCanUse>
+    <ai_IsIncendiary>true</ai_IsIncendiary>
+    <cooldownTicksRange>240~240</cooldownTicksRange>
+    <warmupStartSound>FireSpew_Warmup</warmupStartSound>
+    <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>true</disableGizmoWhileUndrafted>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <requireLineOfSight>true</requireLineOfSight>
+      <range>9.9</range>
+      <warmupTime>0.5</warmupTime>
+      <soundCast>FireSpew_Resolve</soundCast>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityFireSpew">
+        <range>9.9</range>
+        <lineWidthEnd>3</lineWidthEnd>
+        <filthDef>Filth_Ash</filthDef>
+        <damAmount>12</damAmount>
+        <effecterDef>Fire_Spew</effecterDef>
+        <canHitFilledCells>true</canHitFilledCells>
+      </li>
+      <li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
+        <maxCharges>1</maxCharges>
+        <ammoDef>Chemfuel</ammoDef>
+        <ammoCountPerCharge>10</ammoCountPerCharge>
+        <soundReload>Standard_Reload</soundReload>
+        <chargeNoun>flamer charge</chargeNoun>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>RobCo_HeavyFlamer</defName>
+    <label>heavy flamer</label>
+    <description>Expends stored napalm to project a longer, hotter incendiary burst.</description>
+    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <aiCanUse>true</aiCanUse>
+    <ai_IsIncendiary>true</ai_IsIncendiary>
+    <cooldownTicksRange>480~480</cooldownTicksRange>
+    <warmupStartSound>FireSpew_Warmup</warmupStartSound>
+    <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>true</disableGizmoWhileUndrafted>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <requireLineOfSight>true</requireLineOfSight>
+      <range>18</range>
+      <warmupTime>0.5</warmupTime>
+      <soundCast>FireSpew_Resolve</soundCast>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityFireSpew">
+        <range>18</range>
+        <lineWidthEnd>3</lineWidthEnd>
+        <filthDef>Filth_Ash</filthDef>
+        <damAmount>12</damAmount>
+        <effecterDef>Fire_Spew</effecterDef>
+        <canHitFilledCells>true</canHitFilledCells>
+      </li>
+      <li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
+        <maxCharges>3</maxCharges>
+        <ammoDef>Chemfuel</ammoDef>
+        <ammoCountPerCharge>20</ammoCountPerCharge>
+        <soundReload>Standard_Reload</soundReload>
+        <chargeNoun>heavy flamer charge</chargeNoun>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>RobCo_SecuritronRocketSalvo</defName>
+    <label>rocket salvo</label>
+    <description>Launches a five-rocket saturation strike.</description>
+    <iconPath>FIP-RobCo/Weapons/Sentry/RobCo_SentryRocketLauncher</iconPath>
+    <aiCanUse>true</aiCanUse>
+    <cooldownTicksRange>1800~1800</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+    <showPsycastEffects>false</showPsycastEffects>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <requireLineOfSight>false</requireLineOfSight>
+      <range>34</range>
+      <minRange>8</minRange>
+      <warmupTime>1.5</warmupTime>
+      <soundCast>Shot_IncendiaryLauncher</soundCast>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
+        <projectileDef>RobCo_Bullet_SecuritronRocket</projectileDef>
+        <forcedMissRadius>1.8</forcedMissRadius>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <burstShotCount>5</burstShotCount>
+        <usesCharges>false</usesCharges>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>RobCo_SentrybotRocketSalvo</defName>
+    <label>rocket salvo</label>
+    <description>Launches six demolition rockets in a saturation strike.</description>
+    <iconPath>FIP-RobCo/Weapons/Sentry/RobCo_SentryRocketLauncher</iconPath>
+    <aiCanUse>true</aiCanUse>
+    <cooldownTicksRange>1200~1200</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+    <showPsycastEffects>false</showPsycastEffects>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <requireLineOfSight>false</requireLineOfSight>
+      <range>35.9</range>
+      <minRange>12</minRange>
+      <warmupTime>2.5</warmupTime>
+      <soundCast>InfernoCannon_Fire</soundCast>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
+        <projectileDef>RobCo_Bullet_SentryRocket</projectileDef>
+        <forcedMissRadius>2.9</forcedMissRadius>
+        <ticksBetweenBurstShots>20</ticksBetweenBurstShots>
+        <burstShotCount>6</burstShotCount>
+        <usesCharges>false</usesCharges>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>RobCo_DeathbotFlamer</defName>
+    <label>heavy flamer</label>
+    <description>Projects a short-range incendiary burst from the Deathbot's integrated flamer.</description>
+    <iconPath>UI/Abilities/FireSpew</iconPath>
+    <aiCanUse>true</aiCanUse>
+    <ai_IsIncendiary>true</ai_IsIncendiary>
+    <cooldownTicksRange>1200~1200</cooldownTicksRange>
+    <warmupStartSound>FireSpew_Warmup</warmupStartSound>
+    <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+    <disableGizmoWhileUndrafted>true</disableGizmoWhileUndrafted>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <requireLineOfSight>true</requireLineOfSight>
+      <range>10</range>
+      <warmupTime>0.5</warmupTime>
+      <soundCast>FireSpew_Resolve</soundCast>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityFireSpew">
+        <range>10</range>
+        <lineWidthEnd>3</lineWidthEnd>
+        <filthDef>Filth_Ash</filthDef>
+        <damAmount>12</damAmount>
+        <effecterDef>Fire_Spew</effecterDef>
+        <canHitFilledCells>true</canHitFilledCells>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>RobCo_LibertyPrimeNukeThrow</defName>
+    <label>mini-nuke throw</label>
+    <description>Hurls a mini-nuke in a high arc.</description>
+    <iconPath>FIP-RobCo/Misc/RobCo_NukeUI</iconPath>
+    <aiCanUse>true</aiCanUse>
+    <cooldownTicksRange>1800~1800</cooldownTicksRange>
+    <displayGizmoWhileUndrafted>false</displayGizmoWhileUndrafted>
+    <showPsycastEffects>false</showPsycastEffects>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <requireLineOfSight>false</requireLineOfSight>
+      <range>40</range>
+      <minRange>10</minRange>
+      <warmupTime>2.4</warmupTime>
+      <soundCast>Shot_IncendiaryLauncher</soundCast>
+      <targetParams>
+        <canTargetLocations>true</canTargetLocations>
+        <canTargetBuildings>true</canTargetBuildings>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="FIP.RobCo.CompProperties_AbilityLaunchProjectileMultiple">
+        <projectileDef>RobCo_Bullet_LibertyPrimeMiniNuke</projectileDef>
+        <forcedMissRadius>2.5</forcedMissRadius>
+        <burstShotCount>1</burstShotCount>
+        <maxCharges>2</maxCharges>
+        <soundReload>Standard_Reload</soundReload>
+        <chargeNoun>nuke</chargeNoun>
+        <ammoDef>Uranium</ammoDef>
+        <ammoCountPerCharge>50</ammoCountPerCharge>
+      </li>
+    </comps>
+  </AbilityDef>
+  <AbilityDef>
+    <defName>RobCo_AssaultronStealthField</defName>
+    <label>stealth field</label>
+    <description>Activates an onboard refraction field and briefly renders the unit almost impossible to see.</description>
+    <iconPath>FIP-RobCo/Misc/RobCo_AssaultronStealthUI</iconPath>
+    <aiCanUse>true</aiCanUse>
+    <hostile>false</hostile>
+    <targetRequired>false</targetRequired>
+    <casterMustBeCapableOfViolence>false</casterMustBeCapableOfViolence>
+    <cooldownTicksRange>60000~60000</cooldownTicksRange>
+    <statBases>
+      <Ability_Duration>15</Ability_Duration>
+    </statBases>
+    <verbProperties>
+      <verbClass>Verb_CastAbility</verbClass>
+      <drawAimPie>false</drawAimPie>
+      <requireLineOfSight>false</requireLineOfSight>
+      <nonInterruptingSelfCast>true</nonInterruptingSelfCast>
+      <warmupTime>0.5</warmupTime>
+      <range>0</range>
+      <targetable>false</targetable>
+      <targetParams>
+        <canTargetSelf>True</canTargetSelf>
+      </targetParams>
+    </verbProperties>
+    <comps>
+      <li Class="CompProperties_AbilityGiveHediff">
+        <compClass>CompAbilityEffect_GiveHediff</compClass>
+        <hediffDef>PsychicInvisibility</hediffDef>
+      </li>
+    </comps>
+  </AbilityDef>
+  <HediffDef>
+    <defName>RobCo_WarMachineLiberatorUplink</defName>
+    <label>war machine uplink</label>
+    <description>Receives a combat uplink from a nearby War Machine.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <label>war machine uplink</label>
+        <statOffsets>
+          <MeleeDamageFactor>1</MeleeDamageFactor>
+          <RangedCooldownFactor>-0.5</RangedCooldownFactor>
+          <IncomingDamageFactor>-0.5</IncomingDamageFactor>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>90~90</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>RobCo_EyebotTargetingUplink</defName>
+    <label>eyebot targeting uplink</label>
+    <description>Receives targeting data from a nearby Eyebot.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <label>eyebot targeting uplink</label>
+        <statOffsets>
+          <ShootingAccuracyPawn>5</ShootingAccuracyPawn>
+        </statOffsets>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>90~90</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>RobCo_QueenScorpionUplink</defName>
+    <label>queen targeting uplink</label>
+    <description>A nearby allied queen coordinates this roboscorpion. The uplink fades without a live, active source.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <RangedCooldownFactor>0.8</RangedCooldownFactor>
+          <IncomingDamageFactor>0.85</IncomingDamageFactor>
+        </statFactors>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>90~90</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>RobCo_PacificatorLogistics</defName>
+    <label>pacificator logistics</label>
+    <description>An allied Pacificator coordinates mechanoid movement and work across this map.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <MoveSpeed>1.1</MoveSpeed>
+          <WorkSpeedGlobal>1.1</WorkSpeedGlobal>
+        </statFactors>
+      </li>
+    </stages>
+    <comps>
+      <li Class="HediffCompProperties_Disappears">
+        <disappearsAfterTicks>90~90</disappearsAfterTicks>
+      </li>
+    </comps>
+  </HediffDef>
+  <HediffDef>
+    <defName>RobCo_CourserCombatFrame</defName>
+    <label>courser combat frame</label>
+    <description>Reinforced prototype synthetic tissues protect this Courser-grade operative.</description>
+    <hediffClass>HediffWithComps</hediffClass>
+    <isBad>false</isBad>
+    <stages>
+      <li>
+        <statFactors>
+          <IncomingDamageFactor>0.5</IncomingDamageFactor>
+        </statFactors>
+        <statOffsets>
+          <ArmorRating_Sharp>.6</ArmorRating_Sharp>
+          <ArmorRating_Blunt>.35</ArmorRating_Blunt>
+          <ArmorRating_Heat>.5</ArmorRating_Heat>
+        </statOffsets>
+      </li>
+    </stages>
+  </HediffDef>
 </Defs>

@@ -1,8 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
-  <!-- Shared symbiote material  -->
-
   <ThingDef>
     <defName>WestTek_PlantSymbiote</defName>
     <label>plant symbiote</label>
@@ -19,12 +16,17 @@
     <alwaysHaulable>true</alwaysHaulable>
     <tickerType>Never</tickerType>
     <graphicData>
-      <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
-      
-      
-    <costList><Uranium>100</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
+    <costList>
+      <Uranium>100</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
       <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
       <recipeUsers>
         <li>DrugLab</li>
@@ -32,9 +34,6 @@
       <workAmount>1200</workAmount>
     </recipeMaker>
   </ThingDef>
-
-  <!-- Plant replacement Hediffs -->
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantEye</defName>
     <label>symbiotic plant eye</label>
@@ -53,7 +52,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_PhotosyntheticPlantEye</defName>
     <label>photosynthetic plant eye</label>
@@ -72,7 +70,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantEar</defName>
     <label>symbiotic plant ear</label>
@@ -91,7 +88,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_ResonantPlantEar</defName>
     <label>resonant plant ear</label>
@@ -110,7 +106,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantNose</defName>
     <label>symbiotic plant nose</label>
@@ -129,7 +124,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_BlossomingPlantNose</defName>
     <label>blossoming plant nose</label>
@@ -148,7 +142,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantJaw</defName>
     <label>symbiotic plant jaw</label>
@@ -167,7 +160,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_ThornedPlantJaw</defName>
     <label>thorned plant jaw</label>
@@ -186,7 +178,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantTongue</defName>
     <label>symbiotic plant tongue</label>
@@ -205,7 +196,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_NectarPlantTongue</defName>
     <label>nectar plant tongue</label>
@@ -224,7 +214,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_ParasiticPlantArm</defName>
     <label>parasitic plant arm</label>
@@ -243,7 +232,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_TendrilPlantArm</defName>
     <label>tendril plant arm</label>
@@ -262,7 +250,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantHand</defName>
     <label>symbiotic plant hand</label>
@@ -281,7 +268,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_RootedPlantHand</defName>
     <label>rooted plant hand</label>
@@ -300,7 +286,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantLeg</defName>
     <label>symbiotic plant leg</label>
@@ -319,7 +304,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SpringvinePlantLeg</defName>
     <label>springvine plant leg</label>
@@ -338,7 +322,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantFoot</defName>
     <label>symbiotic plant foot</label>
@@ -357,7 +340,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_ClingingPlantFoot</defName>
     <label>clinging plant foot</label>
@@ -376,7 +358,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantSpine</defName>
     <label>symbiotic plant spine</label>
@@ -395,7 +376,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_BracingPlantSpine</defName>
     <label>bracing plant spine</label>
@@ -414,7 +394,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantStomach</defName>
     <label>symbiotic plant stomach</label>
@@ -433,7 +412,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_ReprocessorPlantStomach</defName>
     <label>reprocessor plant stomach</label>
@@ -452,7 +430,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantHeart</defName>
     <label>symbiotic plant heart</label>
@@ -471,7 +448,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_RootedPlantHeart</defName>
     <label>rooted plant heart</label>
@@ -490,7 +466,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantLung</defName>
     <label>symbiotic plant lung</label>
@@ -509,7 +484,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_FilteringPlantLung</defName>
     <label>filtering plant lung</label>
@@ -528,7 +502,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_SymbioticPlantKidney</defName>
     <label>symbiotic plant kidney</label>
@@ -547,7 +520,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
   <HediffDef ParentName="AddedBodyPartBase">
     <defName>WestTek_DetoxifyingPlantKidney</defName>
     <label>detoxifying plant kidney</label>
@@ -566,9 +538,6 @@
       </li>
     </modExtensions>
   </HediffDef>
-
-  <!-- Installation recipes  -->
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantEye</defName>
     <label>install symbiotic plant eye</label>
@@ -577,13 +546,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2500</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Eye</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Eye</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantEye</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallPhotosyntheticPlantEye</defName>
     <label>install photosynthetic plant eye</label>
@@ -592,13 +575,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2500</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Eye</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Eye</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_PhotosyntheticPlantEye</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantEar</defName>
     <label>install symbiotic plant ear</label>
@@ -607,13 +604,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2300</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Ear</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Ear</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantEar</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallResonantPlantEar</defName>
     <label>install resonant plant ear</label>
@@ -622,13 +633,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2300</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Ear</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Ear</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_ResonantPlantEar</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantNose</defName>
     <label>install symbiotic plant nose</label>
@@ -637,13 +662,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2200</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Nose</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Nose</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantNose</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallBlossomingPlantNose</defName>
     <label>install blossoming plant nose</label>
@@ -652,13 +691,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2200</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Nose</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Nose</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_BlossomingPlantNose</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantJaw</defName>
     <label>install symbiotic plant jaw</label>
@@ -667,13 +720,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2600</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Jaw</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Jaw</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantJaw</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallThornedPlantJaw</defName>
     <label>install thorned plant jaw</label>
@@ -682,13 +749,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2600</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Jaw</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Jaw</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_ThornedPlantJaw</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantTongue</defName>
     <label>install symbiotic plant tongue</label>
@@ -697,13 +778,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2200</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Tongue</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Tongue</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantTongue</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallNectarPlantTongue</defName>
     <label>install nectar plant tongue</label>
@@ -712,13 +807,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2200</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Tongue</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Tongue</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_NectarPlantTongue</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallParasiticPlantArm</defName>
     <label>install parasitic plant arm</label>
@@ -727,13 +836,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3000</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Arm</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Arm</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_ParasiticPlantArm</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallTendrilPlantArm</defName>
     <label>install tendril plant arm</label>
@@ -742,13 +865,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3000</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Arm</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Arm</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_TendrilPlantArm</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantHand</defName>
     <label>install symbiotic plant hand</label>
@@ -757,13 +894,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2500</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Hand</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Hand</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantHand</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallRootedPlantHand</defName>
     <label>install rooted plant hand</label>
@@ -772,13 +923,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2500</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Hand</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Hand</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_RootedPlantHand</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantLeg</defName>
     <label>install symbiotic plant leg</label>
@@ -787,13 +952,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3000</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Leg</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Leg</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantLeg</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSpringvinePlantLeg</defName>
     <label>install springvine plant leg</label>
@@ -802,13 +981,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3000</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Leg</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Leg</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SpringvinePlantLeg</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantFoot</defName>
     <label>install symbiotic plant foot</label>
@@ -817,13 +1010,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2300</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Foot</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Foot</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantFoot</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallClingingPlantFoot</defName>
     <label>install clinging plant foot</label>
@@ -832,13 +1039,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>2300</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Foot</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Foot</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_ClingingPlantFoot</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantSpine</defName>
     <label>install symbiotic plant spine</label>
@@ -847,13 +1068,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3500</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Spine</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Spine</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantSpine</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallBracingPlantSpine</defName>
     <label>install bracing plant spine</label>
@@ -862,13 +1097,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3500</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Spine</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Spine</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_BracingPlantSpine</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantStomach</defName>
     <label>install symbiotic plant stomach</label>
@@ -877,13 +1126,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3200</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Stomach</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Stomach</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantStomach</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallReprocessorPlantStomach</defName>
     <label>install reprocessor plant stomach</label>
@@ -892,13 +1155,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3200</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Stomach</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Stomach</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_ReprocessorPlantStomach</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantHeart</defName>
     <label>install symbiotic plant heart</label>
@@ -907,13 +1184,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3500</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Heart</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Heart</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantHeart</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallRootedPlantHeart</defName>
     <label>install rooted plant heart</label>
@@ -922,13 +1213,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3500</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Heart</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Heart</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_RootedPlantHeart</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantLung</defName>
     <label>install symbiotic plant lung</label>
@@ -937,13 +1242,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3300</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Lung</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Lung</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantLung</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallFilteringPlantLung</defName>
     <label>install filtering plant lung</label>
@@ -952,13 +1271,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3300</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Lung</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Lung</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_FilteringPlantLung</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallSymbioticPlantKidney</defName>
     <label>install symbiotic plant kidney</label>
@@ -967,13 +1300,27 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3200</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Kidney</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Kidney</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_SymbioticPlantKidney</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
   <RecipeDef ParentName="SurgeryInstallBodyPartArtificialBase">
     <defName>WestTek_InstallDetoxifyingPlantKidney</defName>
     <label>install detoxifying plant kidney</label>
@@ -982,11 +1329,25 @@
     <workerClass>FIP.WestTek.Recipe_InstallFloraSymbiote</workerClass>
     <workAmount>3200</workAmount>
     <researchPrerequisite>WestTek_FloraMutation</researchPrerequisite>
-    <ingredients><li><filter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></filter><count>1</count></li></ingredients>
-    <fixedIngredientFilter><thingDefs><li>WestTek_PlantSymbiote</li></thingDefs></fixedIngredientFilter>
-    <appliedOnFixedBodyParts><li>Kidney</li></appliedOnFixedBodyParts>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>WestTek_PlantSymbiote</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>WestTek_PlantSymbiote</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <appliedOnFixedBodyParts>
+      <li>Kidney</li>
+    </appliedOnFixedBodyParts>
     <addsHediff>WestTek_DetoxifyingPlantKidney</addsHediff>
     <isViolation>true</isViolation>
   </RecipeDef>
-
 </Defs>

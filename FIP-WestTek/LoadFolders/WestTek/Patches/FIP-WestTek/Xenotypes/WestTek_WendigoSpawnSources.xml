@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/PawnKindDef[@Name="SanguophageBase"]/label</xpath>
+    <value>
+      <label>wendigo</label>
+    </value>
+  </Operation>
+  <Operation Class="FIP.WestTek.PatchOperationRemapXenotypes">
+    <xpath>/Defs/PawnKindDef[@Name="SanguophageBase"]/xenotypeSet/xenotypeChances</xpath>
+    <source>Sanguophage</source>
+  </Operation>
+</Patch>

@@ -1,15 +1,15 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <TraitDef>
     <defName>WestTek_NightkinSchizophrenia</defName>
-    <description>Violent hallucinations and dissociation associated with advanced Nightkin instability.</description>
+    <description>Nightkin instability raises the risk of mental breaks and makes social interactions less effective.</description>
     <commonality>0</commonality>
     <degreeDatas>
       <li>
         <label>nightkin schizophrenia</label>
-        <description>This pawn is prone to volatile dissociation, extended wandering, and aggressive mental collapse.</description>
+        <description>This pawn has a higher mental break threshold and reduced social impact.</description>
         <statOffsets>
-          <MentalBreakThreshold>-0.08</MentalBreakThreshold>
+          <MentalBreakThreshold>0.08</MentalBreakThreshold>
           <SocialImpact>-0.1</SocialImpact>
         </statOffsets>
       </li>
@@ -19,7 +19,7 @@
     <defName>WestTek_NightkinInvisibility</defName>
     <label>nightkin invisibility</label>
     <description>Trigger a Nightkin stealth field and briefly vanish from sight.</description>
-    <iconPath>FIP-WestTek/Misc/WestTek_Placeholder</iconPath>
+    <iconPath>FIP-WestTek/Misc/WestTek_DefaultIcon</iconPath>
     <cooldownTicksRange>60000~60000</cooldownTicksRange>
     <writeCombatLog>True</writeCombatLog>
     <hotKey>Misc12</hotKey>
@@ -54,7 +54,7 @@
     <defName>WestTek_Gene_Nightkin</defName>
     <label>nightkin stealth field</label>
     <description>Forced Evolutionary Virus and stealth-field instability have fused into a Nightkin phenotype. Carriers turn blue, can trigger a self-camouflaging invisibility field, and suffer the dissociative schizophrenia common to advanced Nightkin degeneration.</description>
-    <iconPath>FIP-WestTek/Misc/WestTek_Placeholder</iconPath>
+    <iconPath>FIP-WestTek/Misc/WestTek_DefaultIcon</iconPath>
     <displayCategory>Archite</displayCategory>
     <displayOrderInCategory>210</displayOrderInCategory>
     <skinColorOverride>(55, 111, 170)</skinColorOverride>

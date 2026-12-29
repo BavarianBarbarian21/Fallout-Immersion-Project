@@ -1,42 +1,35 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-
-  <!-- Pack Rat -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/PawnKindDef[defName="Muffalo"]/lifeStages/li[1]/bodyGraphicData/texPath</xpath>
     <value>
       <texPath>FIP-Arktos/Animals/PackRat/Arktos_PackRat_Baby</texPath>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/PawnKindDef[defName="Muffalo"]/lifeStages/li[position() &gt; 1]/bodyGraphicData/texPath</xpath>
     <value>
       <texPath>FIP-Arktos/Animals/PackRat/Adult</texPath>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/PawnKindDef[defName="Muffalo"]/lifeStages/li/bodyGraphicData/graphicClass</xpath>
     <match Class="PatchOperationRemove">
       <xpath>Defs/PawnKindDef[defName="Muffalo"]/lifeStages/li/bodyGraphicData/graphicClass</xpath>
     </match>
   </Operation>
-
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/PawnKindDef[defName="Muffalo"]/lifeStages/li[1]/bodyGraphicData</xpath>
     <value>
       <graphicClass>Graphic_Multi</graphicClass>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationAdd">
     <xpath>Defs/PawnKindDef[defName="Muffalo"]/lifeStages/li[position() &gt; 1]/bodyGraphicData</xpath>
     <value>
       <graphicClass>FIP.Arktos.Graphic_RandomDirectional</graphicClass>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/ThingDef[defName="Muffalo"]/uiIconPath</xpath>
     <match Class="PatchOperationReplace">
@@ -52,22 +45,18 @@
       </value>
     </nomatch>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/PawnKindDef[defName="Muffalo"]/lifeStages/li/femaleGraphicData</xpath>
     <match Class="PatchOperationRemove">
       <xpath>Defs/PawnKindDef[defName="Muffalo"]/lifeStages/li/femaleGraphicData</xpath>
     </match>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/PawnKindDef[defName="Muffalo"]/alternateGraphics | Defs/PawnKindDef[defName="Muffalo"]/alternateGraphicChance</xpath>
     <match Class="PatchOperationRemove">
       <xpath>Defs/PawnKindDef[defName="Muffalo"]/alternateGraphics | Defs/PawnKindDef[defName="Muffalo"]/alternateGraphicChance</xpath>
     </match>
   </Operation>
-
-  <!-- Cottonmouth -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/PawnKindDef[defName="Cobra"]/lifeStages/li/bodyGraphicData/texPath</xpath>
     <value>
@@ -78,11 +67,15 @@
     <xpath>Defs/PawnKindDef[defName="Cobra"]/lifeStages/li/bodyGraphicData/graphicClass</xpath>
     <match Class="PatchOperationReplace">
       <xpath>Defs/PawnKindDef[defName="Cobra"]/lifeStages/li/bodyGraphicData/graphicClass</xpath>
-      <value><graphicClass>Graphic_Multi</graphicClass></value>
+      <value>
+        <graphicClass>Graphic_Multi</graphicClass>
+      </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>Defs/PawnKindDef[defName="Cobra"]/lifeStages/li/bodyGraphicData</xpath>
-      <value><graphicClass>Graphic_Multi</graphicClass></value>
+      <value>
+        <graphicClass>Graphic_Multi</graphicClass>
+      </value>
     </nomatch>
   </Operation>
 </Patch>

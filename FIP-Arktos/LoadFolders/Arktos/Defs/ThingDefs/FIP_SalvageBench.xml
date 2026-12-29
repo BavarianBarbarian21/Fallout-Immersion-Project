@@ -1,62 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <ThingDef ParentName="BenchBase">
-    <defName>FIP_SalvageBench</defName>
-    <label>rubble sorting bench</label>
-    <description>A rugged manual workbench for carefully sorting urban rubble and recovering useful materials or pre-war relics.</description>
-    <thingClass>Building_WorkTable</thingClass>
-    <graphicData>
-      <texPath>Things/Building/Production/TableStonecutter</texPath>
-      <graphicClass>Graphic_Multi</graphicClass>
-      <drawSize>(3.5,1.5)</drawSize>
-      <shaderType>CutoutComplex</shaderType>
-    </graphicData>
-    <costStuffCount>60</costStuffCount>
-    <costList>
-      <Steel>25</Steel>
-    </costList>
-    <stuffCategories>
-      <li>Metallic</li>
-      <li>Woody</li>
-    </stuffCategories>
-    <altitudeLayer>Building</altitudeLayer>
-    <fillPercent>0.5</fillPercent>
-    <useHitPoints>true</useHitPoints>
-    <statBases>
-      <WorkToBuild>1800</WorkToBuild>
-      <MaxHitPoints>160</MaxHitPoints>
-      <Flammability>0.8</Flammability>
-      <Cleanliness>-3</Cleanliness>
-    </statBases>
-    <size>(3,1)</size>
-    <uiOrder>2310</uiOrder>
-    <passability>PassThroughOnly</passability>
-    <pathCost>50</pathCost>
-    <hasInteractionCell>true</hasInteractionCell>
-    <interactionCellOffset>(0,0,-1)</interactionCellOffset>
-    <surfaceType>Item</surfaceType>
-    <inspectorTabs>
-      <li>ITab_Bills</li>
-    </inspectorTabs>
-    <building>
-      <spawnedConceptLearnOpportunity>BillsTab</spawnedConceptLearnOpportunity>
-      <paintable>true</paintable>
-      <workTableRoomRole>Workshop</workTableRoomRole>
-      <workTableNotInRoomRoleFactor>0.8</workTableNotInRoomRoleFactor>
-    </building>
-    <comps>
-      <li Class="CompProperties_AffectedByFacilities">
-        <linkableFacilities>
-          <li>ToolCabinet</li>
-        </linkableFacilities>
-      </li>
-    </comps>
-    <designationHotKey>Misc9</designationHotKey>
-    <placeWorkers>
-      <li>PlaceWorker_ShowFacilitiesConnections</li>
-      <li>PlaceWorker_PreventInteractionSpotOverlap</li>
-    </placeWorkers>
-  </ThingDef>
   <ThingDef ParentName="UnfinishedBase">
     <defName>FIP_UnfinishedRubbleSearch</defName>
     <label>unfinished rubble search</label>
@@ -72,7 +15,7 @@
   <RecipeDef>
     <defName>FIP_SearchPileOfRubble</defName>
     <label>search rubble for junk</label>
-    <description>Search one pile of rubble for a random pre-war supply, component, rare material or collectible. Toxic waste or nothing may be found instead. The pile is consumed; no concrete bricks, wood or steel are recovered.</description>
+    <description>Search one pile of rubble for materials, pre-war supplies or a collectible. Each search has a 6% chance of an uncollected snow globe and a 15% chance of a bobblehead when available. Other searches recover small materials, supplies or toxic waste. Only an exhausted snow globe collection can leave its search result empty. The pile is consumed.</description>
     <jobString>Searching rubble for junk.</jobString>
     <unfinishedThingDef>FIP_UnfinishedRubbleSearch</unfinishedThingDef>
     <workAmount>3000</workAmount>
@@ -97,7 +40,6 @@
     </fixedIngredientFilter>
     <recipeUsers>
       <li>TableStonecutter</li>
-      <li>FIP_SalvageBench</li>
     </recipeUsers>
   </RecipeDef>
 </Defs>

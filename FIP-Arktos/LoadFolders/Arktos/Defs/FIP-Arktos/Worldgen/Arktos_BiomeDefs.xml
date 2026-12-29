@@ -1,4 +1,4 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <BiomeDef Name="Arktos_Nature" Abstract="True">
     <animalDensity>0</animalDensity>
@@ -36,14 +36,12 @@
       </li>
     </terrainsByFertility>
   </BiomeDef>
-
   <BiomeDef Name="Arktos_Urban" ParentName="Arktos_Nature" Abstract="True">
     <canAutoChoose>false</canAutoChoose>
     <generatesNaturally>false</generatesNaturally>
     <allowRoads>true</allowRoads>
     <allowPollution>true</allowPollution>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_SeaIce</defName>
     <label>sea ice</label>
@@ -144,7 +142,6 @@
       </li>
     </terrainPatchMakers>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_IceSheet</defName>
     <label>ice sheet</label>
@@ -232,7 +229,6 @@
       </li>
     </terrainsByFertility>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_GlacialPlain</defName>
     <label>glacial plain</label>
@@ -360,7 +356,6 @@
       </li>
     </terrainsByFertility>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Tundra</defName>
     <label>tundra</label>
@@ -497,7 +492,6 @@
     <mudTerrain>Gravel</mudTerrain>
     <riverbankTerrain>Gravel</riverbankTerrain>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Preserve</defName>
     <label>preserve</label>
@@ -575,15 +569,42 @@
     </fishTypes>
     <diseaseMtbDays>60</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Cat>0.20</Cat>
@@ -634,7 +655,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.10</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Creek</defName>
     <label>creek</label>
@@ -705,15 +725,42 @@
     </fishTypes>
     <diseaseMtbDays>45</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Duck>0.30</Duck>
@@ -755,7 +802,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.10</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_CentralValley</defName>
     <label>central valley</label>
@@ -816,16 +862,46 @@
     </fishTypes>
     <diseaseMtbDays>50</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Malaria</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Malaria</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <terrainsByFertility>
       <li>
@@ -869,7 +945,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.08</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_BrahminWoods</defName>
     <label>brahmin woods</label>
@@ -946,16 +1021,46 @@
     </fishTypes>
     <diseaseMtbDays>50</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Malaria</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Malaria</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Iguana>0.10</Iguana>
@@ -984,7 +1089,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.08</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Aqueduct</defName>
     <label>aqueduct</label>
@@ -1048,16 +1152,46 @@
     </fishTypes>
     <diseaseMtbDays>50</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Malaria</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Malaria</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <terrainsByFertility>
       <li>
@@ -1107,7 +1241,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.10</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Floodplains</defName>
     <label>floodplains</label>
@@ -1176,16 +1309,46 @@
     </fishTypes>
     <diseaseMtbDays>50</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Malaria</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Malaria</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <terrainsByFertility>
       <li>
@@ -1239,7 +1402,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.10</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Mojave</defName>
     <label>mojave</label>
@@ -1309,15 +1471,42 @@
     </fishTypes>
     <diseaseMtbDays>65</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <terrainsByFertility>
       <li>
@@ -1367,7 +1556,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.08</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Canyon</defName>
     <label>canyon</label>
@@ -1441,15 +1629,42 @@
     </fishTypes>
     <diseaseMtbDays>65</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <terrainsByFertility>
       <li>
@@ -1504,7 +1719,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.08</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Marina</defName>
     <label>marina</label>
@@ -1576,16 +1790,46 @@
     </fishTypes>
     <diseaseMtbDays>50</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Malaria</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Malaria</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Cat>0.18</Cat>
@@ -1616,7 +1860,6 @@
       <FCP_Animal_Mirelurk_King MayRequire="Rick.FCP.Animals">0.03</FCP_Animal_Mirelurk_King>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Redwood</defName>
     <label>redwood</label>
@@ -1694,15 +1937,42 @@
     </fishTypes>
     <diseaseMtbDays>60</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Cat>0.16</Cat>
@@ -1744,7 +2014,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.10</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Sequoia</defName>
     <label>sequoia</label>
@@ -1819,15 +2088,42 @@
     </fishTypes>
     <diseaseMtbDays>55</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Cat>0.14</Cat>
@@ -1868,7 +2164,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.08</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Divide</defName>
     <label>divide</label>
@@ -1933,15 +2228,42 @@
     </fishTypes>
     <diseaseMtbDays>90</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>40</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>40</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>40</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>40</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <terrainsByFertility>
       <li>
@@ -1986,7 +2308,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.06</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Mesa</defName>
     <label>mesa</label>
@@ -2058,15 +2379,42 @@
     </fishTypes>
     <diseaseMtbDays>88</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <terrainsByFertility>
       <li>
@@ -2110,7 +2458,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.06</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Urban">
     <defName>Arktos_Crater</defName>
     <forceRockTypes>
@@ -2128,13 +2475,34 @@
     <maxFishPopulation>0</maxFishPopulation>
     <diseaseMtbDays>90</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Iguana>0.08</Iguana>
@@ -2165,7 +2533,6 @@
     </extraGenSteps>
     <pollutionOffset>0.04</pollutionOffset>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Urban">
     <defName>Arktos_Ruin</defName>
     <forceRockTypes>
@@ -2248,15 +2615,42 @@
     </fishTypes>
     <diseaseMtbDays>70</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>55</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>55</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>55</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>55</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Raccoon>0.35</Raccoon>
@@ -2307,7 +2701,6 @@
     </extraGenSteps>
     <pollutionOffset>0.02</pollutionOffset>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Urban">
     <defName>Arktos_Wasteland</defName>
     <label>wasteland</label>
@@ -2383,15 +2776,42 @@
     </fishTypes>
     <diseaseMtbDays>70</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>55</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>55</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>55</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>55</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Raccoon>0.35</Raccoon>
@@ -2446,7 +2866,6 @@
     </extraGenSteps>
     <pollutionOffset>0.01</pollutionOffset>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Malpais</defName>
     <label>malpais</label>
@@ -2512,15 +2931,42 @@
     </fishTypes>
     <diseaseMtbDays>85</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>50</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>50</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Armadillo MayRequire="Ludeon.RimWorld.Odyssey">0.12</Armadillo>
@@ -2548,7 +2994,6 @@
       <FCP_Animal_Beachlurk MayRequire="Rick.FCP.Animals">0.06</FCP_Animal_Beachlurk>
     </coastalWildAnimals>
   </BiomeDef>
-
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_CranberryBog</defName>
     <label>cranberry bog</label>
@@ -2634,15 +3079,42 @@
     </fishTypes>
     <diseaseMtbDays>45</diseaseMtbDays>
     <diseases>
-      <li><diseaseInc>Disease_Flu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_Plague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_GutWorms</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_FibrousMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_SensoryMechanites</diseaseInc><commonality>30</commonality></li>
-      <li><diseaseInc>Disease_MuscleParasites</diseaseInc><commonality>60</commonality></li>
-      <li><diseaseInc>Disease_AnimalFlu</diseaseInc><commonality>100</commonality></li>
-      <li><diseaseInc>Disease_AnimalPlague</diseaseInc><commonality>80</commonality></li>
-      <li><diseaseInc>Disease_OrganDecay</diseaseInc><commonality>10</commonality></li>
+      <li>
+        <diseaseInc>Disease_Flu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_Plague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_GutWorms</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_FibrousMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_SensoryMechanites</diseaseInc>
+        <commonality>30</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_MuscleParasites</diseaseInc>
+        <commonality>60</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalFlu</diseaseInc>
+        <commonality>100</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_AnimalPlague</diseaseInc>
+        <commonality>80</commonality>
+      </li>
+      <li>
+        <diseaseInc>Disease_OrganDecay</diseaseInc>
+        <commonality>10</commonality>
+      </li>
     </diseases>
     <wildAnimals>
       <Megasloth>0.06</Megasloth>
@@ -2686,5 +3158,3 @@
     <mudTerrain>Marsh</mudTerrain>
   </BiomeDef>
 </Defs>
-
-

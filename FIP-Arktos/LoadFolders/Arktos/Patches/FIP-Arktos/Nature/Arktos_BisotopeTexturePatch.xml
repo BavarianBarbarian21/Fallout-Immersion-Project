@@ -1,21 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-
-  <!-- Bisotope -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/PawnKindDef[defName="Bison"]/lifeStages/li[position() &lt; 3]/bodyGraphicData/texPath</xpath>
     <value>
       <texPath>FIP-Arktos/Animals/Bisotope/Arktos_Bisotope_Young</texPath>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/PawnKindDef[defName="Bison"]/lifeStages/li[3]/bodyGraphicData/texPath</xpath>
     <value>
       <texPath>FIP-Arktos/Animals/Bisotope/Arktos_Bisotope_Male</texPath>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/PawnKindDef[defName="Bison"]/lifeStages/li/bodyGraphicData/graphicClass</xpath>
     <match Class="PatchOperationReplace">
@@ -31,7 +27,6 @@
       </value>
     </nomatch>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/PawnKindDef[defName="Bison"]/lifeStages/li[3]/femaleGraphicData</xpath>
     <match Class="PatchOperationReplace">
@@ -63,21 +58,18 @@
       </value>
     </nomatch>
   </Operation>
-
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/PawnKindDef[defName="Bison"]/lifeStages/li[position() &lt; 3]/dessicatedBodyGraphicData/texPath</xpath>
     <value>
       <texPath>FIP-Arktos/Animals/Bisotope/Arktos_Bisotope_Young_skeleton</texPath>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/PawnKindDef[defName="Bison"]/lifeStages/li[3]/dessicatedBodyGraphicData/texPath</xpath>
     <value>
       <texPath>FIP-Arktos/Animals/Bisotope/Arktos_Bisotope_Male_skeleton</texPath>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/PawnKindDef[defName="Bison"]/lifeStages/li/dessicatedBodyGraphicData/graphicClass</xpath>
     <match Class="PatchOperationReplace">
@@ -93,7 +85,6 @@
       </value>
     </nomatch>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>Defs/PawnKindDef[defName="Bison"]/lifeStages/li[3]/femaleDessicatedBodyGraphicData</xpath>
     <match Class="PatchOperationReplace">
@@ -117,5 +108,4 @@
       </value>
     </nomatch>
   </Operation>
-
 </Patch>

@@ -1,9 +1,9 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <Operation Class="FIP.WestTek.PatchOperationReplaceUnlessRestoreXenotypes">
+  <Operation Class="PatchOperationReplace">
     <xpath>Defs/FactionDef[defName="Empire"]/xenotypeSet</xpath>
     <value>
-      <xenotypeSet>
+      <xenotypeSet Inherit="False">
         <xenotypeChances>
           <WestTek_Xenotype_PureHumans MayRequire="FIP.WestTek">0.5</WestTek_Xenotype_PureHumans>
           <WestTek_Xenotype_VaultDweller MayRequire="FIP.WestTek">0.3</WestTek_Xenotype_VaultDweller>

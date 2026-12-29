@@ -3,7 +3,7 @@
   <ThingDef ParentName="ChunkRockBase">
     <defName>FIP_PileOfRubble</defName>
     <label>pile of rubble</label>
-    <description>A pile of broken stone and old construction material. Cut it into concrete bricks or consume it while searching for buried junk. The two stonecutter recipes recover different materials.</description>
+    <description>A pile of broken stone and old construction material. Cut it into concrete bricks or consume it while searching for materials, pre-war supplies and collectibles at a stonecutting workbench.</description>
     <thingClass>FIP.PrewarRelics.Thing_PileOfRubble</thingClass>
     <graphicData>
       <color>(112,108,102)</color>
@@ -33,7 +33,7 @@
       <isNaturalRock>true</isNaturalRock>
       <isResourceRock>false</isResourceRock>
       <mineableThing>FIP_PileOfRubble</mineableThing>
-      <mineableDropChance>0.25</mineableDropChance>
+      <mineableDropChance>0.5</mineableDropChance>
       <mineableYieldWasteable>false</mineableYieldWasteable>
       <smoothedThing>FIP_SmoothedRubble</smoothedThing>
       <biomeSpecific>true</biomeSpecific>
@@ -109,6 +109,7 @@
       <smoothedThing />
       <paintable>true</paintable>
       <mineableThing>FIP_PileOfRubble</mineableThing>
+      <mineableDropChance>0.5</mineableDropChance>
     </building>
     <saveCompressible>false</saveCompressible>
     <repairEffect>Repair</repairEffect>

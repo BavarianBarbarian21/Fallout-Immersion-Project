@@ -15,7 +15,6 @@
     <earliestDay>12</earliestDay>
     <minRefireDays>35</minRefireDays>
   </IncidentDef>
-
   <QuestScriptDef>
     <defName>WestTek_OpportunitySite_AncientWestTekLaboratory</defName>
     <rootSelectionWeight>0</rootSelectionWeight>
@@ -47,7 +46,6 @@ Be warned - facilities of this type can contain dormant mechanoid defenses, and 
     </questDescriptionRules>
     <root Class="FIP.WestTek.QuestNode_Root_Loot_AncientWestTekLaboratory" />
   </QuestScriptDef>
-
   <SitePartDef>
     <defName>WestTek_AncientWestTekLaboratory</defName>
     <label>ancient West Tek laboratory</label>
@@ -65,14 +63,12 @@ Be warned - facilities of this type can contain dormant mechanoid defenses, and 
       <li>WestTek_AncientWestTekLaboratory</li>
     </tags>
   </SitePartDef>
-
   <GenStepDef>
     <defName>WestTek_AncientWestTekLaboratory</defName>
     <linkWithSite>WestTek_AncientWestTekLaboratory</linkWithSite>
     <order>470</order>
     <genStep Class="FIP.WestTek.GenStep_AncientWestTekLaboratory" />
   </GenStepDef>
-
   <RuleDef>
     <defName>WestTek_AncientWestTekLaboratory</defName>
     <symbol>ancientWestTekLaboratory</symbol>
@@ -82,7 +78,6 @@ Be warned - facilities of this type can contain dormant mechanoid defenses, and 
       </li>
     </resolvers>
   </RuleDef>
-
   <ComplexLayoutDef>
     <defName>WestTek_AncientWestTekLaboratory_Loot</defName>
     <workerClass>FIP.WestTek.LayoutWorkerComplex_AncientWestTekLaboratory</workerClass>

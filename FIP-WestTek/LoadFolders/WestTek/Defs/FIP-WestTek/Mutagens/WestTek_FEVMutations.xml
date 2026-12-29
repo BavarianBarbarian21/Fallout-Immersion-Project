@@ -1,6 +1,5 @@
-﻿<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!--Flatworms-->
   <RecipeDef>
     <defName>WestTek_MakeFloater</defName>
     <label>create floater</label>
@@ -32,365 +31,434 @@
       </thingDefs>
     </fixedIngredientFilter>
   </RecipeDef>
-
   <ThingDef>
-  <defName>WestTek_UnrefinedFaunaMutagen</defName>
-  <label>unrefined fauna mutagen</label>
-  <description>An unstable FEV-derived fauna mutagen. Can be used on a living raccoon to force a S'Lanter transformation.</description>
-  <thingClass>ThingWithComps</thingClass>
-  <category>Item</category>
-  <thingCategories>
-    <li>Drugs</li>
-  </thingCategories>
-  <resourceReadoutPriority>Middle</resourceReadoutPriority>
-  <stackLimit>10</stackLimit>
-  <useHitPoints>false</useHitPoints>
-  <selectable>true</selectable>
-  <alwaysHaulable>true</alwaysHaulable>
-  <tickerType>Never</tickerType>
-  <graphicData>
-    <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
-    <graphicClass>Graphic_Single</graphicClass>
-  </graphicData>
-
-  <comps>
-    <li Class="CompProperties_Targetable">
-      <compClass>CompTargetable_SinglePawn</compClass>
-    </li>
-    <li Class="FIP.WestTek.CompProperties_TargetEffectUnrefinedFaunaMutagen" />
-  </comps>
-
-    
-    
-  <costList><Uranium>75</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
-    <researchPrerequisite>WestTek_FaunaMutation</researchPrerequisite>
-    <recipeUsers>
-      <li>DrugLab</li>
-    </recipeUsers>
-    <workAmount>1200</workAmount>
-  </recipeMaker>
-</ThingDef>
-
-<ThingDef>
-  <defName>WestTek_SkinwalkerFaunaMutagen</defName>
-  <label>skinwalker fauna mutagen</label>
-  <description>A forced mutation mutagen for S'Lanter subjects. Adds the Skinwalker mutation and unlocks controlled transformation.</description>
-  <thingClass>ThingWithComps</thingClass>
-  <category>Item</category>
-  <thingCategories>
-    <li>Drugs</li>
-  </thingCategories>
-  <stackLimit>10</stackLimit>
-  <useHitPoints>false</useHitPoints>
-  <selectable>true</selectable>
-  <alwaysHaulable>true</alwaysHaulable>
-  <tickerType>Never</tickerType>
-  <graphicData>
-    <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
-    <graphicClass>Graphic_Single</graphicClass>
-  </graphicData>
-
-  <comps>
-    <li Class="CompProperties_Targetable">
-      <compClass>CompTargetable_SinglePawn</compClass>
-    </li>
-    <li Class="FIP.WestTek.CompProperties_TargetEffectSkinwalkerFaunaMutagen" />
-  </comps>
-    
-    
-  <costList><Uranium>100</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
-    <researchPrerequisite>WestTek_FaunaMutation2</researchPrerequisite>
-    <recipeUsers>
-      <li>DrugLab</li>
-    </recipeUsers>
-    <workAmount>1600</workAmount>
-
-  </recipeMaker>
-</ThingDef>
-
-<ThingDef>
-  <defName>WestTek_DomesticationFaunaMutagen</defName>
-  <label>domestication fauna mutagen</label>
-  <description>A forced domestication mutagen for S'Lanter subjects. Stabilizes the subject into a S'Nuffy fauna line unless they already carry the Skinwalker mutation.</description>
-  <thingClass>ThingWithComps</thingClass>
-  <category>Item</category>
-  <thingCategories>
-    <li>Drugs</li>
-  </thingCategories>
-  <stackLimit>10</stackLimit>
-  <useHitPoints>false</useHitPoints>
-  <selectable>true</selectable>
-  <alwaysHaulable>true</alwaysHaulable>
-  <tickerType>Never</tickerType>
-  <graphicData>
-    <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
-    <graphicClass>Graphic_Single</graphicClass>
-  </graphicData>
-
-  <comps>
-    <li Class="CompProperties_Targetable">
-      <compClass>CompTargetable_SinglePawn</compClass>
-    </li>
-    <li Class="FIP.WestTek.CompProperties_TargetEffectDomesticationFaunaMutagen" />
-  </comps>
-    
-    
-  <costList><Uranium>100</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
-    <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
-    <recipeUsers>
-      <li>DrugLab</li>
-    </recipeUsers>
-    <workAmount>1600</workAmount>
-
-  </recipeMaker>
-</ThingDef>
-
-<ThingDef>
-  <defName>WestTek_CanineMutagen</defName>
-  <label>canine mutagen</label>
-  <description>A refined canine mutagen for S'Nuffy fauna subjects.</description>
-  <thingClass>ThingWithComps</thingClass>
-  <category>Item</category>
-  <thingCategories>
-    <li>Drugs</li>
-  </thingCategories>
-  <stackLimit>10</stackLimit>
-  <useHitPoints>false</useHitPoints>
-  <selectable>true</selectable>
-  <alwaysHaulable>true</alwaysHaulable>
-  <tickerType>Never</tickerType>
-  <graphicData>
-    <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
-    <graphicClass>Graphic_Single</graphicClass>
-  </graphicData>
-
-  <comps>
-    <li Class="CompProperties_Targetable">
-      <compClass>CompTargetable_SinglePawn</compClass>
-    </li>
-    <li Class="FIP.WestTek.CompProperties_TargetEffectFaunaGenePackageMutagen">
-      <packageLabel>R'Uffian genome</packageLabel>
-      <genesToAdd>
-        <li>WestTek_Gene_RUffian</li>
-        <li>Ears_Floppy</li>
-        <li>Tail_Furry</li>
-      </genesToAdd>
-    </li>
-  </comps>
-    
-    
-  <costList><Uranium>100</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
-    <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
-    <recipeUsers>
-      <li>DrugLab</li>
-    </recipeUsers>
-    <workAmount>1600</workAmount>
-
-  </recipeMaker>
-</ThingDef>
-
-<ThingDef>
-  <defName>WestTek_FelineMutagen</defName>
-  <label>feline mutagen</label>
-  <description>A refined feline mutagen for S'Nuffy fauna subjects.</description>
-  <thingClass>ThingWithComps</thingClass>
-  <category>Item</category>
-  <thingCategories>
-    <li>Drugs</li>
-  </thingCategories>
-  <stackLimit>10</stackLimit>
-  <useHitPoints>false</useHitPoints>
-  <selectable>true</selectable>
-  <alwaysHaulable>true</alwaysHaulable>
-  <tickerType>Never</tickerType>
-  <graphicData>
-    <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
-    <graphicClass>Graphic_Single</graphicClass>
-  </graphicData>
-
-  <comps>
-    <li Class="CompProperties_Targetable">
-      <compClass>CompTargetable_SinglePawn</compClass>
-    </li>
-    <li Class="FIP.WestTek.CompProperties_TargetEffectFaunaGenePackageMutagen">
-      <packageLabel>M'Erowi genome</packageLabel>
-      <genesToAdd>
-        <li>WestTek_Gene_MErowi</li>
-        <li>Ears_Cat</li>
-        <li>Tail_Smooth</li>
-      </genesToAdd>
-    </li>
-  </comps>
-    
-    
-  <costList><Uranium>100</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
-    <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
-    <recipeUsers>
-      <li>DrugLab</li>
-    </recipeUsers>
-    <workAmount>1600</workAmount>
-
-  </recipeMaker>
-</ThingDef>
-
-<ThingDef>
-  <defName>WestTek_LeporineMutagen</defName>
-  <label>leporine mutagen</label>
-  <description>A refined leporine mutagen for S'Nuffy fauna subjects.</description>
-  <thingClass>ThingWithComps</thingClass>
-  <category>Item</category>
-  <thingCategories>
-    <li>Drugs</li>
-  </thingCategories>
-  <stackLimit>10</stackLimit>
-  <useHitPoints>false</useHitPoints>
-  <selectable>true</selectable>
-  <alwaysHaulable>true</alwaysHaulable>
-  <tickerType>Never</tickerType>
-  <graphicData>
-    <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
-    <graphicClass>Graphic_Single</graphicClass>
-  </graphicData>
-
-  <comps>
-    <li Class="CompProperties_Targetable">
-      <compClass>CompTargetable_SinglePawn</compClass>
-    </li>
-    <li Class="FIP.WestTek.CompProperties_TargetEffectFaunaGenePackageMutagen">
-      <packageLabel>B'Aja genome</packageLabel>
-      <genesToAdd>
-        <li>WestTek_Gene_BAja</li>
-      </genesToAdd>
-    </li>
-  </comps>
-    
-    
-  <costList><Uranium>100</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
-    <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
-    <recipeUsers>
-      <li>DrugLab</li>
-    </recipeUsers>
-    <workAmount>1600</workAmount>
-
-  </recipeMaker>
-</ThingDef>
-
-<ThingDef>
-  <defName>WestTek_ProcyonineMutagen</defName>
-  <label>procyonine mutagen</label>
-  <description>A refined procyonine scavenger mutagen for S'Nuffy fauna subjects.</description>
-  <thingClass>ThingWithComps</thingClass>
-  <category>Item</category>
-  <thingCategories>
-    <li>Drugs</li>
-  </thingCategories>
-  <stackLimit>10</stackLimit>
-  <useHitPoints>false</useHitPoints>
-  <selectable>true</selectable>
-  <alwaysHaulable>true</alwaysHaulable>
-  <tickerType>Never</tickerType>
-  <graphicData>
-    <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
-    <graphicClass>Graphic_Single</graphicClass>
-  </graphicData>
-
-  <comps>
-    <li Class="CompProperties_Targetable">
-      <compClass>CompTargetable_SinglePawn</compClass>
-    </li>
-    <li Class="FIP.WestTek.CompProperties_TargetEffectFaunaGenePackageMutagen">
-      <packageLabel>procyon scrounger genome</packageLabel>
-      <genesToAdd>
-        <li>WestTek_Gene_ProcyonScrounger</li>
-      </genesToAdd>
-    </li>
-  </comps>
-    
-    
-  <costList><Uranium>100</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
-    <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
-    <recipeUsers>
-      <li>DrugLab</li>
-    </recipeUsers>
-    <workAmount>1600</workAmount>
-
-  </recipeMaker>
-</ThingDef>
-
-<ThingDef>
-  <defName>WestTek_PollinationFloraMutagen</defName>
-  <label>pollination flora mutagen</label>
-  <description>A forced pollination mutagen. Compatible human subjects become Spore Carriers.</description>
-  <thingClass>ThingWithComps</thingClass>
-  <category>Item</category>
-  <thingCategories>
-    <li>Drugs</li>
-  </thingCategories>
-  <stackLimit>10</stackLimit>
-  <useHitPoints>false</useHitPoints>
-  <selectable>true</selectable>
-  <alwaysHaulable>true</alwaysHaulable>
-  <tickerType>Never</tickerType>
-
-  <graphicData>
-    <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
-    <graphicClass>Graphic_Single</graphicClass>
-  </graphicData>
-
-  <comps>
-    <li Class="CompProperties_Targetable">
-      <compClass>CompTargetable_SinglePawn</compClass>
-    </li>
-    <li Class="FIP.WestTek.CompProperties_TargetEffectPollinationFloraMutagen" />
-  </comps>
-    
-    
-  <costList><Uranium>150</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
-    <researchPrerequisite>WestTek_FloraMutation2</researchPrerequisite>
-    <recipeUsers>
-      <li>DrugLab</li>
-    </recipeUsers>
-    <workAmount>1800</workAmount>
-
-  </recipeMaker>
-</ThingDef>
-
-<ThingDef>
-  <defName>WestTek_CultivationFloraMutagen</defName>
-  <label>cultivation flora mutagen</label>
-  <description>A forced cultivation mutagen. Compatible human subjects stabilize into a Numen flora strain, or into an Overgrown strain if enough flora implants are present.</description>
-  <thingClass>ThingWithComps</thingClass>
-  <category>Item</category>
-  <thingCategories>
-    <li>Drugs</li>
-  </thingCategories>
-  <stackLimit>10</stackLimit>
-  <useHitPoints>false</useHitPoints>
-  <selectable>true</selectable>
-  <alwaysHaulable>true</alwaysHaulable>
-  <tickerType>Never</tickerType>
-
-  <graphicData>
-    <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
-    <graphicClass>Graphic_Single</graphicClass>
-  </graphicData>
-
-  <comps>
-    <li Class="CompProperties_Targetable">
-      <compClass>CompTargetable_SinglePawn</compClass>
-    </li>
-    <li Class="FIP.WestTek.CompProperties_TargetEffectCultivationFloraMutagen" />
-  </comps>
-    
-    
-  <costList><Uranium>150</Uranium></costList><drawGUIOverlay>true</drawGUIOverlay><statBases><Mass>0.1</Mass></statBases><recipeMaker>
-    <researchPrerequisite>WestTek_FloraMutation3</researchPrerequisite>
-    <recipeUsers>
-      <li>DrugLab</li>
-    </recipeUsers>
-    <workAmount>1800</workAmount>
-
-  </recipeMaker>
-</ThingDef>
-
+    <defName>WestTek_UnrefinedFaunaMutagen</defName>
+    <label>unrefined fauna mutagen</label>
+    <description>An unstable FEV-derived fauna mutagen. Can be used on a living raccoon to force a S'Lanter transformation.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <resourceReadoutPriority>Middle</resourceReadoutPriority>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>CompTargetable_SinglePawn</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectUnrefinedFaunaMutagen" />
+    </comps>
+    <costList>
+      <Uranium>75</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>WestTek_FaunaMutation</researchPrerequisite>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workAmount>1200</workAmount>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef>
+    <defName>WestTek_SkinwalkerFaunaMutagen</defName>
+    <label>skinwalker fauna mutagen</label>
+    <description>A forced mutation mutagen for S'Lanter subjects. Adds the Skinwalker mutation and unlocks controlled transformation.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>CompTargetable_SinglePawn</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectSkinwalkerFaunaMutagen" />
+    </comps>
+    <costList>
+      <Uranium>100</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>WestTek_FaunaMutation2</researchPrerequisite>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workAmount>1600</workAmount>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef>
+    <defName>WestTek_DomesticationFaunaMutagen</defName>
+    <label>domestication fauna mutagen</label>
+    <description>A forced domestication mutagen for S'Lanter subjects. Stabilizes the subject into a S'Nuffy fauna line unless they already carry the Skinwalker mutation.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>CompTargetable_SinglePawn</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectDomesticationFaunaMutagen" />
+    </comps>
+    <costList>
+      <Uranium>100</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workAmount>1600</workAmount>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef>
+    <defName>WestTek_CanineMutagen</defName>
+    <label>canine mutagen</label>
+    <description>A refined canine mutagen for S'Nuffy fauna subjects.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>CompTargetable_SinglePawn</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectFaunaGenePackageMutagen">
+        <packageLabel>R'Uffian genome</packageLabel>
+        <genesToAdd>
+          <li>WestTek_Gene_RUffian</li>
+          <li>Ears_Floppy</li>
+          <li>Tail_Furry</li>
+        </genesToAdd>
+      </li>
+    </comps>
+    <costList>
+      <Uranium>100</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workAmount>1600</workAmount>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef>
+    <defName>WestTek_FelineMutagen</defName>
+    <label>feline mutagen</label>
+    <description>A refined feline mutagen for S'Nuffy fauna subjects.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>CompTargetable_SinglePawn</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectFaunaGenePackageMutagen">
+        <packageLabel>M'Erowi genome</packageLabel>
+        <genesToAdd>
+          <li>WestTek_Gene_MErowi</li>
+          <li>Ears_Cat</li>
+          <li>Tail_Smooth</li>
+        </genesToAdd>
+      </li>
+    </comps>
+    <costList>
+      <Uranium>100</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workAmount>1600</workAmount>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef>
+    <defName>WestTek_LeporineMutagen</defName>
+    <label>leporine mutagen</label>
+    <description>A refined leporine mutagen for S'Nuffy fauna subjects.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>CompTargetable_SinglePawn</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectFaunaGenePackageMutagen">
+        <packageLabel>B'Aja genome</packageLabel>
+        <genesToAdd>
+          <li>WestTek_Gene_BAja</li>
+        </genesToAdd>
+      </li>
+    </comps>
+    <costList>
+      <Uranium>100</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workAmount>1600</workAmount>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef>
+    <defName>WestTek_ProcyonineMutagen</defName>
+    <label>procyonine mutagen</label>
+    <description>A refined procyonine scavenger mutagen for S'Nuffy fauna subjects.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>CompTargetable_SinglePawn</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectFaunaGenePackageMutagen">
+        <packageLabel>procyon scrounger genome</packageLabel>
+        <genesToAdd>
+          <li>WestTek_Gene_ProcyonScrounger</li>
+        </genesToAdd>
+      </li>
+    </comps>
+    <costList>
+      <Uranium>100</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>WestTek_FaunaMutation3</researchPrerequisite>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workAmount>1600</workAmount>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef>
+    <defName>WestTek_PollinationFloraMutagen</defName>
+    <label>pollination flora mutagen</label>
+    <description>A forced pollination mutagen. Compatible human subjects become Spore Carriers.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>CompTargetable_SinglePawn</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectPollinationFloraMutagen" />
+    </comps>
+    <costList>
+      <Uranium>150</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>WestTek_FloraMutation2</researchPrerequisite>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workAmount>1800</workAmount>
+    </recipeMaker>
+  </ThingDef>
+  <ThingDef>
+    <defName>WestTek_CultivationFloraMutagen</defName>
+    <label>cultivation flora mutagen</label>
+    <description>A forced cultivation mutagen. Compatible human subjects stabilize into a Numen flora strain, or into an Overgrown strain if enough flora implants are present.</description>
+    <thingClass>ThingWithComps</thingClass>
+    <category>Item</category>
+    <thingCategories>
+      <li>Drugs</li>
+    </thingCategories>
+    <stackLimit>10</stackLimit>
+    <useHitPoints>false</useHitPoints>
+    <selectable>true</selectable>
+    <alwaysHaulable>true</alwaysHaulable>
+    <tickerType>Never</tickerType>
+    <graphicData>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <comps>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>CompTargetable_SinglePawn</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectCultivationFloraMutagen" />
+    </comps>
+    <costList>
+      <Uranium>150</Uranium>
+    </costList>
+    <drawGUIOverlay>true</drawGUIOverlay>
+    <statBases>
+      <Mass>0.1</Mass>
+    </statBases>
+    <recipeMaker>
+      <researchPrerequisite>WestTek_FloraMutation3</researchPrerequisite>
+      <recipeUsers>
+        <li>DrugLab</li>
+      </recipeUsers>
+      <workAmount>1800</workAmount>
+    </recipeMaker>
+  </ThingDef>
 </Defs>

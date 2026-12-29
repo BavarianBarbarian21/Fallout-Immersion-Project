@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <FIPBuildRoot Condition="'$(FIPBuildRoot)' == ''">$([System.Environment]::GetFolderPath(SpecialFolder.LocalApplicationData))/FIP-Private/maintenance/build</FIPBuildRoot>
+    <BaseIntermediateOutputPath>$(FIPBuildRoot)/obj/$(MSBuildProjectName)/</BaseIntermediateOutputPath>
+    <OutputPath>$(FIPBuildRoot)/bin/$(MSBuildProjectName)/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <RimWorldReferenceDirectory Condition="'$(RimWorldReferenceDirectory)' == ''">$(RIMWORLD_REFERENCE_DIR)</RimWorldReferenceDirectory>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+  <Target Name="ValidateFIPReferenceDirectory" BeforeTargets="ResolveReferences" Condition="'$(FIPUsesLocalGameReferences)' == 'true' and '$(RimWorldReferenceDirectory)' == ''">
+    <Error Text="Set RimWorldReferenceDirectory to the directory containing the game compatibility reference assemblies." />
+  </Target>
+</Project>

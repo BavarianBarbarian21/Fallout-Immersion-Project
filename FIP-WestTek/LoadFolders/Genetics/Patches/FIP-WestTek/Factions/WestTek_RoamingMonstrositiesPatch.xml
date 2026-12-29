@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Roaming Monstrosities -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/FactionDef[defName="GR_RoamingMonstrosities"]/requiredCountAtGameStart</xpath>
     <value>
       <requiredCountAtGameStart>0</requiredCountAtGameStart>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/FactionDef[defName="GR_RoamingMonstrosities" and not(startingCountAtWorldCreation)]</xpath>
     <value>

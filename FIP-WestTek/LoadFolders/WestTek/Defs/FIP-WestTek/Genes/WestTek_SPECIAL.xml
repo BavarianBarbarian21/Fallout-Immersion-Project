@@ -1,13 +1,11 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- SPECIAL Genes: Strength, Perception, Endurance, Charisma, Intelligence, Agility, Luck -->
   <GeneCategoryDef>
     <defName>WestTek_SPECIAL</defName>
     <label>S.P.E.C.I.A.L.</label>
     <displayPriorityInXenotype>1996</displayPriorityInXenotype>
     <displayPriorityInGenepack>-1996</displayPriorityInGenepack>
   </GeneCategoryDef>
-
   <GeneDef Name="WestTek_Gene_SPECIAL" Abstract="True">
     <displayCategory>WestTek_SPECIAL</displayCategory>
     <canGenerateInGeneSet>false</canGenerateInGeneSet>
@@ -16,15 +14,12 @@
     <selectionWeight>1</selectionWeight>
     <randomChosen>true</randomChosen>
   </GeneDef>
-
-  <!-- Strength -->
   <GeneDef Name="WestTek_Strength" ParentName="WestTek_Gene_SPECIAL" Abstract="True">
     <iconPath>FIP-WestTek/Genes/WestTek_S</iconPath>
     <exclusionTags>
       <li>WestTek_Strength</li>
     </exclusionTags>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Strength">
     <defName>WestTek_Strength_A</defName>
     <label>wet noodle</label>
@@ -48,7 +43,6 @@
     <biostatCpx>-1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Strength">
     <defName>WestTek_Strength_B</defName>
     <label>average joe</label>
@@ -58,7 +52,6 @@
     <biostatCpx>0</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Strength">
     <defName>WestTek_Strength_C</defName>
     <label>circus strongman</label>
@@ -82,7 +75,6 @@
     <biostatCpx>1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Strength">
     <defName>WestTek_Strength_D</defName>
     <label>legendary strength</label>
@@ -106,15 +98,12 @@
     <biostatCpx>2</biostatCpx>
     <selectionWeight>0.1</selectionWeight>
   </GeneDef>
-
-  <!-- Perception -->
   <GeneDef Name="WestTek_Perception" ParentName="WestTek_Gene_SPECIAL" Abstract="True">
     <iconPath>FIP-WestTek/Genes/WestTek_P</iconPath>
     <exclusionTags>
       <li>WestTek_Perception</li>
     </exclusionTags>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Perception">
     <defName>WestTek_Perception_A</defName>
     <label>senile mole</label>
@@ -138,7 +127,6 @@
     <biostatCpx>-1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Perception">
     <defName>WestTek_Perception_B</defName>
     <label>alert coyote</label>
@@ -148,7 +136,6 @@
     <biostatCpx>0</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Perception">
     <defName>WestTek_Perception_C</defName>
     <label>sniper hawk</label>
@@ -172,7 +159,6 @@
     <biostatCpx>1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Perception">
     <defName>WestTek_Perception_D</defName>
     <label>legendary perception</label>
@@ -196,15 +182,12 @@
     <biostatCpx>2</biostatCpx>
     <selectionWeight>0.1</selectionWeight>
   </GeneDef>
-
-  <!-- Endurance -->
   <GeneDef Name="WestTek_Endurance" ParentName="WestTek_Gene_SPECIAL" Abstract="True">
     <iconPath>FIP-WestTek/Genes/WestTek_E</iconPath>
     <exclusionTags>
       <li>WestTek_Endurance</li>
     </exclusionTags>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Endurance">
     <defName>WestTek_Endurance_A</defName>
     <label>do not bend</label>
@@ -232,7 +215,6 @@
     <biostatCpx>-1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Endurance">
     <defName>WestTek_Endurance_B</defName>
     <label>stain resistant</label>
@@ -242,7 +224,6 @@
     <biostatCpx>0</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Endurance">
     <defName>WestTek_Endurance_C</defName>
     <label>bullet proof</label>
@@ -270,7 +251,6 @@
     <biostatCpx>1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Endurance">
     <defName>WestTek_Endurance_D</defName>
     <label>legendary endurance</label>
@@ -298,15 +278,12 @@
     <biostatCpx>2</biostatCpx>
     <selectionWeight>0.1</selectionWeight>
   </GeneDef>
-
-  <!-- Charisma -->
   <GeneDef Name="WestTek_Charisma" ParentName="WestTek_Gene_SPECIAL" Abstract="True">
     <iconPath>FIP-WestTek/Genes/WestTek_C</iconPath>
     <exclusionTags>
       <li>WestTek_Charisma</li>
     </exclusionTags>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Charisma">
     <defName>WestTek_Charisma_A</defName>
     <label>misanthrope</label>
@@ -325,7 +302,6 @@
     <biostatCpx>-1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Charisma">
     <defName>WestTek_Charisma_B</defName>
     <label>substitute teacher</label>
@@ -335,7 +311,6 @@
     <biostatCpx>0</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Charisma">
     <defName>WestTek_Charisma_C</defName>
     <label>movie star</label>
@@ -354,7 +329,6 @@
     <biostatCpx>1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Charisma">
     <defName>WestTek_Charisma_D</defName>
     <label>legendary charisma</label>
@@ -373,15 +347,12 @@
     <biostatCpx>2</biostatCpx>
     <selectionWeight>0.1</selectionWeight>
   </GeneDef>
-
-  <!-- Intelligence -->
   <GeneDef Name="WestTek_Intelligence" ParentName="WestTek_Gene_SPECIAL" Abstract="True">
     <iconPath>FIP-WestTek/Genes/WestTek_I</iconPath>
     <exclusionTags>
       <li>WestTek_Intelligence</li>
     </exclusionTags>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Intelligence">
     <defName>WestTek_Intelligence_A</defName>
     <label>sub brick</label>
@@ -395,7 +366,6 @@
     <biostatCpx>-1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Intelligence">
     <defName>WestTek_Intelligence_B</defName>
     <label>knowledgeable</label>
@@ -405,7 +375,6 @@
     <biostatCpx>0</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Intelligence">
     <defName>WestTek_Intelligence_C</defName>
     <label>genius</label>
@@ -419,7 +388,6 @@
     <biostatCpx>1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Intelligence">
     <defName>WestTek_Intelligence_D</defName>
     <label>legendary intelligence</label>
@@ -433,15 +401,12 @@
     <biostatCpx>2</biostatCpx>
     <selectionWeight>0.1</selectionWeight>
   </GeneDef>
-
-  <!-- Agility -->
   <GeneDef Name="WestTek_Agility" ParentName="WestTek_Gene_SPECIAL" Abstract="True">
     <iconPath>FIP-WestTek/Genes/WestTek_A</iconPath>
     <exclusionTags>
       <li>WestTek_Agility</li>
     </exclusionTags>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Agility">
     <defName>WestTek_Agility_A</defName>
     <label>walking disaster</label>
@@ -461,7 +426,6 @@
     <biostatCpx>-1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Agility">
     <defName>WestTek_Agility_B</defName>
     <label>under control</label>
@@ -471,7 +435,6 @@
     <biostatCpx>0</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Agility">
     <defName>WestTek_Agility_C</defName>
     <label>acrobatic marvel</label>
@@ -491,7 +454,6 @@
     <biostatCpx>1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Agility">
     <defName>WestTek_Agility_D</defName>
     <label>legendary agility</label>
@@ -511,15 +473,12 @@
     <biostatCpx>2</biostatCpx>
     <selectionWeight>0.1</selectionWeight>
   </GeneDef>
-
-  <!-- Luck -->
   <GeneDef Name="WestTek_Luck" ParentName="WestTek_Gene_SPECIAL" Abstract="True">
     <iconPath>FIP-WestTek/Genes/WestTek_L</iconPath>
     <exclusionTags>
       <li>WestTek_Luck</li>
     </exclusionTags>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Luck">
     <defName>WestTek_Luck_A</defName>
     <label>13 black cats</label>
@@ -533,7 +492,6 @@
     <biostatCpx>-1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Luck">
     <defName>WestTek_Luck_B</defName>
     <label>coin flip</label>
@@ -543,7 +501,6 @@
     <biostatCpx>0</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Luck">
     <defName>WestTek_Luck_C</defName>
     <label>21 clover leaf</label>
@@ -557,7 +514,6 @@
     <biostatCpx>1</biostatCpx>
     <selectionWeight>0.3</selectionWeight>
   </GeneDef>
-
   <GeneDef ParentName="WestTek_Luck">
     <defName>WestTek_Luck_D</defName>
     <label>legendary luck</label>

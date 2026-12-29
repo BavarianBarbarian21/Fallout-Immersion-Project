@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!--Centaur-->
   <ThingDef ParentName="AnimalThingBase">
     <defName>WestTek_Centaur</defName>
     <label>centaur</label>
@@ -53,7 +52,7 @@
           <soundAngry>Pawn_Warg_Angry</soundAngry>
         </li>
       </lifeStageAges>
-        <soundMeleeHitPawn>WestTek_AbominationHit</soundMeleeHitPawn>
+      <soundMeleeHitPawn>WestTek_AbominationHit</soundMeleeHitPawn>
       <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
       <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
     </race>
@@ -82,7 +81,6 @@
       <li>AnimalUncommon</li>
     </tradeTags>
   </ThingDef>
-
   <PawnKindDef ParentName="AnimalKindBase">
     <defName>WestTek_Centaur</defName>
     <label>centaur</label>
@@ -104,8 +102,7 @@
       </li>
     </lifeStages>
   </PawnKindDef>
-
- <SoundDef>
+  <SoundDef>
     <defName>WestTek_AbominationHit</defName>
     <context>MapOnly</context>
     <eventNames />
@@ -124,8 +121,6 @@
       </li>
     </subSounds>
   </SoundDef>
-  
-  <!--Floater-->
   <ThingDef ParentName="AnimalThingBase">
     <defName>WestTek_Floater</defName>
     <label>floater</label>
@@ -160,7 +155,7 @@
       <leatherDef>Leather_Human</leatherDef>
       <foodType>OmnivoreAnimal, Corpse</foodType>
       <nameOnTameChance>1</nameOnTameChance>
-      <trainability>None</trainability>
+      <trainability>Intermediate</trainability>
       <lifeExpectancy>400</lifeExpectancy>
       <lifeStageAges>
         <li>
@@ -175,6 +170,9 @@
       <soundMeleeHitPawn>WestTek_AbominationHit</soundMeleeHitPawn>
       <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
       <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+      <specialTrainables>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AttackTarget</li>
+      </specialTrainables>
     </race>
     <tools>
       <li>
@@ -208,7 +206,6 @@
       </li>
     </tools>
   </ThingDef>
-
   <PawnKindDef ParentName="AnimalKindBase">
     <defName>WestTek_Floater</defName>
     <label>floater</label>
@@ -231,14 +228,12 @@
       <max>-10</max>
     </apparelMoney>
   </PawnKindDef>
-
-  <!--Behemoth-->
-  <ThingDef ParentName="BasePawn">
+  <ThingDef ParentName="AnimalThingBase">
     <defName>WestTek_SuperMutantBehemoth</defName>
     <label>super mutant behemoth</label>
     <description>An ancient FEV giant restored to West Tek's mutant catalogue.</description>
     <statBases>
-      <PsychicSensitivity>50</PsychicSensitivity>
+      <PsychicSensitivity>0.5</PsychicSensitivity>
       <ComfyTemperatureMin>-10</ComfyTemperatureMin>
       <ComfyTemperatureMax>55</ComfyTemperatureMax>
       <Wildness>0.8</Wildness>
@@ -277,6 +272,9 @@
         <chanceFactor>0.2</chanceFactor>
       </li>
     </tools>
+    <comps>
+      <li Class="FIP.WestTek.CompProperties_BehemothEquipment" />
+    </comps>
     <race>
       <needsRest>true</needsRest>
       <hasGenders>true</hasGenders>
@@ -284,8 +282,8 @@
       <lifeExpectancy>400</lifeExpectancy>
       <trainability>Advanced</trainability>
       <leatherDef>Leather_Human</leatherDef>
-      <intelligence>ToolUser</intelligence>
-      <thinkTreeMain>Humanlike</thinkTreeMain>
+      <intelligence>Animal</intelligence>
+      <thinkTreeMain>Animal</thinkTreeMain>
       <body>Human</body>
       <baseBodySize>5.2</baseBodySize>
       <baseHealthScale>12</baseHealthScale>
@@ -304,21 +302,22 @@
       <soundMeleeHitPawn>Pawn_Melee_BigBash_HitPawn</soundMeleeHitPawn>
       <soundMeleeHitBuilding>Pawn_Melee_BigBash_HitBuilding</soundMeleeHitBuilding>
       <soundMeleeMiss>Pawn_Melee_BigBash_Miss</soundMeleeMiss>
+      <specialTrainables>
+        <li MayRequire="Ludeon.RimWorld.Odyssey">AttackTarget</li>
+      </specialTrainables>
     </race>
   </ThingDef>
-
   <PawnKindDef Name="WestTek_BaseMutantKind" Abstract="True">
     <apparelMoney>
       <min>-10</min>
       <max>-10</max>
     </apparelMoney>
   </PawnKindDef>
-
   <PawnKindDef ParentName="WestTek_BaseMutantKind">
     <defName>WestTek_SuperMutantBehemoth</defName>
     <label>super mutant behemoth</label>
     <race>WestTek_SuperMutantBehemoth</race>
-    <destroyGearOnDrop>true</destroyGearOnDrop>
+    <destroyGearOnDrop>false</destroyGearOnDrop>
     <combatPower>290</combatPower>
     <lifeStages>
       <li>
@@ -340,7 +339,6 @@
       <li>WestTek_BehemothWeapon</li>
     </weaponTags>
   </PawnKindDef>
-
   <SoundDef>
     <defName>WestTek_SuperMutantDeath</defName>
     <context>MapOnly</context>
@@ -360,7 +358,6 @@
       </li>
     </subSounds>
   </SoundDef>
-
   <SoundDef>
     <defName>WestTek_SuperMutantFollow</defName>
     <context>MapOnly</context>

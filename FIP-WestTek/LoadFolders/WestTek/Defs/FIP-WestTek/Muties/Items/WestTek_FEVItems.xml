@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!--Tier 1 Resource-->
   <ThingDef ParentName="ResourceBase">
     <defName>WestTek_FEVProbe</defName>
     <label>FEV probe</label>
@@ -11,7 +10,7 @@ A colonist can analyze this probe to unlock FEV-1 research.</description>
       <li>Manufactured</li>
     </thingCategories>
     <graphicData>
-      <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <stackLimit>75</stackLimit>
@@ -45,8 +44,6 @@ Your researchers can now begin formal work on first-generation FEV handling.</co
       </li>
     </comps>
   </ThingDef>
-
-  <!--Tier 2 Resource-->
   <ThingDef ParentName="ResourceBase">
     <defName>WestTek_FEVSample</defName>
     <label>FEV sample</label>
@@ -57,7 +54,7 @@ A colonist can analyze this sample to unlock FEV-2 research.</description>
       <li>Manufactured</li>
     </thingCategories>
     <graphicData>
-      <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <stackLimit>25</stackLimit>
@@ -71,8 +68,8 @@ A colonist can analyze this sample to unlock FEV-2 research.</description>
     <tickerType>Normal</tickerType>
     <comps>
       <li Class="CompProperties_Rottable">
-            <daysToRotStart>1</daysToRotStart>
-            <rotDestroys>true</rotDestroys>
+        <daysToRotStart>1</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
       </li>
       <li Class="CompProperties_CompAnalyzableUnlockResearch">
         <analysisID>410100002</analysisID>
@@ -108,8 +105,6 @@ Your researchers can now begin work on second-generation FEV refinement.</comple
       <displayPriority>2200</displayPriority>
     </recipeMaker>
   </ThingDef>
-
-  <!--Tier 3 Resource-->
   <ThingDef ParentName="ResourceBase">
     <defName>WestTek_FEVCulture</defName>
     <label>FEV culture</label>
@@ -120,7 +115,7 @@ A colonist can analyze this culture to unlock FEV-3 research.</description>
       <li>Manufactured</li>
     </thingCategories>
     <graphicData>
-      <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <stackLimit>10</stackLimit>
@@ -134,8 +129,8 @@ A colonist can analyze this culture to unlock FEV-3 research.</description>
     <tickerType>Normal</tickerType>
     <comps>
       <li Class="CompProperties_Rottable">
-            <daysToRotStart>1</daysToRotStart>
-            <rotDestroys>true</rotDestroys>
+        <daysToRotStart>1</daysToRotStart>
+        <rotDestroys>true</rotDestroys>
       </li>
       <li Class="CompProperties_CompAnalyzableUnlockResearch">
         <analysisID>410100003</analysisID>
@@ -172,17 +167,17 @@ Your researchers can now begin work on high-order FEV stabilization.</completedL
       <displayPriority>2210</displayPriority>
     </recipeMaker>
   </ThingDef>
-
-  <!--Tier 1 Item-->
   <ThingDef ParentName="ResourceBase">
     <defName>WestTek_UnrefinedFEVDosage</defName>
     <label>unrefined FEV dosage</label>
-    <description>An unstable Forced Evolutionary Virus dose. The virus is not yet controlled enough to produce consistent results.</description>
+    <description>An unstable Forced Evolutionary Virus dose. The virus is not yet controlled enough to produce consistent results.
+
+Administer through the Operations menu after FEV-1 research. Compatible colony prisoners and slaves are eligible.</description>
     <thingCategories>
       <li>Drugs</li>
     </thingCategories>
     <graphicData>
-      <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <stackLimit>25</stackLimit>
@@ -203,17 +198,17 @@ Your researchers can now begin work on high-order FEV stabilization.</completedL
       <displayPriority>2220</displayPriority>
     </recipeMaker>
   </ThingDef>
-
-  <!--Tier 2 Item-->
   <ThingDef ParentName="ResourceBase">
     <defName>WestTek_RefinedFEVDosage</defName>
     <label>refined FEV dosage</label>
-    <description>A cleaner Forced Evolutionary Virus dose suitable for more controlled procedures. Lethality is reduced compared to wild samples.</description>
+    <description>A cleaner Forced Evolutionary Virus dose suitable for more controlled procedures. Lethality is reduced compared to wild samples.
+
+Administer through the Operations menu after FEV-2 research. Compatible colonists, colony prisoners and slaves are eligible.</description>
     <thingCategories>
       <li>Drugs</li>
     </thingCategories>
     <graphicData>
-      <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <stackLimit>25</stackLimit>
@@ -235,17 +230,17 @@ Your researchers can now begin work on high-order FEV stabilization.</completedL
       <displayPriority>2230</displayPriority>
     </recipeMaker>
   </ThingDef>
-
-  <!--Tier 3 Item-->
   <ThingDef ParentName="ResourceBase">
     <defName>WestTek_IsolatedFEVDosage</defName>
     <label>isolated FEV dosage</label>
-    <description>A highly stabilized Forced Evolutionary Virus dose reserved for colonist-directed procedures. Guaranteed transformation results when used in procedures.</description>
+    <description>A highly stabilized Forced Evolutionary Virus dose for controlled procedures. Guaranteed transformation results when used in procedures.
+
+Administer through the Operations menu after FEV-3 research. Compatible colonists and slaves are eligible.</description>
     <thingCategories>
       <li>Drugs</li>
     </thingCategories>
     <graphicData>
-      <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
     </graphicData>
     <stackLimit>25</stackLimit>
@@ -266,13 +261,12 @@ Your researchers can now begin work on high-order FEV stabilization.</completedL
       <displayPriority>2240</displayPriority>
     </recipeMaker>
   </ThingDef>
-
   <ThingDef ParentName="ResourceBase">
     <defName>WestTek_NightkinMutagen</defName>
     <label>nightkin mutagen</label>
     <description>A specialized FEV mutagenic package that stabilizes a Nightkin stealth field in an existing WestTek super mutant. Only first- and second-generation WestTek super mutants can survive the implantation.</description>
     <graphicData>
-      <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>0.8</drawSize>
     </graphicData>
@@ -290,26 +284,18 @@ Your researchers can now begin work on high-order FEV stabilization.</completedL
       <Mass>0.08</Mass>
       <MaxHitPoints>60</MaxHitPoints>
     </statBases>
-    <ingestible>
-      <preferability>NeverForNutrition</preferability>
-      <maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
-      <defaultNumToIngestAtOnce>1</defaultNumToIngestAtOnce>
-      <foodType>Processed</foodType>
-      <baseIngestTicks>100</baseIngestTicks>
-      <humanlikeOnly>true</humanlikeOnly>
-      <chairSearchRadius>0</chairSearchRadius>
-      <ingestSound>Ingest_Pill</ingestSound>
-      <ingestHoldUsesTable>false</ingestHoldUsesTable>
-      <ingestCommandString>Consume {0}</ingestCommandString>
-      <ingestReportString>Consuming {0}.</ingestReportString>
-      <outcomeDoers>
-        <li Class="IngestionOutcomeDoer_UseThing" />
-      </outcomeDoers>
-    </ingestible>
     <comps>
-      <li Class="FIP.WestTek.CompProperties_UseEffectNightkinMutagen" />
-      <li Class="CompProperties_UseEffectPlaySound">
-        <soundOnUsed>MechSerumUsed</soundOnUsed>
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>FIP.WestTek.CompTargetable_SuperMutantMutagen</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectSuperMutantMutagen">
+        <mutation>Nightkin</mutation>
       </li>
     </comps>
     <costList>
@@ -326,13 +312,12 @@ Your researchers can now begin work on high-order FEV stabilization.</completedL
       <displayPriority>2245</displayPriority>
     </recipeMaker>
   </ThingDef>
-
   <ThingDef ParentName="ResourceBase">
     <defName>WestTek_BehemothMutagen</defName>
     <label>behemoth mutagen</label>
     <description>A brutal FEV-3 mutagenic package that collapses a super mutant subject into a gigantic, tame behemoth war-beast. Only first- and second-generation super mutants survive the process.</description>
     <graphicData>
-      <texPath>FIP-WestTek/Misc/WestTek_Placeholder</texPath>
+      <texPath>FIP-WestTek/Misc/WestTek_DefaultIcon</texPath>
       <graphicClass>Graphic_Single</graphicClass>
       <drawSize>0.8</drawSize>
     </graphicData>
@@ -346,20 +331,6 @@ Your researchers can now begin work on high-order FEV stabilization.</completedL
       <Mass>0.2</Mass>
       <Flammability>0.4</Flammability>
     </statBases>
-    <ingestible>
-      <preferability>NeverForNutrition</preferability>
-      <maxNumToIngestAtOnce>1</maxNumToIngestAtOnce>
-      <defaultNumToIngestAtOnce>1</defaultNumToIngestAtOnce>
-      <foodType>Processed</foodType>
-      <ingestCommandString>Inject mutagen</ingestCommandString>
-      <ingestReportString>{0} injects a behemoth mutagen.</ingestReportString>
-      <outcomeDoers>
-        <li Class="IngestionOutcomeDoer_GiveHediff">
-          <severity>0.01</severity>
-          <hediffDef>Hangover</hediffDef>
-        </li>
-      </outcomeDoers>
-    </ingestible>
     <costList>
       <Uranium>1200</Uranium>
     </costList>
@@ -374,8 +345,18 @@ Your researchers can now begin work on high-order FEV stabilization.</completedL
       <displayPriority>2250</displayPriority>
     </recipeMaker>
     <comps>
-      <li Class="FIP.WestTek.CompProperties_UseEffectBehemothMutagen" />
+      <li Class="CompProperties_Usable">
+        <useJob>UseItem</useJob>
+        <useLabel>Inject {0_label}...</useLabel>
+        <useDuration>100</useDuration>
+        <showUseGizmo>true</showUseGizmo>
+      </li>
+      <li Class="CompProperties_Targetable">
+        <compClass>FIP.WestTek.CompTargetable_SuperMutantMutagen</compClass>
+      </li>
+      <li Class="FIP.WestTek.CompProperties_TargetEffectSuperMutantMutagen">
+        <mutation>Behemoth</mutation>
+      </li>
     </comps>
   </ThingDef>
-
 </Defs>

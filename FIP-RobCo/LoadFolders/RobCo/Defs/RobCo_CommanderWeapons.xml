@@ -1,0 +1,185 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ThingDef ParentName="RobCo_BaseGun">
+    <defName>RobCo_ServiceLaser</defName>
+    <label>RobCo service laser</label>
+    <description>A compact RobCo energy weapon.</description>
+    <statBases>
+      <MarketValue>200</MarketValue>
+      <Mass>2</Mass>
+      <RangedWeapon_Cooldown>1.6</RangedWeapon_Cooldown>
+      <AccuracyTouch>.75</AccuracyTouch>
+      <AccuracyShort>.8</AccuracyShort>
+      <AccuracyMedium>.75</AccuracyMedium>
+      <AccuracyLong>.65</AccuracyLong>
+    </statBases>
+    <graphicData>
+      <texPath>Things/Item/Equipment/WeaponRanged/Autopistol</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <weaponTags>
+      <li>RobCo_ServiceLaser</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RobCo_Bullet_LaserMedium</defaultProjectile>
+        <range>25.9</range>
+        <warmupTime>.8</warmupTime>
+        <defaultCooldownTime>1.6</defaultCooldownTime>
+        <burstShotCount>3</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>Shot_ChargeRifle</soundCast>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="RobCo_BaseGun">
+    <defName>RobCo_ScorpionStinger</defName>
+    <label>roboscorpion EMP stinger</label>
+    <description>An independently tracking EMP stinger. Targeted electromagnetic bolts disrupt mechanical enemies while the pincers remain the primary damaging attack.</description>
+    <statBases>
+      <MarketValue>200</MarketValue>
+      <Mass>2</Mass>
+      <RangedWeapon_Cooldown>6</RangedWeapon_Cooldown>
+      <AccuracyTouch>.75</AccuracyTouch>
+      <AccuracyShort>.8</AccuracyShort>
+      <AccuracyMedium>.75</AccuracyMedium>
+      <AccuracyLong>.65</AccuracyLong>
+    </statBases>
+    <graphicData>
+      <texPath>FIP-RobCo/Weapons/Misc/RobCo_Invisible</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <weaponTags>
+      <li>RobCo_ScorpionStinger</li>
+    </weaponTags>
+    <verbs>
+      <li>
+        <verbClass>Verb_Shoot</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <defaultProjectile>RobCo_Bullet_Electroshock</defaultProjectile>
+        <range>24.9</range>
+        <warmupTime>0</warmupTime>
+        <defaultCooldownTime>6</defaultCooldownTime>
+        <burstShotCount>1</burstShotCount>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <soundCast>RobCo_ScorpionEMP</soundCast>
+      </li>
+    </verbs>
+  </ThingDef>
+  <ThingDef ParentName="RobCo_BaseGun">
+    <defName>RobCo_QueenStinger</defName>
+    <label>queen stinger beam</label>
+    <description>An independently tracking high-output stinger that sweeps a focused energy beam.</description>
+    <tradeability>None</tradeability>
+    <relicChance>0</relicChance>
+    <smeltable>false</smeltable>
+    <graphicData>
+      <texPath>FIP-RobCo/Weapons/Misc/RobCo_Invisible</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <statBases>
+      <WorkToMake>47000</WorkToMake>
+      <Mass>4</Mass>
+      <AccuracyTouch>0.60</AccuracyTouch>
+      <AccuracyShort>0.70</AccuracyShort>
+      <AccuracyMedium>0.65</AccuracyMedium>
+      <AccuracyLong>0.55</AccuracyLong>
+      <RangedWeapon_Cooldown>5</RangedWeapon_Cooldown>
+    </statBases>
+    <techLevel>Spacer</techLevel>
+    <verbs>
+      <li>
+        <verbClass>Verb_ShootBeam</verbClass>
+        <hasStandardCommand>true</hasStandardCommand>
+        <warmupTime>0</warmupTime>
+        <range>32.9</range>
+        <minRange>0</minRange>
+        <beamFullWidthRange>8</beamFullWidthRange>
+        <burstShotCount>7</burstShotCount>
+        <showBurstShotStats>false</showBurstShotStats>
+        <beamWidth>4</beamWidth>
+        <ticksBetweenBurstShots>10</ticksBetweenBurstShots>
+        <beamDamageDef>Beam</beamDamageDef>
+        <soundCastTail>GunTail_Medium</soundCastTail>
+        <muzzleFlashScale>9</muzzleFlashScale>
+        <soundCastBeam>BeamGraser_Shooting</soundCastBeam>
+        <beamGroundFleckDef>Fleck_BeamBurn</beamGroundFleckDef>
+        <beamFleckChancePerTick>0.32</beamFleckChancePerTick>
+        <beamMaxDeviation>1.5</beamMaxDeviation>
+        <beamCurvature>0.6</beamCurvature>
+        <beamMoteDef>Mote_GraserBeamBase</beamMoteDef>
+        <beamEndEffecterDef>GraserBeam_End</beamEndEffecterDef>
+        <beamChanceToStartFire>.35</beamChanceToStartFire>
+        <beamChanceToAttachFire>.35</beamChanceToAttachFire>
+        <beamFireSizeRange>0.55~0.85</beamFireSizeRange>
+        <beamLineFleckDef>Fleck_BeamSpark</beamLineFleckDef>
+        <beamStartOffset>0.8</beamStartOffset>
+        <beamLineFleckChanceCurve>
+          <points>
+            <li>(0, 0)</li>
+            <li>(0.65, 0.4)</li>
+            <li>(1, 0.75)</li>
+          </points>
+        </beamLineFleckChanceCurve>
+        <beamTotalDamage>140</beamTotalDamage>
+        <defaultCooldownTime>5</defaultCooldownTime>
+      </li>
+    </verbs>
+    <weaponTags>
+      <li>RobCo_QueenStinger</li>
+    </weaponTags>
+    <tools>
+      <li>
+        <label>barrel</label>
+        <capacities>
+          <li>Blunt</li>
+          <li>Poke</li>
+        </capacities>
+        <power>9</power>
+        <cooldownTime>2</cooldownTime>
+      </li>
+    </tools>
+  </ThingDef>
+  <ThingDef ParentName="BaseBullet">
+    <defName>RobCo_PacificatorShell</defName>
+    <label>pacificator artillery shell</label>
+    <graphicData>
+      <texPath>Things/Projectile/Grenade</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+    </graphicData>
+    <thingClass>Projectile_Explosive</thingClass>
+    <projectile>
+      <damageDef>Thump</damageDef>
+      <explosionRadius>3</explosionRadius>
+      <speed>42</speed>
+      <flyOverhead>true</flyOverhead>
+      <damageAmountBase>12</damageAmountBase>
+    </projectile>
+  </ThingDef>
+  <PawnKindDef ParentName="RobCo_SmallRobotKind">
+    <defName>RobCo_Gen1SynthGuard</defName>
+    <label>Gen-1 synth guard</label>
+    <race>RobCo_Gen1Synth</race>
+    <combatPower>120</combatPower>
+    <initialResistanceRange>0</initialResistanceRange>
+    <initialWillRange>0</initialWillRange>
+    <destroyGearOnDrop>false</destroyGearOnDrop>
+    <canStrip>true</canStrip>
+    <weaponTags>
+      <li>RobCo_ServiceLaser</li>
+    </weaponTags>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>FIP-RobCo/Robots/Synth/Gen1/RobCo_SynthT1</texPath>
+          <shaderType>Cutout</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.0</drawSize>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+    <weaponMoney>200~350</weaponMoney>
+  </PawnKindDef>
+</Defs>

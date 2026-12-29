@@ -1,0 +1,10 @@
+<Project>
+  <PropertyGroup>
+    <FIPBuildRoot Condition="'$(FIPBuildRoot)' == ''">$([System.Environment]::GetFolderPath(SpecialFolder.LocalApplicationData))/FIP-Private/maintenance/build</FIPBuildRoot>
+    <BaseIntermediateOutputPath>$(FIPBuildRoot)/obj/$(MSBuildProjectName)/</BaseIntermediateOutputPath>
+    <OutputPath>$(FIPBuildRoot)/bin/$(MSBuildProjectName)/</OutputPath>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <DebugType>none</DebugType>
+    <DebugSymbols>false</DebugSymbols>
+  </PropertyGroup>
+</Project>

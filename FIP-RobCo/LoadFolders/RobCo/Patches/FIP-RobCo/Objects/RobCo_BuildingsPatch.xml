@@ -1,18 +1,5 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Patch letterText for CompProperties_ProximityLetter -->
-
-  <!-- Patch letterText for CompProperties_LeavingsLetter -->
-
-  <!-- BandNode -->
-  <!-- MechGestator -->
-  <!-- Large MechGestator -->
-  <!-- BasicRecharger -->
-  <!-- StandardRecharger -->
-  <!-- SubcoreEncoder -->
-  <!-- SubcoreSoftscanner -->
-  <!-- SubcoreRipscanner -->
-  <!-- Mech Gestators -->
   <Operation Class="PatchOperationReplace">
     <xpath>/Defs/ThingDef[@Name="MechGestatorBase"]/thingClass</xpath>
     <value>
@@ -79,8 +66,6 @@
       <texPath>FIP-RobCo/Buildings/SubcoreRipscanner/RobCo_SubcoreRipscanner</texPath>
     </value>
   </Operation>
-  <!-- Change MechBooster to RobCo Booster -->
-  <!-- Patch MechGestator recipes -->
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ThingDef[defName="MechGestator"]/recipes</xpath>
     <value>
@@ -98,7 +83,6 @@
       <li>RobCo_Liberator_Recipe</li>
     </value>
   </Operation>
-  <!-- Patch LargeMechGestator recipes -->
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/ThingDef[defName="LargeMechGestator"]/recipes</xpath>
     <value>

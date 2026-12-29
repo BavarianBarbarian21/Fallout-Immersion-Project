@@ -1,51 +1,74 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<!-- Courser Restoration -->
-	<RecipeDef ParentName="BaseMechanoidRecipe">
-		<defName>RobCo_RestoreQuestCourser</defName>
-		<label>restore university Courser</label>
-		<description>Restore the unique Courser recovered from the University vault. The platinum chip is integrated into the Courser's synthetic control framework and consumed permanently.</description>
-		<jobString>Restoring Courser.</jobString>
-		<mechResurrection>true</mechResurrection>
-		<gestationCycles>8</gestationCycles>
-		<researchPrerequisites>
-			<li>RobCo_OS</li>
-			<li>RobCo_Choice_Synths</li>
-		</researchPrerequisites>
-		<ingredients>
-			<li>
-				<filter><thingDefs><li>Corpse_Human</li></thingDefs></filter>
-				<count>1</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>Steel</li></thingDefs></filter>
-				<count>100</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>Plasteel</li></thingDefs></filter>
-				<count>100</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
-				<count>6</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>Uranium</li></thingDefs></filter>
-				<count>50</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>RobCo_PlatinumChip</li></thingDefs></filter>
-				<count>1</count>
-			</li>
-		</ingredients>
-		<fixedIngredientFilter>
-			<thingDefs>
-				<li>Corpse_Human</li>
-			</thingDefs>
-		</fixedIngredientFilter>
-		<recipeUsers>
-			<li>RobCo_UndergroundMechanicLair</li>
-		</recipeUsers>
-		<displayPriority>550</displayPriority>
-	</RecipeDef>
+  <RecipeDef ParentName="BaseMechanoidRecipe">
+    <defName>RobCo_RestoreQuestCourser</defName>
+    <label>restore university Courser</label>
+    <description>Restore the unique Courser recovered from the University vault. The platinum chip is integrated into the Courser's synthetic control framework and consumed permanently.</description>
+    <jobString>Restoring Courser.</jobString>
+    <mechResurrection>true</mechResurrection>
+    <gestationCycles>8</gestationCycles>
+    <researchPrerequisites>
+      <li>RobCo_OS</li>
+      <li>RobCo_Choice_Synths</li>
+    </researchPrerequisites>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Corpse_Human</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>100</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>100</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>6</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RobCo_PlatinumChip</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_Human</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <recipeUsers>
+      <li>RobCo_UndergroundMechanicLair</li>
+    </recipeUsers>
+    <displayPriority>550</displayPriority>
+  </RecipeDef>
 </Defs>

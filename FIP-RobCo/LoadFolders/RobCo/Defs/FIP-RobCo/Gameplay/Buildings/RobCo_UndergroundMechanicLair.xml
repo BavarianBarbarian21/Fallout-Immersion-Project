@@ -1,110 +1,120 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<ThingDef ParentName="MechGestatorBase">
-		<defName>RobCo_UndergroundMechanicLair</defName>
-		<label>underground mechanic lair</label>
-		<description>A 5x5 RobCo heavy-maintenance gantry for restoring irreplaceable prototype machines recovered from pre-War vaults. Its reconstruction cradle accepts an intact prototype chassis and permanently integrates the platinum chip into the repaired machine.</description>
-		<thingClass>FIP.RobCo.Building_RobCoMechGestator</thingClass>
-		<graphicData>
-			<texPath>FIP-RobCo/Buildings/UndergroundMechanicalLair/RobCo_MechGestator</texPath>
-			<graphicClass>Graphic_Single</graphicClass>
-			<drawSize>(7.5,7.5)</drawSize>
-			<shadowData>
-				<volume>(4.8, 4.5, 3.2)</volume>
-			</shadowData>
-		</graphicData>
-		<uiIconPath>FIP-RobCo/Buildings/UndergroundMechanicalLair/RobCo_MechGestator_MenuIcon</uiIconPath>
-		<uiIconScale>1.5</uiIconScale>
-		<rotatable>true</rotatable>
-		<defaultPlacingRot>North</defaultPlacingRot>
-		<interactionCellOffset>(0,0,-3)</interactionCellOffset>
-		<statBases>
-			<MaxHitPoints>700</MaxHitPoints>
-			<WorkToBuild>30000</WorkToBuild>
-			<Mass>90</Mass>
-			<Flammability>0.25</Flammability>
-		</statBases>
-		<size>(5,5)</size>
-		<costList>
-			<Steel>600</Steel>
-			<Plasteel>250</Plasteel>
-			<ComponentIndustrial>12</ComponentIndustrial>
-			<ComponentSpacer>4</ComponentSpacer>
-		</costList>
-		<researchPrerequisites>
-			<li>RobCo_OS</li>
-		</researchPrerequisites>
-		<constructionSkillPrerequisite>10</constructionSkillPrerequisite>
-		<uiOrder>2410</uiOrder>
-		<building>
-			<barDrawData>
-				<north><preRotationOffset>(-2.1, 2.15)</preRotationOffset><size>(0.9, 0.14)</size></north>
-				<south><preRotationOffset>(-2.1, 2.05)</preRotationOffset><size>(0.9, 0.14)</size></south>
-				<east><preRotationOffset>(2.1, -2.15)</preRotationOffset><size>(0.9, 0.14)</size></east>
-				<west><preRotationOffset>(-2.1, -2.15)</preRotationOffset><size>(0.9, 0.14)</size></west>
-			</barDrawData>
-			<formingGraphicData>
-				<texPath>FIP-RobCo/Buildings/UndergroundMechanicalLair/RobCo_UnfinishedRobot</texPath>
-				<graphicClass>Graphic_Single</graphicClass>
-				<drawSize>(2.5,2.5)</drawSize>
-			</formingGraphicData>
-			<formingMechBobSpeed>0</formingMechBobSpeed>
-			<formingMechYBobDistance>0</formingMechYBobDistance>
-			<formingMechPerRotationOffset>
-				<li>(0, 0, 0.7)</li>
-				<li>(0, 0, 0.7)</li>
-				<li>(0, 0, 0.7)</li>
-				<li>(0, 0, 0.7)</li>
-			</formingMechPerRotationOffset>
-			<!-- Unfinished Robot -->
-			<maxFormedMechDrawSize>(0,0)</maxFormedMechDrawSize>
-			<mechGestatorCylinderGraphic>
-				<!-- Gestator Cylinder -->
-				<texPath>FIP-RobCo/Weapons/Misc/RobCo_Invisible</texPath>
-				<graphicClass>Graphic_Single</graphicClass>
-				<drawSize>(7.5,7.5)</drawSize>
-				<shaderType>Transparent</shaderType>
-			</mechGestatorCylinderGraphic>
-			<mechGestatorTopGraphic>
-				<texPath>FIP-RobCo/Buildings/UndergroundMechanicalLair/RobCo_MechGestatorTop</texPath>
-				<graphicClass>Graphic_Single</graphicClass>
-				<drawSize>(7.5,7.5)</drawSize>
-			</mechGestatorTopGraphic>
-			<gestatorFormingMote>
-				<north>MechGestatorFormingLarge_North</north>
-				<east>MechGestatorFormingLarge_East</east>
-				<west>MechGestatorFormingLarge_West</west>
-				<south>MechGestatorFormingLarge_South</south>
-			</gestatorFormingMote>
-			<gestatorCycleCompleteMote>
-				<north>MechGestatorCycleCompleteLarge_North</north>
-				<east>MechGestatorCycleCompleteLarge_East</east>
-				<west>MechGestatorCycleCompleteLarge_West</west>
-				<south>MechGestatorCycleCompleteLarge_South</south>
-			</gestatorCycleCompleteMote>
-			<gestatorFormedMote>
-				<north>MechGestatorFormedLarge_North</north>
-				<east>MechGestatorFormedLarge_East</east>
-				<west>MechGestatorFormedLarge_West</west>
-				<south>MechGestatorFormedLarge_South</south>
-			</gestatorFormedMote>
-		</building>
-		<recipes>
-			<li>RobCo_RestoreLibertyPrime</li>
-			<li>RobCo_RepairLibertyPrime</li>
-			<li>RobCo_RestoreWarMachine</li>
-			<li>RobCo_RepairWarMachine</li>
-			<li>RobCo_Pacificator_Recipe</li>
-			<li>RobCo_RepairPacificator</li>
-			<li>RobCo_RoboScorpionQueen_Recipe</li>
-			<li>RobCo_RepairRoboScorpionQueen</li>
-		</recipes>
-		<comps>
-			<li Class="CompProperties_Power">
-				<compClass>CompPowerTrader</compClass>
-				<basePowerConsumption>1500</basePowerConsumption>
-				<idlePowerDraw>100</idlePowerDraw>
-			</li>
-		</comps>
-	</ThingDef>
+  <ThingDef ParentName="MechGestatorBase">
+    <defName>RobCo_UndergroundMechanicLair</defName>
+    <label>underground mechanic lair</label>
+    <description>A 5x5 RobCo heavy-maintenance gantry for restoring irreplaceable prototype machines recovered from pre-War vaults. Its reconstruction cradle accepts an intact prototype chassis and permanently integrates the platinum chip into the repaired machine.</description>
+    <thingClass>FIP.RobCo.Building_RobCoMechGestator</thingClass>
+    <graphicData>
+      <texPath>FIP-RobCo/Buildings/UndergroundMechanicalLair/RobCo_MechGestator</texPath>
+      <graphicClass>Graphic_Single</graphicClass>
+      <drawSize>(7.5,7.5)</drawSize>
+      <shadowData>
+        <volume>(4.8, 4.5, 3.2)</volume>
+      </shadowData>
+    </graphicData>
+    <uiIconPath>FIP-RobCo/Buildings/UndergroundMechanicalLair/RobCo_MechGestator_MenuIcon</uiIconPath>
+    <uiIconScale>1.5</uiIconScale>
+    <rotatable>true</rotatable>
+    <defaultPlacingRot>North</defaultPlacingRot>
+    <interactionCellOffset>(0,0,-3)</interactionCellOffset>
+    <statBases>
+      <MaxHitPoints>700</MaxHitPoints>
+      <WorkToBuild>30000</WorkToBuild>
+      <Mass>90</Mass>
+      <Flammability>0.25</Flammability>
+    </statBases>
+    <size>(5,5)</size>
+    <costList>
+      <Steel>600</Steel>
+      <Plasteel>250</Plasteel>
+      <ComponentIndustrial>12</ComponentIndustrial>
+      <ComponentSpacer>4</ComponentSpacer>
+    </costList>
+    <researchPrerequisites>
+      <li>RobCo_OS</li>
+    </researchPrerequisites>
+    <constructionSkillPrerequisite>10</constructionSkillPrerequisite>
+    <uiOrder>2410</uiOrder>
+    <building>
+      <barDrawData>
+        <north>
+          <preRotationOffset>(-2.1, 2.15)</preRotationOffset>
+          <size>(0.9, 0.14)</size>
+        </north>
+        <south>
+          <preRotationOffset>(-2.1, 2.05)</preRotationOffset>
+          <size>(0.9, 0.14)</size>
+        </south>
+        <east>
+          <preRotationOffset>(2.1, -2.15)</preRotationOffset>
+          <size>(0.9, 0.14)</size>
+        </east>
+        <west>
+          <preRotationOffset>(-2.1, -2.15)</preRotationOffset>
+          <size>(0.9, 0.14)</size>
+        </west>
+      </barDrawData>
+      <formingGraphicData>
+        <texPath>FIP-RobCo/Buildings/UndergroundMechanicalLair/RobCo_UnfinishedRobot</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <drawSize>(2.5,2.5)</drawSize>
+      </formingGraphicData>
+      <formingMechBobSpeed>0</formingMechBobSpeed>
+      <formingMechYBobDistance>0</formingMechYBobDistance>
+      <formingMechPerRotationOffset>
+        <li>(0, 0, 0.7)</li>
+        <li>(0, 0, 0.7)</li>
+        <li>(0, 0, 0.7)</li>
+        <li>(0, 0, 0.7)</li>
+      </formingMechPerRotationOffset>
+      <maxFormedMechDrawSize>(0,0)</maxFormedMechDrawSize>
+      <mechGestatorCylinderGraphic>
+        <texPath>FIP-RobCo/Weapons/Misc/RobCo_Invisible</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <drawSize>(7.5,7.5)</drawSize>
+        <shaderType>Transparent</shaderType>
+      </mechGestatorCylinderGraphic>
+      <mechGestatorTopGraphic>
+        <texPath>FIP-RobCo/Buildings/UndergroundMechanicalLair/RobCo_MechGestatorTop</texPath>
+        <graphicClass>Graphic_Single</graphicClass>
+        <drawSize>(7.5,7.5)</drawSize>
+      </mechGestatorTopGraphic>
+      <gestatorFormingMote>
+        <north>MechGestatorFormingLarge_North</north>
+        <east>MechGestatorFormingLarge_East</east>
+        <west>MechGestatorFormingLarge_West</west>
+        <south>MechGestatorFormingLarge_South</south>
+      </gestatorFormingMote>
+      <gestatorCycleCompleteMote>
+        <north>MechGestatorCycleCompleteLarge_North</north>
+        <east>MechGestatorCycleCompleteLarge_East</east>
+        <west>MechGestatorCycleCompleteLarge_West</west>
+        <south>MechGestatorCycleCompleteLarge_South</south>
+      </gestatorCycleCompleteMote>
+      <gestatorFormedMote>
+        <north>MechGestatorFormedLarge_North</north>
+        <east>MechGestatorFormedLarge_East</east>
+        <west>MechGestatorFormedLarge_West</west>
+        <south>MechGestatorFormedLarge_South</south>
+      </gestatorFormedMote>
+    </building>
+    <recipes>
+      <li>RobCo_RestoreLibertyPrime</li>
+      <li>RobCo_RepairLibertyPrime</li>
+      <li>RobCo_RestoreWarMachine</li>
+      <li>RobCo_RepairWarMachine</li>
+      <li>RobCo_Pacificator_Recipe</li>
+      <li>RobCo_RepairPacificator</li>
+      <li>RobCo_RoboScorpionQueen_Recipe</li>
+      <li>RobCo_RepairRoboScorpionQueen</li>
+    </recipes>
+    <comps>
+      <li Class="CompProperties_Power">
+        <compClass>CompPowerTrader</compClass>
+        <basePowerConsumption>1500</basePowerConsumption>
+        <idlePowerDraw>100</idlePowerDraw>
+      </li>
+    </comps>
+  </ThingDef>
 </Defs>

@@ -1,206 +1,261 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-	<ThingDef Name="RobCo_RoboscorpionBase" ParentName="BaseMechanoid" Abstract="True">
-		<statBases>
-			<MarketValue>3000</MarketValue>
-			<Mass>53.3333</Mass>
-			<MoveSpeed>3.0</MoveSpeed>
-			<ArmorRating_Blunt>0.30</ArmorRating_Blunt>
-			<ArmorRating_Sharp>0.50</ArmorRating_Sharp>
-			<MechEnergyLossPerHP>0.50</MechEnergyLossPerHP>
-			<BandwidthCost>1</BandwidthCost>
-		</statBases>
-		<race>
-			<body>RobCo_Assaultron</body>
-			<intelligence>ToolUser</intelligence>
-			<thinkTreeMain>Mechanoid</thinkTreeMain>
-			<soundCallIntervalRange>6000~12000</soundCallIntervalRange>
-			<soundCallIntervalFriendlyFactor>2</soundCallIntervalFriendlyFactor>
-			<baseBodySize>1.5</baseBodySize>
-			<baseHealthScale>4.0</baseHealthScale>
-			<mechWeightClass>Light</mechWeightClass>
-			<lifeStageAges>
-				<li>
-					<def>MechanoidFullyFormed</def>
-					<minAge>0</minAge>
-				</li>
-			</lifeStageAges>
-		</race>
-		<butcherProducts>
-			<Steel>10</Steel>
-		</butcherProducts>
-		<tools>
-			<li>
-				<label>chassis</label>
-				<capacities>
-					<li>Blunt</li>
-				</capacities>
-				<power>12</power>
-				<cooldownTime>2.0</cooldownTime>
-				<linkedBodyPartsGroup>Torso</linkedBodyPartsGroup>
-				<ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
-			</li>
-		</tools>
-	</ThingDef>
-
-	<RecipeDef Name="RobCo_RoboscorpionBase_Recipe" ParentName="BaseMechanoidRecipe" Abstract="True">
-		<gestationCycles>8</gestationCycles>
-		<ingredients>
-			<li>
-				<filter>
-					<thingDefs>
-						<li>Steel</li>
-					</thingDefs>
-				</filter>
-				<count>200</count>
-			</li>
-			<li>
-				<filter>
-					<thingDefs>
-						<li>Plasteel</li>
-					</thingDefs>
-				</filter>
-				<count>120</count>
-			</li>
-			<li>
-				<filter>
-					<thingDefs>
-						<li>ComponentSpacer</li>
-					</thingDefs>
-				</filter>
-				<count>2</count>
-			</li>
-		</ingredients>
-		<displayPriority>350</displayPriority>
-	</RecipeDef>
-
-	<ThingDef ParentName="RobCo_RoboscorpionBase">
-		<defName>RobCo_RoboScorpion</defName>
-		<label>roboscorpion</label>
-		<description>A Big MT combat automaton modeled after a radscorpion. Armored pincers hold targets in place while an articulated tail tracks them with an integrated energy weapon. Roboscorpions combine animal-like movement with the Think Tank's experimental targeting logic, making them persistent hunters at close and medium range.</description>
-	</ThingDef>
-
-	<PawnKindDef ParentName="RobCo_LargeRobotKind">
-		<defName>RobCo_RoboScorpion</defName>
-		<label>roboscorpion</label>
-		<race>RobCo_RoboScorpion</race>
-		<combatPower>250</combatPower>
-		<lifeStages>
-			<li>
-				<bodyGraphicData>
-					<texPath>FIP-RobCo/Robots/Roboscorpion/RobCo_Roboscorpion</texPath>
-					<shaderType>CutoutWithOverlay</shaderType>
-					<graphicClass>Graphic_Multi</graphicClass>
-					<drawSize>1.8</drawSize>
-				</bodyGraphicData>
-			</li>
-		</lifeStages>
-	</PawnKindDef>
-
-	<RecipeDef ParentName="RobCo_RoboscorpionBase_Recipe">
-		<defName>RobCo_RoboScorpion_Recipe</defName>
-		<label>craft roboscorpion</label>
-		<description>Craft a Roboscorpion.</description>
-		<researchPrerequisites>
-			<li>RobCo_OS</li>
-			<li>RobCo_Choice_ThinkTank</li>
-		</researchPrerequisites>
-		<products>
-			<RobCo_RoboScorpion>1</RobCo_RoboScorpion>
-		</products>
-	</RecipeDef>
-
-	<ThingDef ParentName="RobCo_RoboscorpionBase">
-		<defName>RobCo_RoboScorpionQueen</defName>
-		<label>giant roboscorpion queen</label>
-		<description>An enormous experimental Roboscorpion built by the Big MT Think Tank as a battlefield-intelligence testbed. Its reinforced carapace, oversized pincers, and high-output tail weapon turn the familiar design into a walking siege engine. The queen's adaptive combat routines were created to study how long a machine could keep learning after every sensible safety limit had been removed.</description>
-		<statBases>
-			<Mass>80</Mass>
-			<BandwidthCost>8</BandwidthCost>
-		</statBases>
-		<race>
-			<baseBodySize>2.5</baseBodySize>
-			<mechWeightClass>Heavy</mechWeightClass>
-		</race>
-	</ThingDef>
-
-	<PawnKindDef ParentName="RobCo_HugeRobotKind">
-		<defName>RobCo_RoboScorpionQueen</defName>
-		<label>giant roboscorpion queen</label>
-		<race>RobCo_RoboScorpionQueen</race>
-		<combatPower>1200</combatPower>
-		<lifeStages>
-			<li>
-				<bodyGraphicData>
-					<texPath>FIP-RobCo/Robots/Roboscorpion/RobCo_Roboscorpion</texPath>
-					<shaderType>CutoutWithOverlay</shaderType>
-					<graphicClass>Graphic_Multi</graphicClass>
-					<drawSize>3.0</drawSize>
-				</bodyGraphicData>
-			</li>
-		</lifeStages>
-	</PawnKindDef>
-
-	<RecipeDef Name="RobCo_RoboScorpionQueenBase_Recipe" ParentName="BaseMechanoidRecipe" Abstract="True">
-		<gestationCycles>12</gestationCycles>
-		<researchPrerequisites>
-			<li>RobCo_OS</li>
-			<li>RobCo_Choice_ThinkTank</li>
-		</researchPrerequisites>
-		<ingredients>
-			<li>
-				<filter><thingDefs><li>Corpse_RobCo_RoboScorpionQueen</li></thingDefs></filter>
-				<count>1</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>Steel</li></thingDefs></filter>
-				<count>600</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>Plasteel</li></thingDefs></filter>
-				<count>450</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>ComponentSpacer</li></thingDefs></filter>
-				<count>6</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>Uranium</li></thingDefs></filter>
-				<count>50</count>
-			</li>
-			<li>
-				<filter><thingDefs><li>RobCo_PlatinumChip</li></thingDefs></filter>
-				<count>1</count>
-			</li>
-		</ingredients>
-		<fixedIngredientFilter>
-			<thingDefs>
-				<li>Corpse_RobCo_RoboScorpionQueen</li>
-			</thingDefs>
-		</fixedIngredientFilter>
-		<displayPriority>500</displayPriority>
-	</RecipeDef>
-
-	<RecipeDef ParentName="RobCo_RoboScorpionQueenBase_Recipe">
-		<defName>RobCo_RoboScorpionQueen_Recipe</defName>
-		<label>restore giant roboscorpion queen</label>
-		<description>Restore the unique giant Roboscorpion queen recovered from the Big MT vault. The platinum chip is integrated into its command system and consumed permanently.</description>
-		<descriptionHyperlinks>
-			<ThingDef>RobCo_RoboScorpionQueen</ThingDef>
-		</descriptionHyperlinks>
-		<products>
-			<RobCo_RoboScorpionQueen>1</RobCo_RoboScorpionQueen>
-		</products>
-	</RecipeDef>
-
-	<RecipeDef ParentName="RobCo_RoboScorpionQueenBase_Recipe">
-		<defName>RobCo_RepairRoboScorpionQueen</defName>
-		<label>repair giant roboscorpion queen</label>
-		<description>Repair a destroyed giant Roboscorpion queen. The platinum chip is integrated into its command system and consumed permanently.</description>
-		<mechResurrection>true</mechResurrection>
-		<displayPriority>501</displayPriority>
-		<descriptionHyperlinks>
-			<ThingDef>RobCo_RoboScorpionQueen</ThingDef>
-		</descriptionHyperlinks>
-	</RecipeDef>
+  <ThingDef Name="RobCo_RoboscorpionBase" ParentName="BaseMechanoid" Abstract="True">
+    <statBases>
+      <MarketValue>3000</MarketValue>
+      <Mass>53.3333</Mass>
+      <MoveSpeed>3.0</MoveSpeed>
+      <ArmorRating_Blunt>0.30</ArmorRating_Blunt>
+      <ArmorRating_Sharp>0.50</ArmorRating_Sharp>
+      <MechEnergyLossPerHP>0.50</MechEnergyLossPerHP>
+      <BandwidthCost>1</BandwidthCost>
+      <EMPResistance>1</EMPResistance>
+    </statBases>
+    <race>
+      <body>RobCo_Assaultron</body>
+      <intelligence>ToolUser</intelligence>
+      <thinkTreeMain>Mechanoid</thinkTreeMain>
+      <soundCallIntervalRange>6000~12000</soundCallIntervalRange>
+      <soundCallIntervalFriendlyFactor>2</soundCallIntervalFriendlyFactor>
+      <baseBodySize>1.5</baseBodySize>
+      <baseHealthScale>4.0</baseHealthScale>
+      <mechWeightClass>Light</mechWeightClass>
+      <lifeStageAges>
+        <li>
+          <def>MechanoidFullyFormed</def>
+          <minAge>0</minAge>
+        </li>
+      </lifeStageAges>
+    </race>
+    <butcherProducts>
+      <Steel>10</Steel>
+    </butcherProducts>
+    <tools>
+      <li>
+        <label>chassis</label>
+        <capacities>
+          <li>Blunt</li>
+        </capacities>
+        <power>12</power>
+        <cooldownTime>2.0</cooldownTime>
+        <linkedBodyPartsGroup>Torso</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+  </ThingDef>
+  <RecipeDef Name="RobCo_RoboscorpionBase_Recipe" ParentName="BaseMechanoidRecipe" Abstract="True">
+    <gestationCycles>8</gestationCycles>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>200</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>120</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>2</count>
+      </li>
+    </ingredients>
+    <displayPriority>350</displayPriority>
+  </RecipeDef>
+  <ThingDef ParentName="RobCo_RoboscorpionBase">
+    <defName>RobCo_RoboScorpion</defName>
+    <label>roboscorpion</label>
+    <description>A Big MT combat automaton modeled after a radscorpion. Armored pincers provide the primary attack while an articulated tail independently fires targeted EMP bolts at mechanical enemies. Shielded circuitry protects the roboscorpion from EMP disruption. Roboscorpions combine animal-like movement with the Think Tank's experimental targeting logic, making them persistent hunters at close and medium range.</description>
+    <race>
+      <baseHealthScale>3</baseHealthScale>
+    </race>
+    <comps>
+      <li Class="CompProperties_TurretGun">
+        <turretDef>RobCo_ScorpionStinger</turretDef>
+        <autoAttack>true</autoAttack>
+      </li>
+    </comps>
+  </ThingDef>
+  <PawnKindDef ParentName="RobCo_LargeRobotKind">
+    <defName>RobCo_RoboScorpion</defName>
+    <label>roboscorpion</label>
+    <race>RobCo_RoboScorpion</race>
+    <combatPower>300</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>FIP-RobCo/Robots/Roboscorpion/RobCo_Roboscorpion</texPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>1.8</drawSize>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <RecipeDef ParentName="RobCo_RoboscorpionBase_Recipe">
+    <defName>RobCo_RoboScorpion_Recipe</defName>
+    <label>craft roboscorpion</label>
+    <description>Craft a Roboscorpion.</description>
+    <researchPrerequisites>
+      <li>RobCo_OS</li>
+      <li>RobCo_Choice_ThinkTank</li>
+    </researchPrerequisites>
+    <products>
+      <RobCo_RoboScorpion>1</RobCo_RoboScorpion>
+    </products>
+  </RecipeDef>
+  <ThingDef ParentName="RobCo_RoboscorpionBase">
+    <defName>RobCo_RoboScorpionQueen</defName>
+    <label>giant roboscorpion queen</label>
+    <description>An enormous experimental Roboscorpion built by the Big MT Think Tank as a battlefield-intelligence testbed. Its reinforced carapace, oversized pincers, and high-output tail weapon turn the familiar design into a walking siege engine. The queen's adaptive combat routines were created to study how long a machine could keep learning after every sensible safety limit had been removed.</description>
+    <statBases>
+      <Mass>80</Mass>
+      <BandwidthCost>8</BandwidthCost>
+      <ArmorRating_Sharp>.75</ArmorRating_Sharp>
+      <ArmorRating_Blunt>.45</ArmorRating_Blunt>
+    </statBases>
+    <race>
+      <baseBodySize>2.5</baseBodySize>
+      <mechWeightClass>Heavy</mechWeightClass>
+      <baseHealthScale>8</baseHealthScale>
+    </race>
+    <comps>
+      <li Class="CompProperties_TurretGun">
+        <turretDef>RobCo_QueenStinger</turretDef>
+        <autoAttack>true</autoAttack>
+      </li>
+      <li Class="FIP.RobCo.CompProperties_NonHostilePawnAura">
+        <hediffDef>RobCo_QueenScorpionUplink</hediffDef>
+        <refreshTicks>30</refreshTicks>
+        <toolUserOnly>false</toolUserOnly>
+        <mechanoidOnly>true</mechanoidOnly>
+        <alliesOnly>true</alliesOnly>
+        <radius>14</radius>
+        <targetThingDefName>RobCo_RoboScorpion</targetThingDefName>
+      </li>
+    </comps>
+    <tools Inherit="False">
+      <li>
+        <label>pincer</label>
+        <capacities>
+          <li>Cut</li>
+        </capacities>
+        <power>32</power>
+        <cooldownTime>2</cooldownTime>
+        <linkedBodyPartsGroup>Torso</linkedBodyPartsGroup>
+        <ensureLinkedBodyPartsGroupAlwaysUsable>true</ensureLinkedBodyPartsGroupAlwaysUsable>
+      </li>
+    </tools>
+  </ThingDef>
+  <PawnKindDef ParentName="RobCo_HugeRobotKind">
+    <defName>RobCo_RoboScorpionQueen</defName>
+    <label>giant roboscorpion queen</label>
+    <race>RobCo_RoboScorpionQueen</race>
+    <combatPower>1200</combatPower>
+    <lifeStages>
+      <li>
+        <bodyGraphicData>
+          <texPath>FIP-RobCo/Robots/Roboscorpion/RobCo_Roboscorpion</texPath>
+          <shaderType>CutoutWithOverlay</shaderType>
+          <graphicClass>Graphic_Multi</graphicClass>
+          <drawSize>3.0</drawSize>
+        </bodyGraphicData>
+      </li>
+    </lifeStages>
+  </PawnKindDef>
+  <RecipeDef Name="RobCo_RoboScorpionQueenBase_Recipe" ParentName="BaseMechanoidRecipe" Abstract="True">
+    <gestationCycles>12</gestationCycles>
+    <researchPrerequisites>
+      <li>RobCo_OS</li>
+      <li>RobCo_Choice_ThinkTank</li>
+    </researchPrerequisites>
+    <ingredients>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Corpse_RobCo_RoboScorpionQueen</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Steel</li>
+          </thingDefs>
+        </filter>
+        <count>600</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Plasteel</li>
+          </thingDefs>
+        </filter>
+        <count>450</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>ComponentSpacer</li>
+          </thingDefs>
+        </filter>
+        <count>6</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>Uranium</li>
+          </thingDefs>
+        </filter>
+        <count>50</count>
+      </li>
+      <li>
+        <filter>
+          <thingDefs>
+            <li>RobCo_PlatinumChip</li>
+          </thingDefs>
+        </filter>
+        <count>1</count>
+      </li>
+    </ingredients>
+    <fixedIngredientFilter>
+      <thingDefs>
+        <li>Corpse_RobCo_RoboScorpionQueen</li>
+      </thingDefs>
+    </fixedIngredientFilter>
+    <displayPriority>500</displayPriority>
+  </RecipeDef>
+  <RecipeDef ParentName="RobCo_RoboScorpionQueenBase_Recipe">
+    <defName>RobCo_RoboScorpionQueen_Recipe</defName>
+    <label>restore giant roboscorpion queen</label>
+    <description>Restore the unique giant Roboscorpion queen recovered from the Big MT vault. The platinum chip is integrated into its command system and consumed permanently.</description>
+    <descriptionHyperlinks>
+      <ThingDef>RobCo_RoboScorpionQueen</ThingDef>
+    </descriptionHyperlinks>
+    <products>
+      <RobCo_RoboScorpionQueen>1</RobCo_RoboScorpionQueen>
+    </products>
+  </RecipeDef>
+  <RecipeDef ParentName="RobCo_RoboScorpionQueenBase_Recipe">
+    <defName>RobCo_RepairRoboScorpionQueen</defName>
+    <label>repair giant roboscorpion queen</label>
+    <description>Repair a destroyed giant Roboscorpion queen. The platinum chip is integrated into its command system and consumed permanently.</description>
+    <mechResurrection>true</mechResurrection>
+    <displayPriority>501</displayPriority>
+    <descriptionHyperlinks>
+      <ThingDef>RobCo_RoboScorpionQueen</ThingDef>
+    </descriptionHyperlinks>
+  </RecipeDef>
 </Defs>

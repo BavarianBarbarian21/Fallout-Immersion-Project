@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Patch>
   <Operation Class="PatchOperationSequence">
     <success>Always</success>
@@ -22,36 +22,25 @@
         </value>
       </li>
       <li Class="PatchOperationRemove">
-        <xpath>/Defs/XenotypeDef[defName="Sanguophage"]/genes/li[text()="HemogenDrain"]</xpath>
+        <xpath>/Defs/XenotypeDef[defName="WestTek_Xenotype_Wendigo"]/genes/li[text()="HemogenDrain"]</xpath>
       </li>
       <li Class="PatchOperationAdd">
-        <xpath>/Defs/XenotypeDef[defName="Sanguophage"]/genes</xpath>
+        <xpath>/Defs/XenotypeDef[defName="WestTek_Xenotype_Wendigo"]/genes</xpath>
         <value>
           <li>VRE_ExtremeHemogenDrain</li>
           <li>VRE_CorpseFeeder</li>
         </value>
       </li>
-      <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+      <li Class="PatchOperationRemove">
         <xpath>/Defs/PawnKindDef[@Name="SanguophageBase"]/xenotypeSet/xenotypeChances/VRE_Ekkimian</xpath>
       </li>
-      <li Class="FIP.WestTek.PatchOperationRemoveUnlessRestoreXenotypes">
+      <li Class="PatchOperationRemove">
         <xpath>/Defs/PawnKindDef[@Name="SanguophageBase"]/xenotypeSet/xenotypeChances/VRE_Bruxa</xpath>
       </li>
     </operations>
   </Operation>
-  <Operation Class="PatchOperationRemove">
-    <xpath>Defs/XenotypeDef[defName="VRE_Strigoi"]/genes/li[text()="VRE_HeartCrush"]</xpath>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>Defs/XenotypeDef[defName="VRE_Strigoi"]/genes/li[text()="AptitudeTerrible_Social"]</xpath>
-    <value>
-      <li>AptitudeStrong_Social</li>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>Defs/XenotypeDef[defName="VRE_Strigoi"]/genes/li[text()="AptitudeStrong_Intellectual"]</xpath>
-    <value>
-      <li>AptitudeStrong_Artistic</li>
-    </value>
+  <Operation Class="FIP.WestTek.PatchOperationRemapXenotypes">
+    <xpath>/Defs/PawnKindDef[@Name="SanguophageBase"]/xenotypeSet/xenotypeChances</xpath>
+    <source>VRE_Strigoi</source>
   </Operation>
 </Patch>

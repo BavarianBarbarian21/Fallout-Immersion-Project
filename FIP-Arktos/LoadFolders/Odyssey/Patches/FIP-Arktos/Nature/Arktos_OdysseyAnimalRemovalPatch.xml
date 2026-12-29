@@ -22,7 +22,9 @@
       <li Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/PawnKindDef[contains("|Alligator|AlphaThrumbo|Crow|Flamingo|Gorilla|Hippo|LavaSnail|Macaw|Mastodon|Megavole|MonitorLizard|Panda|Peacock|Penguin|PrairieDog|StoneCrab|Tiger|Wolf_Great|", concat("|", defName, "|"))]</xpath>
-        <value><canArriveManhunter>false</canArriveManhunter></value>
+        <value>
+          <canArriveManhunter>false</canArriveManhunter>
+        </value>
       </li>
       <li Class="PatchOperationRemove">
         <success>Always</success>
@@ -31,7 +33,9 @@
       <li Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/ThingDef[contains("|EggCrowUnfertilized|EggCrowFertilized|EggMacawUnfertilized|EggMacawFertilized|EggFlamingoUnfertilized|EggFlamingoFertilized|EggPeacockUnfertilized|EggPeacockFertilized|EggPenguinUnfertilized|EggPenguinFertilized|EggMonitorLizardUnfertilized|EggMonitorLizardFertilized|EggAlligatorUnfertilized|EggAlligatorFertilized|", concat("|", defName, "|"))]</xpath>
-        <value><tradeability>None</tradeability></value>
+        <value>
+          <tradeability>None</tradeability>
+        </value>
       </li>
     </operations>
   </Operation>

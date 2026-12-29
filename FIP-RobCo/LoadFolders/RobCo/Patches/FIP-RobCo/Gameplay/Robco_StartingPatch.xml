@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Scenario text is supplied exclusively by DefInjected. -->
   <Operation Class="FIP.RobCo.PatchOperationReplaceUnlessRestoreMechanoids">
     <xpath>/Defs/QuestScriptDef[defName="MechanitorStartingMech"]/root[@Class="QuestNode_Root_MechanitorStartingMech"]/mechTypes</xpath>
     <value>
@@ -21,10 +20,26 @@
   <Operation Class="FIP.RobCo.PatchOperationAddUnlessRestoreMechanoids">
     <xpath>/Defs/ScenarioDef[defName="Mechanitor"]/scenario/parts</xpath>
     <value>
-      <li Class="ScenPart_StartingMech"><def>StartingMech</def><mechKind>RobCo_Constructron</mechKind><overseenByPlayerPawnChance>1</overseenByPlayerPawnChance></li>
-      <li Class="ScenPart_StartingMech"><def>StartingMech</def><mechKind>RobCo_Factotron</mechKind><overseenByPlayerPawnChance>1</overseenByPlayerPawnChance></li>
-      <li Class="ScenPart_StartingMech"><def>StartingMech</def><mechKind>RobCo_Utilitron</mechKind><overseenByPlayerPawnChance>1</overseenByPlayerPawnChance></li>
-      <li Class="ScenPart_StartingMech"><def>StartingMech</def><mechKind>RobCo_Collectron</mechKind><overseenByPlayerPawnChance>1</overseenByPlayerPawnChance></li>
+      <li Class="ScenPart_StartingMech">
+        <def>StartingMech</def>
+        <mechKind>RobCo_Constructron</mechKind>
+        <overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+      </li>
+      <li Class="ScenPart_StartingMech">
+        <def>StartingMech</def>
+        <mechKind>RobCo_Factotron</mechKind>
+        <overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+      </li>
+      <li Class="ScenPart_StartingMech">
+        <def>StartingMech</def>
+        <mechKind>RobCo_Utilitron</mechKind>
+        <overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+      </li>
+      <li Class="ScenPart_StartingMech">
+        <def>StartingMech</def>
+        <mechKind>RobCo_Collectron</mechKind>
+        <overseenByPlayerPawnChance>1</overseenByPlayerPawnChance>
+      </li>
     </value>
   </Operation>
 </Patch>

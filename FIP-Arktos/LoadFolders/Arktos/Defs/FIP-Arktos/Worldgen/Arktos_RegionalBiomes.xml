@@ -1,10 +1,10 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Defs>
   <BiomeDef ParentName="Arktos_Nature">
     <defName>Arktos_Appalachia</defName>
     <label>appalachia</label>
     <description>Forested eastern ridges, sheltered valleys and old mountain roads.</description>
-    <workerClass>FIP.Arktos.BiomeWorker_Redwood</workerClass>
+    <workerClass>FIP.Arktos.BiomeWorker_PresetOnly</workerClass>
     <texture>FIP-Arktos/Biomes/Arktos_Redwood</texture>
     <animalDensity>2.3</animalDensity>
     <plantDensity>0.4</plantDensity>
@@ -134,7 +134,7 @@
     <defName>Arktos_Swampland</defName>
     <label>swampland</label>
     <description>Flooded lowlands, reed beds and humid woodland around the southern rivers.</description>
-    <workerClass>FIP.Arktos.BiomeWorker_CranberryBog</workerClass>
+    <workerClass>FIP.Arktos.BiomeWorker_PresetOnly</workerClass>
     <texture>World/Biomes/Glowforest</texture>
     <animalDensity>1.8</animalDensity>
     <plantDensity>0.75</plantDensity>
@@ -259,7 +259,7 @@
     <defName>Arktos_Dustpan</defName>
     <label>dustpan</label>
     <description>Dry inland basins with sparse scrub and exposed soil.</description>
-    <workerClass>FIP.Arktos.BiomeWorker_Mojave</workerClass>
+    <workerClass>FIP.Arktos.BiomeWorker_PresetOnly</workerClass>
     <texture>FIP-Arktos/Biomes/Arktos_Mojave</texture>
     <animalDensity>0.8</animalDensity>
     <plantDensity>0.24</plantDensity>
@@ -375,7 +375,7 @@
     <defName>Arktos_BrahminRange</defName>
     <label>brahmin range</label>
     <description>Open grazing country, scattered woodland and fertile river margins.</description>
-    <workerClass>FIP.Arktos.BiomeWorker_BrahminWoods</workerClass>
+    <workerClass>FIP.Arktos.BiomeWorker_PresetOnly</workerClass>
     <texture>FIP-Arktos/Biomes/Arktos_BrahminWoods</texture>
     <animalDensity>1.7</animalDensity>
     <plantDensity>0.65</plantDensity>
@@ -488,7 +488,7 @@
     <defName>Arktos_RustBelt</defName>
     <label>rust belt</label>
     <description>An industrial landscape of abandoned works, broken transport corridors and recovering scrub.</description>
-    <texture>FIP-Arktos/Biomes/Arktos_Wasteland</texture>
+    <texture>FIP-Arktos/Biomes/Arktos_RustBelt</texture>
     <animalDensity>0.02</animalDensity>
     <plantDensity>0.4</plantDensity>
     <forageability>0.35</forageability>
@@ -596,5 +596,6 @@
     <pollutionOffset>0.01</pollutionOffset>
     <canAutoChoose>false</canAutoChoose>
     <generatesNaturally>false</generatesNaturally>
+    <workerClass>FIP.Arktos.BiomeWorker_PresetOnly</workerClass>
   </BiomeDef>
 </Defs>

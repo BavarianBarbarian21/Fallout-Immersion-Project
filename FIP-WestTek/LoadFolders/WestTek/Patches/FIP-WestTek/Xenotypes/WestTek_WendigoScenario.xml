@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ScenarioDef[defName='Sanguophage']</xpath>
+    <value>
+      <ScenarioDef ParentName="ScenarioBase">
+        <defName>Sanguophage</defName>
+        <label>The Wendigo</label>
+        <description>The old stories called creatures like you Wendigos: starving things that outlived the people they once were. However it happened, you carry that curse now. Hunted, half-feral, and never truly full, you fled into the wastes before the wrong people could pin you down.
+Note: Wendigos have unique strengths and brutal weaknesses, making this a difficult scenario.</description>
+        <scenario>
+          <summary>One hunted Wendigo, one human companion, and a hunger that never sleeps.</summary>
+          <parts>
+            <li Class="ScenPart_ConfigPage_ConfigureStartingPawns_Xenotypes">
+              <def>ConfigurePawnsXenotypes</def>
+              <pawnChoiceCount>8</pawnChoiceCount>
+              <customSummary>Start with one adult or child Wendigo and one other colonist of any age.</customSummary>
+              <overrideKinds>
+                <li>
+                  <xenotype>WestTek_Xenotype_Wendigo</xenotype>
+                  <pawnKind>Sanguophage_Player</pawnKind>
+                </li>
+              </overrideKinds>
+              <xenotypeCounts>
+                <li>
+                  <xenotype>WestTek_Xenotype_Wendigo</xenotype>
+                  <count>1</count>
+                  <description>non-baby Wendigo</description>
+                  <requiredAtStart>true</requiredAtStart>
+                  <allowedDevelopmentalStages>Adult, Child</allowedDevelopmentalStages>
+                </li>
+                <li>
+                  <xenotype>Baseliner</xenotype>
+                  <count>1</count>
+                </li>
+              </xenotypeCounts>
+            </li>
+            <li Class="ScenPart_PlayerPawnsArriveMethod">
+              <def>PlayerPawnsArriveMethod</def>
+              <visible>false</visible>
+              <method>DropPods</method>
+            </li>
+            <li Class="ScenPart_GameStartDialog">
+              <def>GameStartDialog</def>
+              <text>The old tales were supposed to be superstition until you became one of them. You are a Wendigo now - hard to kill, harder to trust, and always hungry.
+When the hunters closed in, you fled aboard the first failing craft that would lift off. It did not stay in the air for long. Now you wake in the wreckage with one companion, a cold knot of hunger in your gut, and the wasteland deciding what kind of monster you will be.</text>
+              <closeSound>GameStartSting</closeSound>
+            </li>
+            <li Class="ScenPart_StartingThing_Defined">
+              <def>StartingThing_Defined</def>
+              <thingDef>Silver</thingDef>
+              <count>2000</count>
+            </li>
+            <li Class="ScenPart_StartingThing_Defined">
+              <def>StartingThing_Defined</def>
+              <thingDef>MealSurvivalPack</thingDef>
+              <count>30</count>
+            </li>
+            <li Class="ScenPart_StartingThing_Defined">
+              <def>StartingThing_Defined</def>
+              <thingDef>HemogenPack</thingDef>
+              <count>30</count>
+            </li>
+            <li Class="ScenPart_StartingThing_Defined">
+              <def>StartingThing_Defined</def>
+              <thingDef>MedicineIndustrial</thingDef>
+              <count>20</count>
+            </li>
+            <li Class="ScenPart_StartingThing_Defined">
+              <def>StartingThing_Defined</def>
+              <thingDef>ComponentIndustrial</thingDef>
+              <count>10</count>
+            </li>
+            <li Class="ScenPart_StartingThing_Defined">
+              <def>StartingThing_Defined</def>
+              <thingDef>WoodLog</thingDef>
+              <count>200</count>
+            </li>
+            <li Class="ScenPart_StartingThing_Defined">
+              <def>StartingThing_Defined</def>
+              <thingDef>Steel</thingDef>
+              <count>200</count>
+            </li>
+            <li Class="ScenPart_StartingThing_Defined">
+              <def>StartingThing_Defined</def>
+              <thingDef>MeleeWeapon_LongSword</thingDef>
+              <quality>Masterwork</quality>
+              <stuff>Steel</stuff>
+            </li>
+            <li Class="ScenPart_StartingResearch">
+              <def>StartingResearch</def>
+              <project>Deathrest</project>
+            </li>
+          </parts>
+          <name>The Wendigo</name>
+          <description>The old stories called creatures like you Wendigos: starving things that outlived the people they once were. However it happened, you carry that curse now. Hunted, half-feral, and never truly full, you fled into the wastes before the wrong people could pin you down.
+Note: Wendigos have unique strengths and brutal weaknesses, making this a difficult scenario.</description>
+        </scenario>
+      </ScenarioDef>
+    </value>
+  </Operation>
+</Patch>
