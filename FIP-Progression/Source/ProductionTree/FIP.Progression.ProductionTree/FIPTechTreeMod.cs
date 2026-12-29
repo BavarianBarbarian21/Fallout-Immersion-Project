@@ -7,9 +7,7 @@ namespace FIP.Progression.ProductionTree;
 public static class FIPTechTreeMod
 {
 	internal static ModContentPack ContentPack;
-
 	internal static Harmony Harmony;
-
 	internal static string AuditFolder
 	{
 		get
@@ -26,6 +24,7 @@ public static class FIPTechTreeMod
 		{
 			return;
 		}
+
 		ContentPack = content;
 		Harmony = new Harmony("FIP.ProductionTechTree");
 		Harmony.PatchAll();

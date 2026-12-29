@@ -8,9 +8,7 @@ namespace FIP.Progression.Discovery;
 public static class FIPDiscoveryQueue
 {
 	private static readonly Queue<Action> windowQueue = new Queue<Action>();
-
 	private static Thing thingToReselect;
-
 	public static void StartDiscoverySequence(Thing thing)
 	{
 		thingToReselect = thing;
@@ -43,6 +41,7 @@ public static class FIPDiscoveryQueue
 			{
 				Find.Selector.Select(thingToReselect);
 			}
+
 			thingToReselect = null;
 		}
 	}

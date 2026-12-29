@@ -3,6 +3,7 @@ using RimWorld;
 using Verse;
 
 namespace FIP.RobCo.SynthGeneration;
+
 [HarmonyPatch(typeof(BillUtility), "MakeNewBill")]
 public static class SynthFabricationBill
 {

@@ -1,4 +1,5 @@
 namespace FIP.WestTek;
+
 public enum FEVMutationOutcome
 {
 	Centaur,

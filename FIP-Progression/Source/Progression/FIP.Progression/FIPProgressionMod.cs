@@ -20,21 +20,13 @@ public class FIPProgressionMod : Mod
 	}
 
 	public static FIPProgressionSettings settings;
-
 	public static FIPProgressionMod instance;
-
 	public static Action<Listing_Standard> BubbleSettingsDrawer;
-
 	private SettingsTab activeTab;
-
 	private readonly List<TabRecord> tabRecords = new List<TabRecord>();
-
 	private Vector2 scrollPos;
-
 	private float scrollHeight = 9999999f;
-
-	public FIPProgressionMod(ModContentPack pack)
-		: base(pack)
+	public FIPProgressionMod(ModContentPack pack) : base(pack)
 	{
 		settings = GetSettings<FIPProgressionSettings>();
 		instance = this;
@@ -44,6 +36,7 @@ public class FIPProgressionMod : Mod
 		{
 			throw new InvalidOperationException("FIP Progression production module is missing.");
 		}
+
 		AccessTools.Method(type, "Initialize").Invoke(null, new object[1] { pack });
 	}
 
@@ -69,19 +62,20 @@ public class FIPProgressionMod : Mod
 		float curY = ((Listing)listing_Standard).curY;
 		switch (activeTab)
 		{
-		case SettingsTab.General:
-			DoGeneralTab(listing_Standard);
-			break;
-		case SettingsTab.Graph:
-			DoGraphTab(listing_Standard);
-			break;
-		case SettingsTab.Discovery:
-			DoDiscoveryTab(listing_Standard);
-			break;
-		default:
-			DoInterfaceTab(listing_Standard);
-			break;
+			case SettingsTab.General:
+				DoGeneralTab(listing_Standard);
+				break;
+			case SettingsTab.Graph:
+				DoGraphTab(listing_Standard);
+				break;
+			case SettingsTab.Discovery:
+				DoDiscoveryTab(listing_Standard);
+				break;
+			default:
+				DoInterfaceTab(listing_Standard);
+				break;
 		}
+
 		scrollHeight = ((Listing)listing_Standard).curY - curY;
 		listing_Standard.End();
 		Widgets.EndScrollView();
@@ -131,33 +125,32 @@ public class FIPProgressionMod : Mod
 		ls.CheckboxLabeled("FIPProgression_EnableTechAdvancement".Translate(), ref settings.enableTechAdvancement);
 		if (ls.ButtonText("FIPProgression_AdvancementTiedTo".Translate(settings.advancementTiedTo switch
 		{
-			AdvancementType.Foundations => "FIPProgression_Foundations".Translate().ToString(), 
-			AdvancementType.EraCompletion => "FIPProgression_EraCompletion".Translate().ToString(), 
-			_ => settings.advancementTiedTo.ToString(), 
+			AdvancementType.Foundations => "FIPProgression_Foundations".Translate().ToString(),
+			AdvancementType.EraCompletion => "FIPProgression_EraCompletion".Translate().ToString(),
+			_ => settings.advancementTiedTo.ToString(),
 		})))
 		{
-			Find.WindowStack.Add(new FloatMenu(new List<FloatMenuOption>
+			Find.WindowStack.Add(new FloatMenu(new List<FloatMenuOption> { new FloatMenuOption("FIPProgression_Foundations".Translate(), delegate
 			{
-				new FloatMenuOption("FIPProgression_Foundations".Translate(), delegate
-				{
-					settings.advancementTiedTo = AdvancementType.Foundations;
-				}),
-				new FloatMenuOption("FIPProgression_EraCompletion".Translate(), delegate
-				{
-					settings.advancementTiedTo = AdvancementType.EraCompletion;
-				})
-			}));
+				settings.advancementTiedTo = AdvancementType.Foundations;
+			}), new FloatMenuOption("FIPProgression_EraCompletion".Translate(), delegate
+			{
+				settings.advancementTiedTo = AdvancementType.EraCompletion;
+			}) }));
 		}
+
 		if (settings.advancementTiedTo == AdvancementType.EraCompletion)
 		{
 			ls.Label("FIPProgression_EraCompletionPercentage".Translate(settings.eraCompletionPercentage.ToStringPercent()));
 			settings.eraCompletionPercentage = ls.Slider(settings.eraCompletionPercentage, 0.1f, 1f);
 		}
+
 		if (ModCompat.IsActive("OskarPotocki.VFE.Tribals"))
 		{
 			ls.Gap();
 			ls.CheckboxLabeled("FIPProgression_DisableVFETribalsAdvancement".Translate(), ref settings.disableVFETribalsAdvancement);
 		}
+
 		ls.Gap();
 		ls.CheckboxLabeled("FIPProgression_EnableEmergence".Translate(), ref settings.enableEmergence);
 		if (settings.enableEmergence)
@@ -199,6 +192,7 @@ public class FIPProgressionMod : Mod
 		{
 			FIPDiscoveryTracker.CancelSnooze();
 		}
+
 		if (Current.Game?.World != null && ls.ButtonText("FIPProgression_Discovery_ResetSave".Translate()))
 		{
 			Find.WindowStack.Add(Dialog_MessageBox.CreateConfirmation("FIPProgression_Discovery_ResetConfirm".Translate(), FIPDiscoveryTracker.Reset));
@@ -217,15 +211,11 @@ public class FIPProgressionMod : Mod
 	{
 		if (Widgets.ButtonText(new Rect(rect.xMax - 220f, rect.y, 220f, rect.height), "FIPProgression_ResetToDefault".Translate()))
 		{
-			Find.WindowStack.Add(new FloatMenu(new List<FloatMenuOption>
+			Find.WindowStack.Add(new FloatMenu(new List<FloatMenuOption> { new FloatMenuOption("FIPProgression_ResetThisTab".Translate(TabLabel(activeTab)), delegate
 			{
-				new FloatMenuOption("FIPProgression_ResetThisTab".Translate(TabLabel(activeTab)), delegate
-				{
-					ResetTab(activeTab);
-					settings.Write();
-				}),
-				new FloatMenuOption("FIPProgression_ResetAll".Translate(), ConfirmResetAll)
-			}));
+				ResetTab(activeTab);
+				settings.Write();
+			}), new FloatMenuOption("FIPProgression_ResetAll".Translate(), ConfirmResetAll) }));
 		}
 	}
 
@@ -240,11 +230,11 @@ public class FIPProgressionMod : Mod
 	{
 		return tab switch
 		{
-			SettingsTab.General => "FIPProgression_TabGeneral".Translate(), 
-			SettingsTab.Graph => "FIPProgression_TabGraph".Translate(), 
-			SettingsTab.Emergence => "FIPProgression_TabEmergence".Translate(), 
-			SettingsTab.Discovery => "FIPProgression_TabDiscovery".Translate(), 
-			_ => "FIPProgression_TabInterface".Translate(), 
+			SettingsTab.General => "FIPProgression_TabGeneral".Translate(),
+			SettingsTab.Graph => "FIPProgression_TabGraph".Translate(),
+			SettingsTab.Emergence => "FIPProgression_TabEmergence".Translate(),
+			SettingsTab.Discovery => "FIPProgression_TabDiscovery".Translate(),
+			_ => "FIPProgression_TabInterface".Translate(),
 		};
 	}
 
@@ -254,6 +244,7 @@ public class FIPProgressionMod : Mod
 		{
 			ResetTab(value);
 		}
+
 		settings.Write();
 	}
 
@@ -262,55 +253,55 @@ public class FIPProgressionMod : Mod
 		FIPProgressionSettings fIPProgressionSettings = new FIPProgressionSettings();
 		switch (tab)
 		{
-		case SettingsTab.General:
-			settings.restrictResearchToTechLevel = fIPProgressionSettings.restrictResearchToTechLevel;
-			settings.restrictViewingFutureTechLevels = fIPProgressionSettings.restrictViewingFutureTechLevels;
-			settings.restrictViewingFutureProjects = fIPProgressionSettings.restrictViewingFutureProjects;
-			settings.exemptRecollapsedNodesFromAutoOpen = fIPProgressionSettings.exemptRecollapsedNodesFromAutoOpen;
-			settings.autoOpenRate = fIPProgressionSettings.autoOpenRate;
-			settings.revealAllInGodMode = fIPProgressionSettings.revealAllInGodMode;
-			settings.revealMysteryNodeOnHover = fIPProgressionSettings.revealMysteryNodeOnHover;
-			break;
-		case SettingsTab.Graph:
-			settings.dynamicScalingMode = fIPProgressionSettings.dynamicScalingMode;
-			settings.showHistoricalPrerequisites = fIPProgressionSettings.showHistoricalPrerequisites;
-			settings.zoomToCursor = fIPProgressionSettings.zoomToCursor;
-			settings.startCollapsed = fIPProgressionSettings.startCollapsed;
-			settings.neverCollapseFoundations = fIPProgressionSettings.neverCollapseFoundations;
-			settings.collapseOnCompletion = fIPProgressionSettings.collapseOnCompletion;
-			settings.makeRecollapsedNodesRed = fIPProgressionSettings.makeRecollapsedNodesRed;
-			settings.maxExpandedNodes = fIPProgressionSettings.maxExpandedNodes;
-			break;
-		case SettingsTab.Emergence:
-			settings.enableTechAdvancement = fIPProgressionSettings.enableTechAdvancement;
-			settings.advancementTiedTo = fIPProgressionSettings.advancementTiedTo;
-			settings.eraCompletionPercentage = fIPProgressionSettings.eraCompletionPercentage;
-			settings.disableVFETribalsAdvancement = fIPProgressionSettings.disableVFETribalsAdvancement;
-			settings.enableEmergence = fIPProgressionSettings.enableEmergence;
-			settings.hideFinishedEmergenceNodes = fIPProgressionSettings.hideFinishedEmergenceNodes;
-			settings.emergenceCostNeolithic = fIPProgressionSettings.emergenceCostNeolithic;
-			settings.emergenceCostMedieval = fIPProgressionSettings.emergenceCostMedieval;
-			settings.emergenceCostIndustrial = fIPProgressionSettings.emergenceCostIndustrial;
-			settings.emergenceCostSpacer = fIPProgressionSettings.emergenceCostSpacer;
-			settings.emergenceCostUltra = fIPProgressionSettings.emergenceCostUltra;
-			settings.emergenceCostArchotech = fIPProgressionSettings.emergenceCostArchotech;
-			break;
-		case SettingsTab.Discovery:
-			settings.discoveryEnabled = fIPProgressionSettings.discoveryEnabled;
-			settings.discoveryForThings = fIPProgressionSettings.discoveryForThings;
-			settings.discoveryForPawns = fIPProgressionSettings.discoveryForPawns;
-			settings.discoveryExcludeStartingScenario = fIPProgressionSettings.discoveryExcludeStartingScenario;
-			settings.discoveryExcludeStartingXenotypes = fIPProgressionSettings.discoveryExcludeStartingXenotypes;
-			settings.discoveryExcludeStartingAnimals = fIPProgressionSettings.discoveryExcludeStartingAnimals;
-			settings.discoveryPauseAfterClose = fIPProgressionSettings.discoveryPauseAfterClose;
-			settings.discoveryMuteDays = fIPProgressionSettings.discoveryMuteDays;
-			break;
-		default:
-			settings.autoOpenMenuOnFinish = fIPProgressionSettings.autoOpenMenuOnFinish;
-			settings.forbidVanillaMenu = fIPProgressionSettings.forbidVanillaMenu;
-			settings.hideUnlockedWithSection = fIPProgressionSettings.hideUnlockedWithSection;
-			settings.bubbleColorScheme = fIPProgressionSettings.bubbleColorScheme;
-			break;
+			case SettingsTab.General:
+				settings.restrictResearchToTechLevel = fIPProgressionSettings.restrictResearchToTechLevel;
+				settings.restrictViewingFutureTechLevels = fIPProgressionSettings.restrictViewingFutureTechLevels;
+				settings.restrictViewingFutureProjects = fIPProgressionSettings.restrictViewingFutureProjects;
+				settings.exemptRecollapsedNodesFromAutoOpen = fIPProgressionSettings.exemptRecollapsedNodesFromAutoOpen;
+				settings.autoOpenRate = fIPProgressionSettings.autoOpenRate;
+				settings.revealAllInGodMode = fIPProgressionSettings.revealAllInGodMode;
+				settings.revealMysteryNodeOnHover = fIPProgressionSettings.revealMysteryNodeOnHover;
+				break;
+			case SettingsTab.Graph:
+				settings.dynamicScalingMode = fIPProgressionSettings.dynamicScalingMode;
+				settings.showHistoricalPrerequisites = fIPProgressionSettings.showHistoricalPrerequisites;
+				settings.zoomToCursor = fIPProgressionSettings.zoomToCursor;
+				settings.startCollapsed = fIPProgressionSettings.startCollapsed;
+				settings.neverCollapseFoundations = fIPProgressionSettings.neverCollapseFoundations;
+				settings.collapseOnCompletion = fIPProgressionSettings.collapseOnCompletion;
+				settings.makeRecollapsedNodesRed = fIPProgressionSettings.makeRecollapsedNodesRed;
+				settings.maxExpandedNodes = fIPProgressionSettings.maxExpandedNodes;
+				break;
+			case SettingsTab.Emergence:
+				settings.enableTechAdvancement = fIPProgressionSettings.enableTechAdvancement;
+				settings.advancementTiedTo = fIPProgressionSettings.advancementTiedTo;
+				settings.eraCompletionPercentage = fIPProgressionSettings.eraCompletionPercentage;
+				settings.disableVFETribalsAdvancement = fIPProgressionSettings.disableVFETribalsAdvancement;
+				settings.enableEmergence = fIPProgressionSettings.enableEmergence;
+				settings.hideFinishedEmergenceNodes = fIPProgressionSettings.hideFinishedEmergenceNodes;
+				settings.emergenceCostNeolithic = fIPProgressionSettings.emergenceCostNeolithic;
+				settings.emergenceCostMedieval = fIPProgressionSettings.emergenceCostMedieval;
+				settings.emergenceCostIndustrial = fIPProgressionSettings.emergenceCostIndustrial;
+				settings.emergenceCostSpacer = fIPProgressionSettings.emergenceCostSpacer;
+				settings.emergenceCostUltra = fIPProgressionSettings.emergenceCostUltra;
+				settings.emergenceCostArchotech = fIPProgressionSettings.emergenceCostArchotech;
+				break;
+			case SettingsTab.Discovery:
+				settings.discoveryEnabled = fIPProgressionSettings.discoveryEnabled;
+				settings.discoveryForThings = fIPProgressionSettings.discoveryForThings;
+				settings.discoveryForPawns = fIPProgressionSettings.discoveryForPawns;
+				settings.discoveryExcludeStartingScenario = fIPProgressionSettings.discoveryExcludeStartingScenario;
+				settings.discoveryExcludeStartingXenotypes = fIPProgressionSettings.discoveryExcludeStartingXenotypes;
+				settings.discoveryExcludeStartingAnimals = fIPProgressionSettings.discoveryExcludeStartingAnimals;
+				settings.discoveryPauseAfterClose = fIPProgressionSettings.discoveryPauseAfterClose;
+				settings.discoveryMuteDays = fIPProgressionSettings.discoveryMuteDays;
+				break;
+			default:
+				settings.autoOpenMenuOnFinish = fIPProgressionSettings.autoOpenMenuOnFinish;
+				settings.forbidVanillaMenu = fIPProgressionSettings.forbidVanillaMenu;
+				settings.hideUnlockedWithSection = fIPProgressionSettings.hideUnlockedWithSection;
+				settings.bubbleColorScheme = fIPProgressionSettings.bubbleColorScheme;
+				break;
 		}
 	}
 

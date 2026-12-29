@@ -8,11 +8,8 @@ namespace ProgressionAgriculture;
 public class GameComponent_UnlockedCrops : GameComponent
 {
 	private HashSet<ThingDef> unlockedCrops = new HashSet<ThingDef>();
-
 	private bool seedBundleTipShown;
-
 	public static GameComponent_UnlockedCrops Instance;
-
 	public bool SeedBundleTipShown => seedBundleTipShown;
 
 	public GameComponent_UnlockedCrops()
@@ -45,6 +42,7 @@ public class GameComponent_UnlockedCrops : GameComponent
 		{
 			return true;
 		}
+
 		return unlockedCrops.Contains(cropDef);
 	}
 

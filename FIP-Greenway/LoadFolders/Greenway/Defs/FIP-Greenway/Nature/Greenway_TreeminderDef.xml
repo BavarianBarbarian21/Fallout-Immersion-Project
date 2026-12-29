@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-  <!-- Pungaling -->
   <ThingDef ParentName="DryadBase">
     <defName>Greenway_Dryad_Pungaling</defName>
     <label>pungaling treeminder</label>
@@ -17,7 +16,7 @@
       <lifeStageAges>
         <li>
           <def>AnimalAdult</def>
-          <soundWounded>Pawn_Dryad_Woodmaker_Wounded</soundWounded> <!-- Uses Woodmaker sounds -->
+          <soundWounded>Pawn_Dryad_Woodmaker_Wounded</soundWounded>
           <soundCall>Pawn_Dryad_Woodmaker_Call</soundCall>
         </li>
       </lifeStageAges>
@@ -38,7 +37,6 @@
       </li>
     </comps>
   </ThingDef>
-
   <PawnKindDef ParentName="DryadKindBase">
     <defName>Greenway_Dryad_Pungaling</defName>
     <label>pungaling treeminder</label>
@@ -50,13 +48,12 @@
           <drawSize>1.5</drawSize>
         </bodyGraphicData>
         <dessicatedBodyGraphicData>
-          <texPath>Things/Pawn/Animal/Dryad_Woodmaker/Dessicated_DryadWoodmaker</texPath>   <!-- Uses Woodmaker textures -->
+          <texPath>Things/Pawn/Animal/Dryad_Woodmaker/Dessicated_DryadWoodmaker</texPath>
           <drawSize>1.5</drawSize>
         </dessicatedBodyGraphicData>
       </li>
     </lifeStages>
   </PawnKindDef>
-
   <GauranlenTreeModeDef>
     <defName>Greenway_Pungaling</defName>
     <label>pungaling</label>
@@ -72,5 +69,4 @@
       <ThingDef>Ambrosia</ThingDef>
     </hyperlinks>
   </GauranlenTreeModeDef>
-
 </Defs>

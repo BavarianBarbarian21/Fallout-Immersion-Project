@@ -12,7 +12,6 @@ namespace ProgressionAgriculture;
 public static class IPlantToGrowSettable_GetPlantDefToGrow_Patch
 {
 	public static bool allowVanilla;
-
 	static IPlantToGrowSettable_GetPlantDefToGrow_Patch()
 	{
 		foreach (MethodBase item in TargetMethods())

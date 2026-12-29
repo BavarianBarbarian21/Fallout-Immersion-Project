@@ -9,49 +9,27 @@ namespace FIP.Progression;
 public static class State
 {
 	public static Dictionary<string, NodeState> nodeStates = new Dictionary<string, NodeState>();
-
 	public static Dictionary<string, Vector2> nodePositions = new Dictionary<string, Vector2>();
-
 	public static List<string> expandedNodeOrder = new List<string>();
-
 	public static HashSet<string> openedNodes = new HashSet<string>();
-
 	public static HashSet<string> anchoredNodes = new HashSet<string>();
-
 	public static Dictionary<string, Vector2> anchorPositions = new Dictionary<string, Vector2>();
-
 	public static Dictionary<string, float> nodeScales = new Dictionary<string, float>();
-
 	public static HashSet<string> seededLayoutKeys = new HashSet<string>();
-
 	public static List<string> researchQueue = new List<string>();
-
 	public static List<string> queueGroupRoots = new List<string>();
-
 	public static Dictionary<string, string> queueGroupOf = new Dictionary<string, string>();
-
 	public static HashSet<string> queueGroupsCollapsed = new HashSet<string>();
-
 	public static string queueActive;
-
 	public static HashSet<string> snoozedNodes = new HashSet<string>();
-
 	public static TechLevel startingScenarioTechLevel = TechLevel.Undefined;
-
 	public static bool initialized = false;
-
 	public static bool seededDefaultAnchors = false;
-
 	public static bool seenNodeTutorial = false;
-
 	public static HashSet<string> announcedNodes = new HashSet<string>();
-
 	public static bool seenAnimalResearchTip = false;
-
 	public static bool seenRepublicResearchTip = false;
-
 	public static bool fullscreen = false;
-
 	public static void Clear()
 	{
 		nodeStates = new Dictionary<string, NodeState>();
@@ -86,6 +64,7 @@ public static class State
 			{
 				anchoredNodes = new HashSet<string>();
 			}
+
 			anchoredNodes.Add("VFET_Fire");
 			anchoredNodes.Add("BasicGravtech");
 			seededDefaultAnchors = true;
@@ -122,62 +101,77 @@ public static class State
 			{
 				nodeStates = new Dictionary<string, NodeState>();
 			}
+
 			if (nodePositions == null)
 			{
 				nodePositions = new Dictionary<string, Vector2>();
 			}
+
 			if (expandedNodeOrder == null)
 			{
 				expandedNodeOrder = new List<string>();
 			}
+
 			if (openedNodes == null)
 			{
 				openedNodes = new HashSet<string>();
 			}
+
 			if (anchoredNodes == null)
 			{
 				anchoredNodes = new HashSet<string>();
 			}
+
 			if (anchorPositions == null)
 			{
 				anchorPositions = new Dictionary<string, Vector2>();
 			}
+
 			if (nodeScales == null)
 			{
 				nodeScales = new Dictionary<string, float>();
 			}
+
 			if (seededLayoutKeys == null)
 			{
 				seededLayoutKeys = new HashSet<string>();
 			}
+
 			if (researchQueue == null)
 			{
 				researchQueue = new List<string>();
 			}
+
 			if (queueGroupRoots == null)
 			{
 				queueGroupRoots = new List<string>();
 			}
+
 			if (queueGroupOf == null)
 			{
 				queueGroupOf = new Dictionary<string, string>();
 			}
+
 			if (queueGroupsCollapsed == null)
 			{
 				queueGroupsCollapsed = new HashSet<string>();
 			}
+
 			if (snoozedNodes == null)
 			{
 				snoozedNodes = new HashSet<string>();
 			}
+
 			if (announcedNodes == null)
 			{
 				announcedNodes = new HashSet<string>();
 			}
+
 			if (startingScenarioTechLevel == TechLevel.Undefined && Faction.OfPlayer != null)
 			{
 				startingScenarioTechLevel = Faction.OfPlayer.def.techLevel;
 			}
+
 			EnsureDefaultAnchors();
 		}
 	}

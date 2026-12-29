@@ -8,9 +8,7 @@ namespace FIP.Progression.Bubbles;
 internal static class BubbleTheme
 {
 	private const int HorizontalPadding = 3;
-
 	private const int VerticalPadding = 2;
-
 	internal static void Apply(BubbleColorScheme scheme)
 	{
 		Settings.PaddingX.Value = 3;
@@ -27,6 +25,7 @@ internal static class BubbleTheme
 			SetColor("Foreground", 0.4f, 1f, 0.6f, 1f);
 			SetColor("SelectedForeground", 0.541f, 1f, 0.69f, 1f);
 		}
+
 		Settings.OpacityStart.Value = 0.9f;
 		Settings.DoTextColors.Value = false;
 	}
@@ -39,6 +38,7 @@ internal static class BubbleTheme
 		{
 			throw new MissingFieldException("Interaction Bubbles color setting: " + settingName);
 		}
+
 		object value = Activator.CreateInstance(fieldInfo.FieldType, red, green, blue, alpha);
 		fieldInfo.SetValue(obj, value);
 	}

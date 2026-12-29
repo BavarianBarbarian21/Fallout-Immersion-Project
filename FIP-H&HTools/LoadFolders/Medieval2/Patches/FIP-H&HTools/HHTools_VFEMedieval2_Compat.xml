@@ -1,119 +1,5 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Factions
-  <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/FactionDef[defName="VFEM2_KingdomCivil"]</xpath>
-    <value>
-      <displayInFactionSelection>false</displayInFactionSelection>
-      <settlementGenerationWeight>0</settlementGenerationWeight>
-      <requiredCountAtGameStart>0</requiredCountAtGameStart>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/FactionDef[defName="VFEM2_KingdomRough"]</xpath>
-    <value>
-      <displayInFactionSelection>false</displayInFactionSelection>
-      <settlementGenerationWeight>0</settlementGenerationWeight>
-      <requiredCountAtGameStart>0</requiredCountAtGameStart>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/FactionDef[defName="VFEM2_KingdomSavage"]</xpath>
-    <value>
-      <displayInFactionSelection>false</displayInFactionSelection>
-      <settlementGenerationWeight>0</settlementGenerationWeight>
-      <requiredCountAtGameStart>0</requiredCountAtGameStart>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/FactionDef[defName="VFEM2_CivilClan"]</xpath>
-    <value>
-      <displayInFactionSelection>false</displayInFactionSelection>
-      <settlementGenerationWeight>0</settlementGenerationWeight>
-      <requiredCountAtGameStart>0</requiredCountAtGameStart>
-      <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/FactionDef[defName="VFEM2_ClanRough"]</xpath>
-    <value>
-      <displayInFactionSelection>false</displayInFactionSelection>
-      <settlementGenerationWeight>0</settlementGenerationWeight>
-      <requiredCountAtGameStart>0</requiredCountAtGameStart>
-      <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>/Defs/FactionDef[defName="VFEM2_ClanSavage"]</xpath>
-    <value>
-      <displayInFactionSelection>false</displayInFactionSelection>
-      <settlementGenerationWeight>0</settlementGenerationWeight>
-      <requiredCountAtGameStart>0</requiredCountAtGameStart>
-      <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/FactionDef[defName="VFEM2_KingdomCivil"]/startingCountAtWorldCreation</xpath>
-    <value>
-      <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/FactionDef[defName="VFEM2_KingdomRough"]/startingCountAtWorldCreation</xpath>
-    <value>
-      <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/FactionDef[defName="VFEM2_KingdomSavage"]/startingCountAtWorldCreation</xpath>
-    <value>
-      <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/FactionDef[defName="VFEM2_CivilClan"]/startingCountAtWorldCreation</xpath>
-    <value>
-      <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/FactionDef[defName="VFEM2_ClanRough"]/startingCountAtWorldCreation</xpath>
-    <value>
-      <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/FactionDef[defName="VFEM2_ClanSavage"]/startingCountAtWorldCreation</xpath>
-    <value>
-      <startingCountAtWorldCreation>0</startingCountAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/FactionDef[defName="VFEM2_KingdomCivil"]/maxConfigurableAtWorldCreation</xpath>
-    <value>
-      <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/FactionDef[defName="VFEM2_KingdomRough"]/maxConfigurableAtWorldCreation</xpath>
-    <value>
-      <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>/Defs/FactionDef[defName="VFEM2_KingdomSavage"]/maxConfigurableAtWorldCreation</xpath>
-    <value>
-      <maxConfigurableAtWorldCreation>0</maxConfigurableAtWorldCreation>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ScenarioDef[defName="VFEM2_NewKingdom"]/scenario</xpath>
-    <value>
-      <showInUI>false</showInUI>
-    </value>
-  </Operation>
-  -->
-  <!-- Buildings -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/ThingDef[defName="VFEM2_ArcheryTarget"]/graphicData/texPath</xpath>
     <value>
@@ -132,7 +18,6 @@
       <uiIconPath>FIP-H&amp;HTools/TrainingDummy/HHTools_TrainingDummy_MenuIcon</uiIconPath>
     </value>
   </Operation>
-  <!-- Merchant Guild -->
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/FactionDef[defName="VFEM2_MerchantGuild"]/factionNameMaker</xpath>
     <value>
@@ -360,7 +245,7 @@
             <li>AnimalFarm</li>
           </createMatingPair>
         </li>
-        <li Class="StockGenerator_BuyExpensiveSimple"/>
+        <li Class="StockGenerator_BuyExpensiveSimple" />
         <li Class="StockGenerator_BuyTradeTag">
           <tag>Art</tag>
         </li>

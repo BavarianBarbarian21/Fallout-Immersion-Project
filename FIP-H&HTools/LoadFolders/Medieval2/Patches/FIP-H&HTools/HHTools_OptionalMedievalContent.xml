@@ -10,7 +10,9 @@
       <li Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/ThingDef[starts-with(defName,"VFEM2_MeleeWeapon_") or defName="VFEM2_ThrowingAxe" or defName="VFEM2_Gun_Arquebus" or defName="VFEM2_Gun_HandCannon" or defName="VFEM2_Arbalest" or defName="VFEM2_Warbow" or defName="VFEM2_Gun_Musket" or defName="VFEM2_Gun_Flintlock"]</xpath>
-        <value><generateCommonality>0</generateCommonality></value>
+        <value>
+          <generateCommonality>0</generateCommonality>
+        </value>
       </li>
       <li Class="PatchOperationRemove">
         <success>Always</success>
@@ -19,7 +21,9 @@
       <li Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/ThingDef[starts-with(defName,"VFEM2_MeleeWeapon_") or defName="VFEM2_ThrowingAxe" or defName="VFEM2_Gun_Arquebus" or defName="VFEM2_Gun_HandCannon" or defName="VFEM2_Arbalest" or defName="VFEM2_Warbow" or defName="VFEM2_Gun_Musket" or defName="VFEM2_Gun_Flintlock"]/recipeMaker</xpath>
-        <value><recipeUsers Inherit="False" /></value>
+        <value>
+          <recipeUsers Inherit="False" />
+        </value>
       </li>
       <li Class="PatchOperationRemove">
         <success>Always</success>
@@ -41,7 +45,9 @@
       <li Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/ThingDef[starts-with(defName,"VFEM2_Apparel_") or starts-with(defName,"VFEM2_Shield_")]</xpath>
-        <value><generateCommonality>0</generateCommonality></value>
+        <value>
+          <generateCommonality>0</generateCommonality>
+        </value>
       </li>
       <li Class="PatchOperationRemove">
         <success>Always</success>
@@ -50,12 +56,16 @@
       <li Class="PatchOperationAdd">
         <success>Always</success>
         <xpath>Defs/ThingDef[starts-with(defName,"VFEM2_Apparel_") or starts-with(defName,"VFEM2_Shield_")]/recipeMaker</xpath>
-        <value><recipeUsers Inherit="False" /></value>
+        <value>
+          <recipeUsers Inherit="False" />
+        </value>
       </li>
       <li Class="PatchOperationReplace">
         <success>Always</success>
         <xpath>Defs/ThingDef[defName="VFEM2_Apparel_TorchBelt"]/generateAllowChance</xpath>
-        <value><generateAllowChance>0</generateAllowChance></value>
+        <value>
+          <generateAllowChance>0</generateAllowChance>
+        </value>
       </li>
       <li Class="PatchOperationRemove">
         <success>Always</success>

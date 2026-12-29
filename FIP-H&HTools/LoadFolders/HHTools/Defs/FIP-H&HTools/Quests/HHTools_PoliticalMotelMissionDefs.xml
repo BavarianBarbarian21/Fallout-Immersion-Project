@@ -1,11 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
   <FIP.HHTools.HHToolsPoliticalMissionSettingsDef>
     <defName>HHTools_PoliticalMissionSettings</defName>
     <herdAnimalKind>Cow</herdAnimalKind>
   </FIP.HHTools.HHToolsPoliticalMissionSettingsDef>
-
   <WorldObjectDef ParentName="Site">
     <defName>HHTools_AbandonedMotelMissionSite</defName>
     <label>abandoned roadside motel</label>
@@ -17,7 +15,6 @@
     <overrideMapSize>(120,1,120)</overrideMapSize>
     <canHaveFaction>false</canHaveFaction>
   </WorldObjectDef>
-
   <SitePartDef>
     <defName>HHTools_AbandonedMotel</defName>
     <label>abandoned roadside motel</label>
@@ -29,14 +26,12 @@
     <wantsThreatPoints>true</wantsThreatPoints>
     <copyQuestName>true</copyQuestName>
   </SitePartDef>
-
   <GenStepDef>
     <defName>HHTools_AbandonedMotel</defName>
     <linkWithSite>HHTools_AbandonedMotel</linkWithSite>
     <order>470</order>
-    <genStep Class="FIP.HHTools.GenStep_HHToolsMotel"/>
+    <genStep Class="FIP.HHTools.GenStep_HHToolsMotel" />
   </GenStepDef>
-
   <QuestScriptDef>
     <defName>HHTools_PoliticalMotelMission</defName>
     <autoAccept>true</autoAccept>
@@ -44,7 +39,6 @@
     <sendAvailableLetter>false</sendAvailableLetter>
     <affectedByPoints>false</affectedByPoints>
     <affectedByPopulation>false</affectedByPopulation>
-    <root Class="FIP.HHTools.QuestNode_Root_HHToolsPoliticalMotelMission"/>
+    <root Class="FIP.HHTools.QuestNode_Root_HHToolsPoliticalMotelMission" />
   </QuestScriptDef>
-
 </Defs>

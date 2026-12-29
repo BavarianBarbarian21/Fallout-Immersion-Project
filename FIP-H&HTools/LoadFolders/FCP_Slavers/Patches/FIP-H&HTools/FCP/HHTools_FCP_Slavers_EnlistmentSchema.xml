@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/FCP.Enlist.FactionEnlistOptionsDef[defName="FCP_Enlistment_Slaver"]/missionsMenuStartQuestKey[text()="FCP_Slaver_Menu_Missions_Start_Quest"]</xpath>
     <match Class="PatchOperationReplace">
@@ -10,7 +9,6 @@
       </value>
     </match>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/FCP.Enlist.FactionEnlistOptionsDef[defName="FCP_Enlistment_Slaver"]/missionsQuestCost</xpath>
     <match Class="PatchOperationReplace">
@@ -20,7 +18,6 @@
       </value>
     </match>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/FCP.Enlist.FactionEnlistOptionsDef[defName="FCP_Enlistment_Slaver"]/missionsMenuStartQuestNoEnoughMoneyKey</xpath>
     <match Class="PatchOperationReplace">
@@ -30,5 +27,4 @@
       </value>
     </match>
   </Operation>
-
 </Patch>

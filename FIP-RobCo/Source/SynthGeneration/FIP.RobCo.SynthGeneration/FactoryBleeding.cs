@@ -2,6 +2,7 @@ using HarmonyLib;
 using Verse;
 
 namespace FIP.RobCo.SynthGeneration;
+
 [HarmonyPatch(typeof(Pawn), "PostApplyDamage")]
 public static class FactoryBleeding
 {

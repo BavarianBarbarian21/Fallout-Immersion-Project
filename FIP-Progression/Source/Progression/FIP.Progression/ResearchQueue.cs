@@ -8,7 +8,6 @@ namespace FIP.Progression;
 public static class ResearchQueue
 {
 	public static List<string> DefNames => State.researchQueue ?? (State.researchQueue = new List<string>());
-
 	public static int Count => DefNames.Count;
 
 	public static bool Contains(ResearchProjectDef def)
@@ -17,6 +16,7 @@ public static class ResearchQueue
 		{
 			return DefNames.Contains(def.defName);
 		}
+
 		return false;
 	}
 
@@ -27,21 +27,25 @@ public static class ResearchQueue
 		{
 			return false;
 		}
+
 		if (def.IsFinished)
 		{
 			reason = "FIPProgression_QueueAlreadyFinished".Translate(def.LabelCap);
 			return false;
 		}
+
 		if (def == Find.ResearchManager.currentProj)
 		{
 			reason = "FIPProgression_QueueAlreadyActive".Translate(def.LabelCap);
 			return false;
 		}
+
 		if (ModsConfig.AnomalyActive && def.knowledgeCategory != null)
 		{
 			reason = "FIPProgression_QueueNoAnomaly".Translate();
 			return false;
 		}
+
 		return true;
 	}
 
@@ -77,6 +81,7 @@ public static class ResearchQueue
 		{
 			return;
 		}
+
 		ResearchProjectDef currentProj = researchManager.currentProj;
 		for (int num = DefNames.Count - 1; num >= 0; num--)
 		{
@@ -100,6 +105,7 @@ public static class ResearchQueue
 				list.Add(namedSilentFail);
 			}
 		}
+
 		return list;
 	}
 
@@ -110,11 +116,13 @@ public static class ResearchQueue
 		{
 			Log.Message("[FIP-Progression] StartNext entry: current=" + (Find.ResearchManager.currentProj?.defName ?? "null") + " queue=[" + string.Join(", ", DefNames) + "]");
 		}
+
 		Prune();
 		if (devMode)
 		{
 			Log.Message("[FIP-Progression] StartNext after prune: queue=[" + string.Join(", ", DefNames) + "]");
 		}
+
 		for (int i = 0; i < DefNames.Count; i++)
 		{
 			ResearchProjectDef namedSilentFail = DefDatabase<ResearchProjectDef>.GetNamedSilentFail(DefNames[i]);
@@ -124,20 +132,25 @@ public static class ResearchQueue
 				{
 					Log.Message("[FIP-Progression]   " + DefNames[i] + ": def not found");
 				}
+
 				continue;
 			}
+
 			if (!namedSilentFail.CanStartNow)
 			{
 				if (devMode)
 				{
 					Log.Message($"[FIP-Progression]   {namedSilentFail.defName}: CanStartNow=false (techLevel={namedSilentFail.techLevel} factionTech={Faction.OfPlayer.def.techLevel} prereqsDone={namedSilentFail.PrerequisitesCompleted} finished={namedSilentFail.IsFinished})");
 				}
+
 				continue;
 			}
+
 			if (devMode)
 			{
 				Log.Message("[FIP-Progression]   " + namedSilentFail.defName + ": starting");
 			}
+
 			DefNames.RemoveAt(i);
 			State.queueActive = namedSilentFail.defName;
 			Find.ResearchManager.SetCurrentProject(namedSilentFail);
@@ -146,10 +159,12 @@ public static class ResearchQueue
 			Messages.Message("FIPProgression_QueueStarted".Translate(namedSilentFail.LabelCap), MessageTypeDefOf.PositiveEvent, historical: false);
 			return true;
 		}
+
 		if (devMode)
 		{
 			Log.Message("[FIP-Progression] StartNext: nothing startable");
 		}
+
 		return false;
 	}
 }

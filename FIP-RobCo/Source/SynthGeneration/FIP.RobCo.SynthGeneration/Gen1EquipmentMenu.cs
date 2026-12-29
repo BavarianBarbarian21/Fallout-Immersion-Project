@@ -3,6 +3,7 @@ using RimWorld;
 using Verse;
 
 namespace FIP.RobCo.SynthGeneration;
+
 [HarmonyPatch(typeof(FloatMenuOptionProvider), "SelectedPawnValid")]
 public static class Gen1EquipmentMenu
 {

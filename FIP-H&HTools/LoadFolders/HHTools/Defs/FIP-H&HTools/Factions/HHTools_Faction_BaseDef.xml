@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
   <FactionDef ParentName="FactionBase" Name="HHTools_Factionbase" Abstract="True">
     <defName>HHTools_Factionbase</defName>
     <settlementGenerationWeight>1</settlementGenerationWeight>
@@ -21,17 +20,11 @@
         <li>(100000, 10000)</li>
       </points>
     </maxPawnCostPerTotalPointsCurve>
-
   </FactionDef>
-
   <FactionDef ParentName="HHTools_Factionbase" Name="HHTools_Greenway_IdeoBase" Abstract="True">
     <defName>HHTools_Greenway_IdeoBase</defName>
     <classicIdeo>false</classicIdeo>
-    <!-- Greenway ideology fields are supplied by the optional Greenway load folder. -->
   </FactionDef>
-
-
-  <!-- Democratic/Despotic -->
   <FactionDef ParentName="HHTools_Greenway_IdeoBase" Name="HHTools_Settler_Democratic" Abstract="True">
     <defName>HHTools_Settler_Democratic</defName>
     <modExtensions>
@@ -89,7 +82,7 @@
         <traders>
           <HHTools_Settlement_Trader>1</HHTools_Settlement_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -137,7 +130,6 @@
         </options>
       </li>
     </pawnGroupMakers>
-    <!--Gentle/Democratic-->
     <factionNameMaker>HHTools_FactionNameMaker_Democratic</factionNameMaker>
     <colorSpectrum>
       <li>(0.35, 0.30, 0.60)</li>
@@ -146,7 +138,6 @@
     <configurationListOrderPriority>6</configurationListOrderPriority>
     <listOrderPriority>6</listOrderPriority>
   </FactionDef>
-  <!--Rough/Despotic-->
   <FactionDef ParentName="HHTools_Settler_Democratic" Name="HHTools_Settler_Despotic" Abstract="True">
     <defName>HHTools_Settler_Despotic</defName>
     <modExtensions Inherit="False">
@@ -156,7 +147,7 @@
       </li>
     </modExtensions>
     <factionNameMaker>HHTools_FactionNameMaker_Despotic</factionNameMaker>
-    <baseTraderKinds Inherit="False"/>
+    <baseTraderKinds Inherit="False" />
     <naturalEnemy>true</naturalEnemy>
     <colorSpectrum Inherit="False">
       <li>(0.8, 0.6, 0.05)</li>
@@ -166,8 +157,6 @@
     <listOrderPriority>7</listOrderPriority>
     <factionIconPath>FIP-H&amp;HTools/HHTools_Despotic</factionIconPath>
   </FactionDef>
-
-  <!-- Raider -->
   <FactionDef ParentName="HHTools_Greenway_IdeoBase" Name="HHTools_Raider" Abstract="True">
     <defName>HHTools_Raider</defName>
     <modExtensions>
@@ -210,7 +199,7 @@
         <traders>
           <HHTools_Raider_Trader>1</HHTools_Raider_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -258,12 +247,9 @@
         </options>
       </li>
     </pawnGroupMakers>
-    <!--Global-->
     <label>Wasteland Raider Gang</label>
     <description>Ruthless scavengers and murderers who live for the thrill of domination. They often mark their armor with blood and chems, worshiping violence as the only truth.</description>
   </FactionDef>
-
-  <!-- Tribal -->
   <FactionDef ParentName="HHTools_Greenway_IdeoBase" Name="HHTools_FalloutTribalClan" Abstract="True">
     <defName>HHTools_FalloutTribalClan</defName>
     <modExtensions>
@@ -307,7 +293,7 @@
     </baseTraderKinds>
     <raidCommonalityFromPointsCurve>
       <points>
-        <li>(0, 1)</li>        <!--Constant 1 at all points levels-->
+        <li>(0, 1)</li>
       </points>
     </raidCommonalityFromPointsCurve>
     <pawnGroupMakers>
@@ -335,7 +321,7 @@
         <traders>
           <HHTools_Tribal_Trader>1</HHTools_Tribal_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -390,11 +376,9 @@
       </li>
     </pawnGroupMakers>
     <settlementTexturePath>World/WorldObjects/TribalSettlement</settlementTexturePath>
-    <!--Global-->
     <label>Wasteland Tribe</label>
     <description>Descendants of vault dwellers or surface survivors who abandoned technology generations ago. They worship spirits of the old world and wield makeshift weapons crafted from scrap and bone.</description>
   </FactionDef>
-
   <FactionDef ParentName="HHTools_Settler_Democratic" Name="HHTools_California_Settler_Democratic" Abstract="True">
     <pawnGroupMakers Inherit="False">
       <li>
@@ -421,7 +405,7 @@
         <traders>
           <HHTools_California_Settlement_Trader>1</HHTools_California_Settlement_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -470,7 +454,6 @@
       </li>
     </pawnGroupMakers>
   </FactionDef>
-
   <FactionDef ParentName="HHTools_Settler_Despotic" Name="HHTools_California_Settler_Despotic" Abstract="True">
     <pawnGroupMakers Inherit="False">
       <li>
@@ -497,7 +480,7 @@
         <traders>
           <HHTools_California_Settlement_Trader>1</HHTools_California_Settlement_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -546,7 +529,6 @@
       </li>
     </pawnGroupMakers>
   </FactionDef>
-
   <FactionDef ParentName="HHTools_Settler_Democratic" Name="HHTools_Arizona_Settler_Democratic" Abstract="True">
     <pawnGroupMakers>
       <li>
@@ -573,7 +555,7 @@
         <traders>
           <HHTools_Arizona_Settlement_Trader>1</HHTools_Arizona_Settlement_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -622,7 +604,6 @@
       </li>
     </pawnGroupMakers>
   </FactionDef>
-
   <FactionDef ParentName="HHTools_Settler_Despotic" Name="HHTools_Arizona_Settler_Despotic" Abstract="True">
     <pawnGroupMakers Inherit="False">
       <li>
@@ -649,7 +630,7 @@
         <traders>
           <HHTools_Arizona_Settlement_Trader>1</HHTools_Arizona_Settlement_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -698,7 +679,6 @@
       </li>
     </pawnGroupMakers>
   </FactionDef>
-
   <FactionDef ParentName="HHTools_Raider" Name="HHTools_California_RaiderBase" Abstract="True">
     <pawnGroupMakers Inherit="False">
       <li>
@@ -715,7 +695,7 @@
         <traders>
           <HHTools_California_Raider_Trader>1</HHTools_California_Raider_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -764,7 +744,6 @@
       </li>
     </pawnGroupMakers>
   </FactionDef>
-
   <FactionDef ParentName="HHTools_Raider" Name="HHTools_Arizona_RaiderBase" Abstract="True">
     <pawnGroupMakers Inherit="False">
       <li>
@@ -781,7 +760,7 @@
         <traders>
           <HHTools_Arizona_Raider_Trader>1</HHTools_Arizona_Raider_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -830,7 +809,6 @@
       </li>
     </pawnGroupMakers>
   </FactionDef>
-
   <FactionDef ParentName="HHTools_FalloutTribalClan" Name="HHTools_California_TribalBase" Abstract="True">
     <pawnGroupMakers Inherit="False">
       <li>
@@ -857,7 +835,7 @@
         <traders>
           <HHTools_California_Tribal_Trader>1</HHTools_California_Tribal_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -912,7 +890,6 @@
       </li>
     </pawnGroupMakers>
   </FactionDef>
-
   <FactionDef ParentName="HHTools_FalloutTribalClan" Name="HHTools_Arizona_TribalBase" Abstract="True">
     <pawnGroupMakers Inherit="False">
       <li>
@@ -939,7 +916,7 @@
         <traders>
           <HHTools_Arizona_Tribal_Trader>1</HHTools_Arizona_Tribal_Trader>
         </traders>
-                <carriers>
+        <carriers>
           <Horse>2</Horse>
           <FCP_Animal_Brahmin MayRequire="Rick.FCP.Animals">8</FCP_Animal_Brahmin>
         </carriers>
@@ -994,6 +971,4 @@
       </li>
     </pawnGroupMakers>
   </FactionDef>
-
 </Defs>
-

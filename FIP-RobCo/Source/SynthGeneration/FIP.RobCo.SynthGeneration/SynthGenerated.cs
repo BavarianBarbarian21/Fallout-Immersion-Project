@@ -2,6 +2,7 @@ using HarmonyLib;
 using Verse;
 
 namespace FIP.RobCo.SynthGeneration;
+
 [HarmonyPatch(typeof(PawnGenerator), "GenerateNewPawnInternal")]
 public static class SynthGenerated
 {

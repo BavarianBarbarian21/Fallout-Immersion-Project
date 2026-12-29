@@ -14,7 +14,8 @@ public static class ThingSetMaker_Generate_Patch
 		if (SymbolResolver_LootScatter_Resolve_Patch.isLootGenerationGoingOn)
 		{
 			SymbolResolver_LootScatter_Resolve_Patch.isLootGenerationGoingOn = false;
-			if (__result == null || DefGenerator_GenerateImpliedDefs_PreResolve_Patch.generatedBundles.Count == 0) return;
+			if (__result == null || DefGenerator_GenerateImpliedDefs_PreResolve_Patch.generatedBundles.Count == 0)
+				return;
 			int num = Rand.RangeInclusive(1, 3);
 			for (int i = 0; i < num; i++)
 			{

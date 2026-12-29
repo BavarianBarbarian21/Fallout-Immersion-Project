@@ -10,7 +10,6 @@ public static class FIPDiscovery_Frame_CompleteConstruction_Patch
 	public struct PatchState
 	{
 		public Map map;
-
 		public IntVec3 position;
 	}
 

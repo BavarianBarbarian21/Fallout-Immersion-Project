@@ -3,6 +3,7 @@ using RimWorld.BaseGen;
 using Verse;
 
 namespace FIP.WestTek;
+
 public class SymbolResolver_AncientWestTekLaboratory : SymbolResolver_AncientComplex_Base
 {
 	protected override LayoutDef DefaultLayoutDef => DefDatabase<LayoutDef>.GetNamed("WestTek_AncientWestTekLaboratory_Loot");

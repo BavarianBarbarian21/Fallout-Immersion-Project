@@ -14,6 +14,7 @@ public static class ResearchManager_FinishProject_Patch
 			State.nodeStates[proj.defName] = NodeState.Minimized;
 			State.expandedNodeOrder.Remove(proj.defName);
 		}
+
 		if (Current.ProgramState == ProgramState.Playing)
 		{
 			ResearchQueue.Remove(proj);
@@ -22,6 +23,7 @@ public static class ResearchManager_FinishProject_Patch
 			{
 				Log.Message("[FIP-Progression] FinishProject(" + proj.defName + "): current=" + (researchManager.currentProj?.defName ?? "null") + " queue=[" + string.Join(", ", ResearchQueue.DefNames) + "]");
 			}
+
 			if (researchManager.currentProj == null || researchManager.currentProj == proj)
 			{
 				QueueTicker.RequestStartNext();
@@ -31,6 +33,7 @@ public static class ResearchManager_FinishProject_Patch
 				Log.Message("[FIP-Progression] FinishProject: StartNext skipped, currentProj is neither null nor the finished project");
 			}
 		}
+
 		if (Find.TickManager.TicksGame > 0 && FIPProgressionMod.settings.autoOpenMenuOnFinish && Current.ProgramState == ProgramState.Playing)
 		{
 			LongEventHandler.ExecuteWhenFinished(delegate

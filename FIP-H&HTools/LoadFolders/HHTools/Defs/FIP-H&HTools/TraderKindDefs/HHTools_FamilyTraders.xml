@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
   <TraderKindDef Name="HHTools_FamilyTrader_WeaponsBase" Abstract="True">
     <category>Gun Runners</category>
     <stockGenerators>
@@ -20,12 +19,10 @@
       </li>
     </stockGenerators>
   </TraderKindDef>
-
   <TraderKindDef ParentName="HHTools_FamilyTrader_WeaponsBase">
     <defName>HHTools_FamilyTrader_Weapons</defName>
     <label>Gun Runner market</label>
   </TraderKindDef>
-
   <TraderKindDef ParentName="HHTools_FamilyTrader_WeaponsBase">
     <defName>HHTools_FamilyTrader_Weapons_Sole</defName>
     <label>Gun Runner arsenal</label>
@@ -46,7 +43,6 @@
       </li>
     </stockGenerators>
   </TraderKindDef>
-
   <TraderKindDef Name="HHTools_FamilyTrader_ArenaBase" Abstract="True">
     <category>Arena</category>
     <stockGenerators>
@@ -77,12 +73,10 @@
       </li>
     </stockGenerators>
   </TraderKindDef>
-
   <TraderKindDef ParentName="HHTools_FamilyTrader_ArenaBase">
     <defName>HHTools_FamilyTrader_Arena</defName>
     <label>Arena market</label>
   </TraderKindDef>
-
   <TraderKindDef ParentName="HHTools_FamilyTrader_ArenaBase">
     <defName>HHTools_FamilyTrader_Arena_Sole</defName>
     <label>Grand Arena menagerie</label>
@@ -115,7 +109,6 @@
       </li>
     </stockGenerators>
   </TraderKindDef>
-
   <TraderKindDef Name="HHTools_FamilyTrader_SaloonBase" Abstract="True">
     <category>Saloon</category>
     <stockGenerators>
@@ -138,12 +131,10 @@
       </li>
     </stockGenerators>
   </TraderKindDef>
-
   <TraderKindDef ParentName="HHTools_FamilyTrader_SaloonBase">
     <defName>HHTools_FamilyTrader_Saloon</defName>
     <label>Saloon market</label>
   </TraderKindDef>
-
   <TraderKindDef ParentName="HHTools_FamilyTrader_SaloonBase">
     <defName>HHTools_FamilyTrader_Saloon_Sole</defName>
     <label>Saloon syndicate market</label>
@@ -167,7 +158,6 @@
       </li>
     </stockGenerators>
   </TraderKindDef>
-
   <TraderKindDef Name="HHTools_FamilyTrader_SlavesBase" Abstract="True">
     <category>Slavers</category>
     <stockGenerators>
@@ -178,15 +168,13 @@
       <li Class="FIP.HHTools.StockGenerator_HHToolsSlaves">
         <countRange>3~6</countRange>
       </li>
-      <li Class="StockGenerator_BuySlaves"/>
+      <li Class="StockGenerator_BuySlaves" />
     </stockGenerators>
   </TraderKindDef>
-
   <TraderKindDef ParentName="HHTools_FamilyTrader_SlavesBase">
     <defName>HHTools_FamilyTrader_Slaves</defName>
     <label>Slaver market</label>
   </TraderKindDef>
-
   <TraderKindDef ParentName="HHTools_FamilyTrader_SlavesBase">
     <defName>HHTools_FamilyTrader_Slaves_Sole</defName>
     <label>Slaver syndicate market</label>
@@ -198,8 +186,7 @@
       <li Class="FIP.HHTools.StockGenerator_HHToolsSlaves">
         <countRange>6~10</countRange>
       </li>
-      <li Class="StockGenerator_BuySlaves"/>
+      <li Class="StockGenerator_BuySlaves" />
     </stockGenerators>
   </TraderKindDef>
-
 </Defs>

@@ -1,20 +1,17 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Patch>
-  <!-- Pack Rat -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/FactionDef/pawnGroupMakers/li[kindDef="Trader"]/carriers/Muffalo</xpath>
     <match Class="PatchOperationRemove">
       <xpath>/Defs/FactionDef/pawnGroupMakers/li[kindDef="Trader"]/carriers/Muffalo</xpath>
     </match>
   </Operation>
-
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/FactionDef/pawnGroupMakers/li[kindDef="Trader"]/carriers</xpath>
     <value>
       <Muffalo>4</Muffalo>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/FactionDef/pawnGroupMakers/li[kindDef="Trader" and not(carriers)]</xpath>
     <match Class="PatchOperationAdd">
@@ -26,22 +23,18 @@
       </value>
     </match>
   </Operation>
-
-  <!-- Biomes -->
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[not(@ParentName) or allowedPackAnimals[@Inherit="False"]]/allowedPackAnimals/li[.="Muffalo"]</xpath>
     <match Class="PatchOperationRemove">
       <xpath>/Defs/BiomeDef[not(@ParentName) or allowedPackAnimals[@Inherit="False"]]/allowedPackAnimals/li[.="Muffalo"]</xpath>
     </match>
   </Operation>
-
   <Operation Class="PatchOperationAdd">
     <xpath>/Defs/BiomeDef[not(@ParentName) or allowedPackAnimals[@Inherit="False"]]/allowedPackAnimals</xpath>
     <value>
       <li>Muffalo</li>
     </value>
   </Operation>
-
   <Operation Class="PatchOperationConditional">
     <xpath>/Defs/BiomeDef[not(@ParentName) and not(allowedPackAnimals)]</xpath>
     <match Class="PatchOperationAdd">

@@ -2,6 +2,7 @@ using HarmonyLib;
 using RimWorld;
 
 namespace FIP.RobCo.SynthGeneration;
+
 [HarmonyPatch(typeof(SkillRecord), "Interval")]
 public static class Gen1NoSkillDecay
 {

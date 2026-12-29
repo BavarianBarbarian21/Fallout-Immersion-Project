@@ -2,6 +2,7 @@ using HarmonyLib;
 using Verse;
 
 namespace FIP.RobCo.SynthGeneration;
+
 [HarmonyPatch(typeof(Pawn), "WorkTypeIsDisabled")]
 public static class Gen2IntellectualWork
 {

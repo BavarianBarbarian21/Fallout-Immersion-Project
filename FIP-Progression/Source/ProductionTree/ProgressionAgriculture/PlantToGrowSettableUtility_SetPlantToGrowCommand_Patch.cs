@@ -21,6 +21,7 @@ public static class PlantToGrowSettableUtility_SetPlantToGrowCommand_Patch
 			IPlantToGrowSettable_GetPlantDefToGrow_Patch.allowVanilla = false;
 			return false;
 		}
+
 		return true;
 	}
 }

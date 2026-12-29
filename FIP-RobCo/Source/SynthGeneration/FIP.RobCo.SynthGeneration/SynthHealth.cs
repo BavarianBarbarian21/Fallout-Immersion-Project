@@ -2,6 +2,7 @@ using HarmonyLib;
 using Verse;
 
 namespace FIP.RobCo.SynthGeneration;
+
 [HarmonyPatch(typeof(Pawn), "HealthScale", MethodType.Getter)]
 public static class SynthHealth
 {

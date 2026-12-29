@@ -1,6 +1,7 @@
 using Verse;
 
 namespace FIP.RobCo;
+
 [StaticConstructorOnStartup]
 internal static class RobCoSyntheticPawnBootstrap
 {

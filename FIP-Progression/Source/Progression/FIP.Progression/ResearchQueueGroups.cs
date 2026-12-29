@@ -7,17 +7,11 @@ namespace FIP.Progression;
 public static class ResearchQueueGroups
 {
 	private static Dictionary<ResearchProjectDef, List<ResearchProjectDef>> childMap;
-
 	private static readonly Dictionary<ResearchProjectDef, List<ResearchProjectDef>> subtreeCache = new Dictionary<ResearchProjectDef, List<ResearchProjectDef>>();
-
 	private static float lastSyncTime = -99f;
-
 	private const float SyncInterval = 0.4f;
-
 	public static List<string> Roots => State.queueGroupRoots ?? (State.queueGroupRoots = new List<string>());
-
 	public static Dictionary<string, string> GroupOf => State.queueGroupOf ?? (State.queueGroupOf = new Dictionary<string, string>());
-
 	public static HashSet<string> Collapsed => State.queueGroupsCollapsed ?? (State.queueGroupsCollapsed = new HashSet<string>());
 
 	private static Dictionary<ResearchProjectDef, List<ResearchProjectDef>> ChildMap
@@ -28,6 +22,7 @@ public static class ResearchQueueGroups
 			{
 				return childMap;
 			}
+
 			childMap = new Dictionary<ResearchProjectDef, List<ResearchProjectDef>>();
 			foreach (ResearchProjectDef item in DefDatabase<ResearchProjectDef>.AllDefsListForReading)
 			{
@@ -35,6 +30,7 @@ public static class ResearchQueueGroups
 				{
 					continue;
 				}
+
 				foreach (ResearchProjectDef prerequisite in item.prerequisites)
 				{
 					if (prerequisite != null)
@@ -44,6 +40,7 @@ public static class ResearchQueueGroups
 							value = new List<ResearchProjectDef>();
 							childMap[prerequisite] = value;
 						}
+
 						if (!value.Contains(item))
 						{
 							value.Add(item);
@@ -51,6 +48,7 @@ public static class ResearchQueueGroups
 					}
 				}
 			}
+
 			return childMap;
 		}
 	}
@@ -61,6 +59,7 @@ public static class ResearchQueueGroups
 		{
 			return value.Count > 0;
 		}
+
 		return false;
 	}
 
@@ -70,13 +69,21 @@ public static class ResearchQueueGroups
 		{
 			return new List<ResearchProjectDef>();
 		}
+
 		if (subtreeCache.TryGetValue(root, out var value))
 		{
 			return value;
 		}
+
 		List<ResearchProjectDef> list = new List<ResearchProjectDef>();
-		HashSet<ResearchProjectDef> hashSet = new HashSet<ResearchProjectDef> { root };
-		List<ResearchProjectDef> list2 = new List<ResearchProjectDef> { root };
+		HashSet<ResearchProjectDef> hashSet = new HashSet<ResearchProjectDef>
+		{
+			root
+		};
+		List<ResearchProjectDef> list2 = new List<ResearchProjectDef>
+		{
+			root
+		};
 		while (list2.Count > 0)
 		{
 			List<ResearchProjectDef> list3 = new List<ResearchProjectDef>();
@@ -86,6 +93,7 @@ public static class ResearchQueueGroups
 				{
 					continue;
 				}
+
 				foreach (ResearchProjectDef item2 in value2)
 				{
 					if (hashSet.Add(item2))
@@ -95,8 +103,10 @@ public static class ResearchQueueGroups
 					}
 				}
 			}
+
 			list2 = list3;
 		}
+
 		subtreeCache[root] = list;
 		return list;
 	}
@@ -107,6 +117,7 @@ public static class ResearchQueueGroups
 		{
 			return Roots.Contains(def.defName);
 		}
+
 		return false;
 	}
 
@@ -116,6 +127,7 @@ public static class ResearchQueueGroups
 		{
 			return null;
 		}
+
 		return value;
 	}
 
@@ -147,6 +159,7 @@ public static class ResearchQueueGroups
 		{
 			return;
 		}
+
 		Roots.Remove(root);
 		Collapsed.Remove(root);
 		List<string> list = new List<string>();
@@ -157,6 +170,7 @@ public static class ResearchQueueGroups
 				list.Add(item.Key);
 			}
 		}
+
 		foreach (string item2 in list)
 		{
 			GroupOf.Remove(item2);
@@ -170,6 +184,7 @@ public static class ResearchQueueGroups
 		{
 			return State.openedNodes.Contains(defName);
 		}
+
 		return false;
 	}
 
@@ -179,6 +194,7 @@ public static class ResearchQueueGroups
 		{
 			return State.snoozedNodes.Contains(defName);
 		}
+
 		return false;
 	}
 
@@ -188,17 +204,20 @@ public static class ResearchQueueGroups
 		{
 			return;
 		}
+
 		lastSyncTime = Time.realtimeSinceStartup;
 		if (Current.ProgramState != ProgramState.Playing || Current.Game?.researchManager == null)
 		{
 			return;
 		}
+
 		List<string> defNames = ResearchQueue.DefNames;
 		string text = Find.ResearchManager.currentProj?.defName;
 		if (State.queueActive != null && State.queueActive != text)
 		{
 			State.queueActive = null;
 		}
+
 		List<string> list = new List<string>();
 		foreach (KeyValuePair<string, string> item in GroupOf)
 		{
@@ -207,10 +226,12 @@ public static class ResearchQueueGroups
 				list.Add(item.Key);
 			}
 		}
+
 		foreach (string item2 in list)
 		{
 			GroupOf.Remove(item2);
 		}
+
 		for (int num = Roots.Count - 1; num >= 0; num--)
 		{
 			ResearchProjectDef namedSilentFail = DefDatabase<ResearchProjectDef>.GetNamedSilentFail(Roots[num]);
@@ -244,6 +265,7 @@ public static class ResearchQueueGroups
 				}
 			}
 		}
+
 		Regroup();
 	}
 
@@ -259,11 +281,13 @@ public static class ResearchQueueGroups
 			{
 				continue;
 			}
+
 			if (!GroupOf.TryGetValue(text, out var value))
 			{
 				list.Add(text);
 				continue;
 			}
+
 			for (int j = i; j < defNames.Count; j++)
 			{
 				string text2 = defNames[j];
@@ -273,6 +297,7 @@ public static class ResearchQueueGroups
 				}
 			}
 		}
+
 		defNames.Clear();
 		defNames.AddRange(list);
 	}

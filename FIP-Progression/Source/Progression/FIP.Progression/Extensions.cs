@@ -9,14 +9,14 @@ public static class Extensions
 	{
 		return level switch
 		{
-			TechLevel.Animal => "FIPProgression_AgeWastelander".Translate(), 
-			TechLevel.Neolithic => "FIPProgression_AgeTribal".Translate(), 
-			TechLevel.Medieval => "FIPProgression_AgeRaider".Translate(), 
-			TechLevel.Industrial => "FIPProgression_AgeSettler".Translate(), 
-			TechLevel.Spacer => "FIPProgression_AgeOldWorld".Translate(), 
-			TechLevel.Ultra => "FIPProgression_AgePreWar".Translate(), 
-			TechLevel.Archotech => "FIPProgression_AgePreWar".Translate(), 
-			_ => level.ToStringHuman().CapitalizeFirst(), 
+			TechLevel.Animal => "FIPProgression_AgeWastelander".Translate(),
+			TechLevel.Neolithic => "FIPProgression_AgeTribal".Translate(),
+			TechLevel.Medieval => "FIPProgression_AgeRaider".Translate(),
+			TechLevel.Industrial => "FIPProgression_AgeSettler".Translate(),
+			TechLevel.Spacer => "FIPProgression_AgeOldWorld".Translate(),
+			TechLevel.Ultra => "FIPProgression_AgePreWar".Translate(),
+			TechLevel.Archotech => "FIPProgression_AgePreWar".Translate(),
+			_ => level.ToStringHuman().CapitalizeFirst(),
 		};
 	}
 
@@ -26,6 +26,7 @@ public static class Extensions
 		{
 			return node.def.IsFoundation();
 		}
+
 		return false;
 	}
 

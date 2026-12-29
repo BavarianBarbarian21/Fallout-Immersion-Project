@@ -9,7 +9,7 @@
   <Operation Class="PatchOperationReplace">
     <xpath>Defs/PawnKindDef[defName="Muffalo"]/lifeStages/li[position() &gt; 1]/bodyGraphicData/texPath</xpath>
     <value>
-      <texPath>FIP-Arktos/Animals/PackRat/Adult</texPath>
+      <texPath>FIP-Arktos/Animals/PackRat/Arktos_PackRatAdult</texPath>
     </value>
   </Operation>
   <Operation Class="PatchOperationConditional">
@@ -35,13 +35,13 @@
     <match Class="PatchOperationReplace">
       <xpath>Defs/ThingDef[defName="Muffalo"]/uiIconPath</xpath>
       <value>
-        <uiIconPath>FIP-Arktos/Animals/PackRat/Adult/ArktosPackRat01_east</uiIconPath>
+        <uiIconPath>FIP-Arktos/Animals/PackRat/Arktos_PackRatAdult/Arktos_PackRat01_east</uiIconPath>
       </value>
     </match>
     <nomatch Class="PatchOperationAdd">
       <xpath>Defs/ThingDef[defName="Muffalo"]</xpath>
       <value>
-        <uiIconPath>FIP-Arktos/Animals/PackRat/Adult/ArktosPackRat01_east</uiIconPath>
+        <uiIconPath>FIP-Arktos/Animals/PackRat/Arktos_PackRatAdult/Arktos_PackRat01_east</uiIconPath>
       </value>
     </nomatch>
   </Operation>

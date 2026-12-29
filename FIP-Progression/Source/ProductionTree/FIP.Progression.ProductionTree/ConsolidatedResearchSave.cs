@@ -18,6 +18,7 @@ internal static class ConsolidatedResearchSave
 		{
 			return id;
 		}
+
 		return value;
 	}
 
@@ -36,7 +37,12 @@ internal static class ConsolidatedResearchSave
 		{
 			xmlElement.InnerText = Alias(xmlElement.InnerText);
 		}
-		string[] array = new string[2] { "progress", "techprints" };
+
+		string[] array = new string[2]
+		{
+			"progress",
+			"techprints"
+		};
 		foreach (string text in array)
 		{
 			XmlElement xmlElement2 = root?[text]?["keys"];
@@ -45,6 +51,7 @@ internal static class ConsolidatedResearchSave
 			{
 				continue;
 			}
+
 			Dictionary<string, int> dictionary = new Dictionary<string, int>();
 			List<XmlNode> list = xmlElement2.ChildNodes.Cast<XmlNode>().ToList();
 			List<XmlNode> list2 = xmlElement3.ChildNodes.Cast<XmlNode>().ToList();

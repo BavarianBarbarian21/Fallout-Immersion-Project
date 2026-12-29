@@ -16,21 +16,11 @@ public static class DebugActions
 	{
 		StringBuilder stringBuilder = new StringBuilder();
 		stringBuilder.AppendLine("[FIP - Progression] UIScale " + Prefs.UIScale);
-		AppendPatches(stringBuilder, AccessTools.Method(typeof(Widgets), "DrawTextureFitted", new Type[8]
-		{
-			typeof(Rect),
-			typeof(Texture),
-			typeof(float),
-			typeof(Vector2),
-			typeof(Rect),
-			typeof(float),
-			typeof(Material),
-			typeof(float)
-		}), "Widgets.DrawTextureFitted");
+		AppendPatches(stringBuilder, AccessTools.Method(typeof(Widgets), "DrawTextureFitted", new Type[8] { typeof(Rect), typeof(Texture), typeof(float), typeof(Vector2), typeof(Rect), typeof(float), typeof(Material), typeof(float) }), "Widgets.DrawTextureFitted");
 		AppendPatches(stringBuilder, AccessTools.Method(typeof(GUIUtility), "RotateAroundPivot"), "GUIUtility.RotateAroundPivot");
 		foreach (ResearchProjectDef item in DefDatabase<ResearchProjectDef>.AllDefsListForReading)
 		{
-			if (item.UnlockedDefs.FirstOrDefault() is ThingDef thingDef && (thingDef.uiIconAngle != 0f || !(thingDef.uiIconOffset == Vector2.zero) || thingDef.uiIconScale != 1f))
+			if (item.UnlockedDefs.FirstOrDefault()is ThingDef thingDef && (thingDef.uiIconAngle != 0f || !(thingDef.uiIconOffset == Vector2.zero) || thingDef.uiIconScale != 1f))
 			{
 				string[] obj = new string[19]
 				{
@@ -73,6 +63,7 @@ public static class DebugActions
 				stringBuilder.AppendLine(string.Concat(obj));
 			}
 		}
+
 		Log.Message(stringBuilder.ToString());
 	}
 
@@ -83,12 +74,14 @@ public static class DebugActions
 			sb.AppendLine(label + ": not found");
 			return;
 		}
+
 		Patches patchInfo = Harmony.GetPatchInfo(method);
 		if (patchInfo == null || patchInfo.Prefixes.NullOrEmpty())
 		{
 			sb.AppendLine(label + ": no prefixes");
 			return;
 		}
+
 		sb.AppendLine(label + " prefixes: " + string.Join(", ", patchInfo.Prefixes.Select((Patch x) => x.owner + " " + x.PatchMethod.DeclaringType?.Name).ToArray()));
 	}
 }

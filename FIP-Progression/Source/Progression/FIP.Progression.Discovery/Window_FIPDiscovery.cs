@@ -10,21 +10,13 @@ namespace FIP.Progression.Discovery;
 public class Window_FIPDiscovery : Window
 {
 	private static Texture2D snoozeTex;
-
 	private readonly Def def;
-
 	private readonly Thing thingContext;
-
 	private readonly Pawn pawn;
-
 	private readonly bool isHumanlike;
-
 	private readonly DiscoveryDefType defType;
-
 	private Vector2 scrollPosition = Vector2.zero;
-
 	private static Texture2D SnoozeTex => snoozeTex ?? (snoozeTex = ContentFinder<Texture2D>.Get("FIP-Progression/UI/Progression_Snooze"));
-
 	public override Vector2 InitialSize => new Vector2(600f, 700f);
 
 	public Window_FIPDiscovery(Def def, Thing thingContext = null)
@@ -61,10 +53,12 @@ public class Window_FIPDiscovery : Window
 		{
 			Widgets.DefIcon(rect2, def as ThingDef);
 		}
+
 		if (thingContext != null)
 		{
 			Widgets.InfoCardButton(rect2.xMax, rect2.y, thingContext);
 		}
+
 		Text.Anchor = TextAnchor.UpperCenter;
 		Rect rect3 = new Rect(inRect.width / 2f - 200f, rect2.yMax + 10f, 400f, 30f);
 		Widgets.Label(rect3, def.LabelCap);
@@ -77,15 +71,18 @@ public class Window_FIPDiscovery : Window
 		{
 			Find.WindowStack.Add(new Dialog_ViewGenes(pawn));
 		}
+
 		if (Widgets.ButtonText(new Rect(inRect.width / 2f - 187.5f, inRect.height - 30f, 375f, 30f), "FIPProgression_Discovery_GotIt".Translate()))
 		{
 			Close();
 		}
+
 		Rect rect5 = new Rect(inRect.width - 26f, 6f, 20f, 20f);
 		if (Widgets.ButtonImage(rect5, SnoozeTex))
 		{
 			ShowSnoozeMenu();
 		}
+
 		TooltipHandler.TipRegion(rect5, "FIPProgression_Discovery_SnoozeTooltip".Translate());
 	}
 
@@ -135,6 +132,7 @@ public class Window_FIPDiscovery : Window
 		{
 			Find.TickManager.Pause();
 		}
+
 		FIPDiscoveryQueue.TryShowNext();
 	}
 }

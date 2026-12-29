@@ -3,6 +3,7 @@ using RimWorld.BaseGen;
 using Verse;
 
 namespace FIP.WestTek;
+
 public class GenStep_AncientWestTekLaboratory : GenStep_AncientComplex
 {
 	protected override void GenerateComplex(Map map, ResolveParams parms)

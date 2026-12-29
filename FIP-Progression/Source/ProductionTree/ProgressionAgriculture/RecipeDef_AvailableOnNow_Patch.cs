@@ -14,6 +14,7 @@ public static class RecipeDef_AvailableOnNow_Patch
 			__result = false;
 			return false;
 		}
+
 		return true;
 	}
 }

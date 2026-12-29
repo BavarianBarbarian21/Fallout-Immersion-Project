@@ -8,11 +8,8 @@ namespace FIP.Progression;
 public static class Startup
 {
 	private static Dictionary<ResearchProjectDef, ResearchTabDef> originalTabs;
-
 	private static bool isCollapsed;
-
 	private static List<(ResearchProjectDef def, EmergenceExtension ext)> cachedEmergenceDefs;
-
 	static Startup()
 	{
 		originalTabs = new Dictionary<ResearchProjectDef, ResearchTabDef>();
@@ -27,6 +24,7 @@ public static class Startup
 				}
 			}
 		}
+
 		foreach (ResearchProjectDef allDef2 in DefDatabase<ResearchProjectDef>.AllDefs)
 		{
 			originalTabs[allDef2] = allDef2.tab;
@@ -36,12 +34,14 @@ public static class Startup
 				Log.Warning("[FIP Progression] Research project " + allDef2.defName + " has no technology level; using Industrial as a fallback.");
 			}
 		}
+
 		MainButtonDef research = MainButtonDefOf.Research;
 		if (research != null)
 		{
 			research.tabWindowClass = typeof(MainTabWindow_FIPProgression);
 			research.tabWindowInt = null;
 		}
+
 		Collapse();
 	}
 
@@ -51,6 +51,7 @@ public static class Startup
 		{
 			return;
 		}
+
 		foreach (ResearchProjectDef allDef in DefDatabase<ResearchProjectDef>.AllDefs)
 		{
 			if ((DefsOf.Anomaly == null || allDef.tab != DefsOf.Anomaly) && (DefsOf.VGE_Gravtech == null || allDef.tab != DefsOf.VGE_Gravtech))
@@ -58,6 +59,7 @@ public static class Startup
 				allDef.tab = DefsOf.Main;
 			}
 		}
+
 		isCollapsed = true;
 	}
 
@@ -67,10 +69,12 @@ public static class Startup
 		{
 			return;
 		}
+
 		foreach (KeyValuePair<ResearchProjectDef, ResearchTabDef> originalTab in originalTabs)
 		{
 			originalTab.Key.tab = originalTab.Value;
 		}
+
 		isCollapsed = false;
 	}
 
@@ -89,6 +93,7 @@ public static class Startup
 				}
 			}
 		}
+
 		Dictionary<TechLevel, List<ResearchProjectDef>> dictionary = new Dictionary<TechLevel, List<ResearchProjectDef>>();
 		List<ResearchProjectDef> allDefsListForReading2 = DefDatabase<ResearchProjectDef>.AllDefsListForReading;
 		for (int j = 0; j < allDefsListForReading2.Count; j++)
@@ -101,9 +106,11 @@ public static class Startup
 					value = new List<ResearchProjectDef>();
 					dictionary[researchProjectDef2.techLevel] = value;
 				}
+
 				value.Add(researchProjectDef2);
 			}
 		}
+
 		bool flag = FIPProgressionMod.settings.advancementTiedTo == AdvancementType.Foundations;
 		for (int k = 0; k < cachedEmergenceDefs.Count; k++)
 		{
@@ -116,6 +123,7 @@ public static class Startup
 			{
 				continue;
 			}
+
 			List<ResearchProjectDef> list = new List<ResearchProjectDef>();
 			if (flag)
 			{
@@ -127,6 +135,7 @@ public static class Startup
 					}
 				}
 			}
+
 			item.prerequisites.AddRange(list);
 		}
 	}

@@ -8,15 +8,10 @@ namespace FIP.Progression.Discovery;
 public static class FIPDiscoveryTracker
 {
 	private static HashSet<string> discoveredThingDefNames = new HashSet<string>();
-
 	private static HashSet<string> discoveredXenotypeDefNames = new HashSet<string>();
-
 	private static HashSet<string> discoveredCustomXenotypes = new HashSet<string>();
-
 	private static HashSet<string> discoveredFactionDefNames = new HashSet<string>();
-
 	private static int snoozeUntilTick;
-
 	public static bool IsSnoozed
 	{
 		get
@@ -25,6 +20,7 @@ public static class FIPDiscoveryTracker
 			{
 				return Find.TickManager.TicksGame < snoozeUntilTick;
 			}
+
 			return false;
 		}
 	}
@@ -35,15 +31,18 @@ public static class FIPDiscoveryTracker
 		{
 			return false;
 		}
+
 		if (IsSnoozed)
 		{
 			return true;
 		}
+
 		int discoveryMuteDays = FIPProgressionMod.settings.discoveryMuteDays;
 		if (discoveryMuteDays > 0)
 		{
 			return Find.TickManager.TicksGame < discoveryMuteDays * 60000;
 		}
+
 		return false;
 	}
 
@@ -63,6 +62,7 @@ public static class FIPDiscoveryTracker
 		{
 			return false;
 		}
+
 		bool flag = false;
 		Thing discoveryThing = GetDiscoveryThing(thing);
 		if (discoveryThing != null && !IsDiscovered(discoveryThing) && !ShouldExcludeThing(discoveryThing))
@@ -72,6 +72,7 @@ public static class FIPDiscoveryTracker
 			{
 				def = pawn.genes.Xenotype;
 			}
+
 			MarkDiscovered(discoveryThing);
 			if (!IsMuted())
 			{
@@ -79,6 +80,7 @@ public static class FIPDiscoveryTracker
 				flag = true;
 			}
 		}
+
 		Faction faction = discoveryThing?.Faction;
 		if (faction?.def != null && !faction.IsPlayer && !IsFactionDiscovered(faction.def))
 		{
@@ -89,10 +91,12 @@ public static class FIPDiscoveryTracker
 				flag = true;
 			}
 		}
+
 		if (flag && selectAfter)
 		{
 			FIPDiscoveryQueue.StartDiscoverySequence(thing);
 		}
+
 		return flag;
 	}
 
@@ -102,6 +106,7 @@ public static class FIPDiscoveryTracker
 		{
 			return;
 		}
+
 		if (Find.GameInitData?.startingAndOptionalPawns != null)
 		{
 			foreach (Pawn startingAndOptionalPawn in Find.GameInitData.startingAndOptionalPawns)
@@ -112,6 +117,7 @@ public static class FIPDiscoveryTracker
 				}
 			}
 		}
+
 		foreach (Thing startingThing in startingThings)
 		{
 			if (!(startingThing is Pawn pawn) || ((!pawn.RaceProps.Animal || FIPProgressionMod.settings.discoveryExcludeStartingAnimals) && (!pawn.RaceProps.Humanlike || FIPProgressionMod.settings.discoveryExcludeStartingXenotypes)))
@@ -144,6 +150,7 @@ public static class FIPDiscoveryTracker
 		{
 			return;
 		}
+
 		bool flag = false;
 		foreach (Thing item in tradeable.thingsTrader)
 		{
@@ -153,6 +160,7 @@ public static class FIPDiscoveryTracker
 				flag = true;
 			}
 		}
+
 		if (flag)
 		{
 			FIPDiscoveryQueue.TryShowNext();
@@ -181,19 +189,23 @@ public static class FIPDiscoveryTracker
 			{
 				discoveredThingDefNames.UnionWith(valueHashSet);
 			}
+
 			if (valueHashSet2 != null)
 			{
 				discoveredXenotypeDefNames.UnionWith(valueHashSet2);
 			}
+
 			if (valueHashSet3 != null)
 			{
 				discoveredCustomXenotypes.UnionWith(valueHashSet3);
 			}
+
 			if (valueHashSet4 != null)
 			{
 				discoveredFactionDefNames.UnionWith(valueHashSet4);
 			}
 		}
+
 		EnsureNotNull();
 	}
 
@@ -214,6 +226,7 @@ public static class FIPDiscoveryTracker
 		{
 			return thing;
 		}
+
 		return corpse.InnerPawn;
 	}
 
@@ -223,10 +236,12 @@ public static class FIPDiscoveryTracker
 		{
 			return true;
 		}
+
 		if (thing is Pawn)
 		{
 			return !FIPProgressionMod.settings.discoveryForPawns;
 		}
+
 		return !FIPProgressionMod.settings.discoveryForThings;
 	}
 
@@ -239,16 +254,20 @@ public static class FIPDiscoveryTracker
 			{
 				return true;
 			}
+
 			if (pawn.genes.Xenotype != null)
 			{
 				return discoveredXenotypeDefNames.Contains(pawn.genes.Xenotype.defName);
 			}
+
 			if (!pawn.genes.xenotypeName.NullOrEmpty())
 			{
 				return discoveredCustomXenotypes.Contains(pawn.genes.xenotypeName);
 			}
+
 			return true;
 		}
+
 		return discoveredThingDefNames.Contains(thing.def.defName);
 	}
 
@@ -258,6 +277,7 @@ public static class FIPDiscoveryTracker
 		{
 			return;
 		}
+
 		EnsureNotNull();
 		if (thing is Pawn pawn && pawn.RaceProps.Humanlike)
 		{
@@ -266,6 +286,7 @@ public static class FIPDiscoveryTracker
 				discoveredXenotypeDefNames.Add(pawn.genes.Xenotype.defName);
 				return;
 			}
+
 			Pawn_GeneTracker genes = pawn.genes;
 			if (genes != null && !genes.xenotypeName.NullOrEmpty())
 			{
@@ -296,14 +317,17 @@ public static class FIPDiscoveryTracker
 		{
 			discoveredThingDefNames = new HashSet<string>();
 		}
+
 		if (discoveredXenotypeDefNames == null)
 		{
 			discoveredXenotypeDefNames = new HashSet<string>();
 		}
+
 		if (discoveredCustomXenotypes == null)
 		{
 			discoveredCustomXenotypes = new HashSet<string>();
 		}
+
 		if (discoveredFactionDefNames == null)
 		{
 			discoveredFactionDefNames = new HashSet<string>();

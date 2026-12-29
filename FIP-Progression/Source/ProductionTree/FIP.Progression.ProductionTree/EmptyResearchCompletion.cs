@@ -24,12 +24,16 @@ internal static class EmptyResearchCompletion
 
 	internal static string CompletionText(ResearchProjectDef project)
 	{
-		List<string> list = new List<string> { project.description ?? "" };
+		List<string> list = new List<string>
+		{
+			project.description ?? ""
+		};
 		list.AddRange((project.customUnlockTexts ?? new List<string>()).Select((string x) => x.Translate().ToString()));
 		if (list.All(string.IsNullOrWhiteSpace))
 		{
 			list.Add("Research completed. This project advances a game mechanic rather than unlocking a craftable item.");
 		}
+
 		return string.Join("\n\n", list.Where((string x) => !string.IsNullOrWhiteSpace(x)));
 	}
 
@@ -39,6 +43,7 @@ internal static class EmptyResearchCompletion
 		{
 			return true;
 		}
+
 		GameFont font = Text.Font;
 		Text.Font = GameFont.Medium;
 		Widgets.Label(new Rect(inRect.x + 16f, inRect.y + 12f, inRect.width - 48f, 50f), ___project.LabelCap);
@@ -48,6 +53,7 @@ internal static class EmptyResearchCompletion
 		{
 			__instance.Close();
 		}
+
 		Text.Font = font;
 		return false;
 	}

@@ -10,9 +10,7 @@ namespace ProgressionAgriculture;
 public static class DefGenerator_GenerateImpliedDefs_PreResolve_Patch
 {
 	public static HashSet<ThingDef> sowableCrops = new HashSet<ThingDef>();
-
 	public static HashSet<ThingDef> generatedBundles = new HashSet<ThingDef>();
-
 	public static void Postfix(bool hotReload = false)
 	{
 		FIP.Progression.ProductionTree.UtilityRecipeUnlocks.Invalidate();
@@ -22,6 +20,7 @@ public static class DefGenerator_GenerateImpliedDefs_PreResolve_Patch
 			{
 				continue;
 			}
+
 			if (ModsConfig.IsActive("kentington.saveourship2"))
 			{
 				PlantProperties plant = item.plant;
@@ -30,12 +29,14 @@ public static class DefGenerator_GenerateImpliedDefs_PreResolve_Patch
 					continue;
 				}
 			}
+
 			sowableCrops.Add(item);
 			ThingDef thingDef = GenerateSeedBundleDefForCrop(item, hotReload);
 			if (thingDef == null)
 			{
 				continue;
 			}
+
 			generatedBundles.Add(thingDef);
 			DefGenerator.AddImpliedDef(thingDef, hotReload);
 			if (item.plant.harvestedThingDef != null)
@@ -45,6 +46,7 @@ public static class DefGenerator_GenerateImpliedDefs_PreResolve_Patch
 				{
 					DefGenerator.AddImpliedDef(recipeDef, hotReload);
 				}
+
 				RecipeDef recipeDef2 = GenerateRecipeDefForCrop(item, thingDef, doubleCost: true);
 				if (recipeDef2 != null)
 				{
@@ -62,6 +64,7 @@ public static class DefGenerator_GenerateImpliedDefs_PreResolve_Patch
 		{
 			recipeDef.defName += "DoubleCost";
 		}
+
 		recipeDef.label = "PA.RecipeLabelMakeSeedBundle".Translate(cropDef.label);
 		recipeDef.description = "PA.RecipeDescriptionCraftSeedBundleFrom".Translate(cropDef.label, doubleCost ? 20 : 10, cropDef.plant.harvestedThingDef.label);
 		recipeDef.jobString = "PA.RecipeJobStringPackingSeeds".Translate(cropDef.label);
@@ -73,7 +76,10 @@ public static class DefGenerator_GenerateImpliedDefs_PreResolve_Patch
 			{
 				filter = new ThingFilter
 				{
-					thingDefs = new List<ThingDef> { cropDef.plant.harvestedThingDef }
+					thingDefs = new List<ThingDef>
+					{
+						cropDef.plant.harvestedThingDef
+					}
 				},
 				count = 10f
 			}
@@ -82,14 +88,27 @@ public static class DefGenerator_GenerateImpliedDefs_PreResolve_Patch
 		{
 			new ThingDefCountClass(seedBundleDef, 1)
 		};
-		recipeDef.recipeUsers = (doubleCost ? new List<ThingDef> { PA_DefOf.SeedPackingCraftingSpot } : new List<ThingDef> { PA_DefOf.SeedPackingBench });
+		recipeDef.recipeUsers = (doubleCost ? new List<ThingDef>
+		{
+			PA_DefOf.SeedPackingCraftingSpot
+		}
+
+		: new List<ThingDef>
+		{
+			PA_DefOf.SeedPackingBench
+		}
+
+		);
 		recipeDef.ingredients = new List<IngredientCount>
 		{
 			new IngredientCount
 			{
 				filter = new ThingFilter
 				{
-					thingDefs = new List<ThingDef> { cropDef.plant.harvestedThingDef }
+					thingDefs = new List<ThingDef>
+					{
+						cropDef.plant.harvestedThingDef
+					}
 				},
 				count = (doubleCost ? 20 : 10)
 			}
@@ -111,12 +130,21 @@ public static class DefGenerator_GenerateImpliedDefs_PreResolve_Patch
 				graphicClass = typeof(Graphic_Single),
 				shaderType = ShaderTypeDefOf.Cutout
 			},
-			thingCategories = new List<ThingCategoryDef> { PA_DefOf.SeedBundles },
+			thingCategories = new List<ThingCategoryDef>
+			{
+				PA_DefOf.SeedBundles
+			},
 			stackLimit = 1,
 			tradeability = Tradeability.All,
-			tradeTags = new List<string> { "Seeds" },
+			tradeTags = new List<string>
+			{
+				"Seeds"
+			},
 			selectable = true,
-			thingSetMakerTags = new List<string> { "RewardStandardLowFreq" },
+			thingSetMakerTags = new List<string>
+			{
+				"RewardStandardLowFreq"
+			},
 			descriptionHyperlinks = new List<DefHyperlink>
 			{
 				new DefHyperlink(cropDef)
@@ -155,7 +183,7 @@ public static class DefGenerator_GenerateImpliedDefs_PreResolve_Patch
 			techLevel = TechLevel.Neolithic,
 			scatterableOnMapGen = false,
 			resourceReadoutPriority = ResourceCountPriority.Middle,
-			comps = 
+			comps =
 			{
 				(CompProperties)new CompProperties_UnlockCrop
 				{

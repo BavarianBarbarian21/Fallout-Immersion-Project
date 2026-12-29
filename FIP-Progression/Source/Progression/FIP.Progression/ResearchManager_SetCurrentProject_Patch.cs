@@ -9,17 +9,15 @@ namespace FIP.Progression;
 public static class ResearchManager_SetCurrentProject_Patch
 {
 	private const string ClassicalPackageId = "oskarpotocki.vfe.classical";
-
 	private static readonly bool tribalsActive = ModCompat.IsActive("OskarPotocki.VFE.Tribals");
-
 	private static readonly bool classicalActive = ModCompat.IsActive("oskarpotocki.vfe.classical");
-
 	public static bool Prepare()
 	{
 		if (!tribalsActive)
 		{
 			return classicalActive;
 		}
+
 		return true;
 	}
 

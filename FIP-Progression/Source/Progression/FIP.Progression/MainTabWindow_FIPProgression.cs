@@ -20,407 +20,210 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 	public class CachedProjInfo
 	{
 		public bool hasEmergence;
-
 		public TechLevel emergenceLevel;
-
 		public bool hasCustomIcon;
-
 		public Texture2D customTex;
-
 		public Texture2D markerTex;
-
 		public Def iconDef;
 	}
 
 	private struct QueueRow
 	{
 		public ResearchProjectDef def;
-
 		public string groupRoot;
-
 		public bool isHeader;
-
 		public bool isCurrent;
-
 		public int hiddenCount;
 	}
 
 	private static Texture2D TexBubble;
-
 	private static Texture2D TexGreenBubble;
-
 	private static Texture2D TexOrangeBubble;
-
 	private static Texture2D TexSquare;
-
 	private static Texture2D TexGreenSquare;
-
 	private static Texture2D TexOrangeSquare;
-
 	private static readonly Texture2D TexBarBg;
-
 	private static readonly Texture2D TexBarFill;
-
 	private static Texture2D TexCenter;
-
 	private static Texture2D TexSpacing;
-
 	private static Texture2D TexContracting;
-
 	private static Texture2D TexPhysics;
-
 	private static Texture2D TexVanilla;
-
 	private static Texture2D TexSettings;
-
 	private static Texture2D TexFullscreen;
-
 	private static Texture2D TexAutoOpen;
-
 	private static Texture2D TexAnchor;
-
 	private static Texture2D TexScale;
-
 	private static Texture2D TexPreviousResult;
-
 	private static Texture2D TexNextResult;
-
 	private static Texture2D texGradient;
-
 	public static Dictionary<TechLevel, Texture2D> TechLevelIcons;
-
 	private static Type gravtechType;
-
 	private static FieldInfo currentGravtechProjectField;
-
 	private const float ControlBtnSize = 24f;
-
 	private const float ControlBtnGap = 8f;
-
 	private const float ZoomThreshold = 0.1f;
-
 	private const float ZoomFalloffStart = 1f;
-
 	private const float HistoricalNodeScale = 0.75f;
-
 	private static Color ColorHistoricalBubble;
-
 	private static Color ColorHistoricalIcon;
-
 	private static Color ColorHistoricalLabel;
-
 	private const float HubPairRepulsion = 25f;
-
 	private const float HubCenterWeight = 1.1f;
-
 	private const float BaseCollisionBuffer = 34f;
-
 	public static List<TechLevel> AllTechLevels;
-
 	private float RightPanelWidth = 300f;
-
 	private float NodeSizeExpanded = 104f;
-
 	public static bool SuppressUnlockedWithGroups;
-
 	private float NodeSizeMinimized = 56f;
-
 	private float NodeSizeDot = 30f;
-
 	private static Color ColorBoxBackground;
-
 	private static Color ColorGraphBackground;
-
 	private static Color ColorAnomalyBackground;
-
 	private static Color ColorVGEBackground;
-
 	private static Color ColorEdgeFinished;
-
 	private static Color ColorEdgeUnfinished;
-
 	private static Color ColorNodeDot;
-
 	private static Color ColorNodeMinimized;
-
 	private static Color ColorNodeCollapsedOpened;
-
 	private static Color ColorBubbleProgress;
-
 	private static Color ColorTechLevelTab;
-
 	private static Color ColorTechLevelTabSelected;
-
 	private static Color ColorLeftBarBackground;
-
 	private static Color ColorNodeStateSummary;
-
 	private const int NodeStateSummaryFontSize = 7;
-
 	private static GUIStyle nodeStateSummaryStyle;
-
 	private const float NodeStateCountInterval = 0.5f;
-
 	private int nodesReadyToPop;
-
 	private int nodesSnoozed;
-
 	private int nodesLocked;
-
 	private float lastNodeStateCountTime = -99f;
-
 	private float ThicknessFinished = 3f;
-
 	private float ThicknessUnfinished = 2f;
-
 	private const float MinEdgeThickness = 0.34f;
-
 	private float IconPadding = 12f;
-
 	private const float QueueEntrySize = 36f;
-
 	private const float QueuePad = 5f;
-
 	private Rect queueStripRect;
-
 	private Rect queueHoverRect;
-
 	private bool queueExpanded;
-
 	private Rect queueCompactRect;
-
 	private const float QueueExtensionWidth = 230f;
-
 	private const float QueueGroupIndent = 14f;
-
 	private static Color ColorQueueGroupTie;
-
 	private static Color ColorQueueGroupHeader;
-
 	private static Color ColorQueueCurrentRow;
-
 	private ResearchProjectDef lastAutoPoppedProj;
-
 	private int queueDragIndex = -1;
-
 	private bool queueDragMoved;
-
 	private float queueDragStartY;
-
 	private float queueDragGrabOffset;
-
 	private float physicsTemperature;
-
 	private int fastForwardTicks;
-
 	private const int LayoutMaxTicks = 5000;
-
 	private const int FastForwardTicksPerFrame = 400;
-
 	private const int FastForwardTotalTicks = 8000;
-
 	private const float FastForwardTempDecay = 0.9992f;
-
 	private const int FastForwardMinTicks = 300;
-
 	private const int FastForwardQuietTicksNeeded = 120;
-
 	private int fastForwardQuietTicks;
-
 	private const float LayoutFrameBudgetMs = 5f;
-
 	private const float FastForwardFrameBudgetMs = 24f;
-
 	private int layoutTicksRemaining;
-
 	private int layoutTicksDone;
-
 	private int layoutActiveCount;
-
 	private bool pendingCameraFit;
-
 	private static bool pendingFastForward;
-
 	private const float HintFadeIn = 0.8f;
-
 	private const float HintHold = 4f;
-
 	private const float HintFadeOut = 1.1f;
-
 	private const float HintGap = 0.5f;
-
 	private const float HintSegment = 6.4f;
-
 	private static readonly List<string> hintQueue;
-
 	private static float hintStartTime;
-
 	private static float tutorialEndTime;
-
 	private bool[] adjacencyMatrixFlat;
-
 	private static bool[] isHiddenCache;
-
 	private static bool[] isCollapsedCache;
-
 	private static float[] hubFactorCache;
-
 	private static float[] weightCache;
-
 	private static float[] radiusCache;
-
 	private static float[] pX;
-
 	private static float[] pY;
-
 	private static float[] centerForceBaseCache;
-
 	private static int[] parentCountCache;
-
 	private static float[] invMassCache;
-
 	private bool isPanning;
-
 	private static Vector2 cameraOffset;
-
 	private float zoom = 1f;
-
 	private int lastStateCheckHash = -1;
-
 	private ResearchTabDef lastCurTab;
-
 	private static TechLevel currentEra;
-
 	private List<ResearchNode> nodes = new List<ResearchNode>();
-
 	private List<ResearchEdge> edges = new List<ResearchEdge>();
-
 	private ResearchNode selectedNode;
-
 	private bool selectionLocked;
-
 	private Vector2 dragOffset;
-
 	private Vector2 dragStartMousePos;
-
 	private bool wasDraggingNode;
-
 	private bool hasSignificantDrag;
-
 	private Rect graphRect;
-
 	private float prevPanelWidth;
-
 	private Vector2 lastMousePos;
-
 	private static Color currentBgColor;
-
 	private static Dictionary<string, Vector2> cachedCameraOffsets;
-
 	private float autoOpenTimer;
-
 	private List<ResearchNode> currentSearchResults = new List<ResearchNode>();
-
 	private int currentSearchIndex;
-
 	private Vector2 searchResultsScroll = Vector2.zero;
-
 	private Rect searchResultsRect;
-
 	private const float SearchResultRowHeight = 26f;
-
 	private const int SearchResultsMaxVisible = 10;
-
 	private const float SearchResultsWidth = 250f;
-
 	private static Color ColorSearchResultsBg;
-
 	private static Color ColorSearchResultSelected;
-
 	private static Color ColorSearchResultHover;
-
 	private static Color ColorSearchResultCost;
-
 	public static bool sessionInitialized;
-
 	private static Dictionary<ResearchProjectDef, List<Def>> cachedUnlockedDefs;
-
 	private static Dictionary<ResearchProjectDef, CachedProjInfo> projInfoCache;
-
 	private static Dictionary<string, Texture2D> cachedCustomTextures;
-
 	private Dictionary<TechLevel, (List<ResearchProjectDef> all, int finished)> topBarDataCache = new Dictionary<TechLevel, (List<ResearchProjectDef>, int)>();
-
 	private int topBarCacheStateHash = -1;
-
 	private List<ResearchProjectDef> activeProjectsCache;
-
 	private bool activeProjectsCacheDirty = true;
-
 	private bool lastGodMode;
-
 	private Dictionary<string, NodeState> godModeStateSnapshot;
-
 	private Dictionary<ResearchProjectDef, float> descHeightCache = new Dictionary<ResearchProjectDef, float>();
-
 	private List<TechLevel> cachedErasWithProjects;
-
 	private ResearchTabDef lastErasTab;
-
 	private string lastFilterText = "";
-
 	private float lastSearchTypingTime;
-
 	private bool searchPending;
-
 	private float velocitySum;
-
 	private const int ParallelNodeThreshold = 250;
-
 	private const int MaxRepulsionPartitions = 16;
-
 	private const int RepulsionRowChunk = 8;
-
 	private int repRowCursor;
-
 	private float[] repAccXFlat;
-
 	private float[] repAccYFlat;
-
 	private float[] repSumX;
-
 	private float[] repSumY;
-
 	private int repAccStride;
-
 	private int tickPartitions;
-
 	private const int JitterNoiseCount = 1024;
-
 	private static float[] jitterNoise;
-
 	private int tickNodeCount;
-
 	private float tickBaseRep;
-
 	private float tickContForce;
-
 	private float tickCenterForceMul;
-
 	private float tickGraphRadiusBound;
-
 	private float tickGraphRadiusBoundSq;
-
 	private float tickHubBufferSpan;
-
 	private float tickDt;
-
 	private bool tickIgnoreSettings;
-
 	private HashSet<(ResearchNode, ResearchNode)> phantomEdgeSet = new HashSet<(ResearchNode, ResearchNode)>();
-
 	private readonly List<QueueRow> queueRows = new List<QueueRow>();
-
 	private float TopBarHeight
 	{
 		get
@@ -429,6 +232,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				return 0f;
 			}
+
 			return 45f;
 		}
 	}
@@ -441,6 +245,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				return 40f;
 			}
+
 			return 80f;
 		}
 	}
@@ -453,6 +258,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				return DebugSettings.godMode;
 			}
+
 			return false;
 		}
 	}
@@ -465,6 +271,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				return new Rect(searchResultsRect.x + graphRect.x, searchResultsRect.y + graphRect.y, searchResultsRect.width, searchResultsRect.height);
 			}
+
 			return default(Rect);
 		}
 	}
@@ -475,6 +282,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return State.fullscreen;
 		}
+
 		set
 		{
 			State.fullscreen = value;
@@ -487,6 +295,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return FIPProgressionMod.settings.autoOpenEnabled;
 		}
+
 		set
 		{
 			FIPProgressionMod.settings.autoOpenEnabled = value;
@@ -509,6 +318,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				return new Vector2(UI.screenWidth, UI.screenHeight);
 			}
+
 			Vector2 requestedTabSize = RequestedTabSize;
 			requestedTabSize.x = UI.screenWidth;
 			requestedTabSize.y *= 1.3f;
@@ -516,6 +326,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				requestedTabSize.y = UI.screenHeight - 35;
 			}
+
 			return requestedTabSize;
 		}
 	}
@@ -582,7 +393,8 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		ColorHistoricalBubble = new Color(0.42f, 0.44f, 0.5f, 0.7f);
 		ColorHistoricalIcon = new Color(0.5f, 0.52f, 0.58f, 0.85f);
 		ColorHistoricalLabel = new Color(0.62f, 0.64f, 0.7f, 0.85f);
-		AllTechLevels = (from TechLevel tl in Enum.GetValues(typeof(TechLevel))
+		AllTechLevels = (
+			from TechLevel tl in Enum.GetValues(typeof(TechLevel))
 			where tl != TechLevel.Undefined
 			select tl).ToList();
 		ColorBoxBackground = new ColorInt(38, 36, 36).ToColor;
@@ -628,11 +440,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		projInfoCache = new Dictionary<ResearchProjectDef, CachedProjInfo>();
 		cachedCustomTextures = new Dictionary<string, Texture2D>();
 		texGradient = new Texture2D(1, 2);
-		texGradient.SetPixels(new Color[2]
-		{
-			Color.black,
-			Color.white
-		});
+		texGradient.SetPixels(new Color[2] { Color.black, Color.white });
 		texGradient.Apply();
 		if (ModsConfig.IsActive("vanillaexpanded.gravship"))
 		{
@@ -656,8 +464,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				return Find.Storyteller.difficulty.AnomalyPlaystyleDef.enableAnomalyContent;
 			}
+
 			return false;
 		}
+
 		return true;
 	}
 
@@ -690,10 +500,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					return GetCacheKey(node.def);
 				}
+
 				return $"phantom_{(int)node.phantomEra}_{(int)currentEra}";
 			}
+
 			return $"hist_{node.def.defName}_{(int)currentEra}";
 		}
+
 		return $"group_{node.groupNodeDef.defName}_{(int)currentEra}";
 	}
 
@@ -715,8 +528,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				Log.ErrorOnce("[FIP.Progression] Failed to get unlocked defs for " + proj.defName + ". This project is likely broken by a mod conflict: " + ex, proj.defName.GetHashCode());
 				value = new List<Def>();
 			}
+
 			cachedUnlockedDefs[proj] = value;
 		}
+
 		return value;
 	}
 
@@ -726,6 +541,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return State.openedNodes?.Contains(node.def.defName) ?? false;
 		}
+
 		return false;
 	}
 
@@ -735,6 +551,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return IsCollapsedOpenedNode(node);
 		}
+
 		return false;
 	}
 
@@ -744,6 +561,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return IsCollapsedOpenedNode(node);
 		}
+
 		return false;
 	}
 
@@ -753,6 +571,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return State.openedNodes?.Contains(node.def.defName) ?? false;
 		}
+
 		return false;
 	}
 
@@ -763,6 +582,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			value = ContentFinder<Texture2D>.Get(texPath);
 			cachedCustomTextures[texPath] = value;
 		}
+
 		return value;
 	}
 
@@ -773,10 +593,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return taggedString + "\n" + "FIPProgression_Foundation".Translate();
 		}
+
 		if (node.isEmergence)
 		{
 			return taggedString + "\n" + "FIPProgression_Emergence".Translate();
 		}
+
 		return taggedString;
 	}
 
@@ -793,24 +615,29 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					value.hasCustomIcon = true;
 					value.customTex = GetCachedCustomTexture(modExtension.texPath);
 				}
+
 				if (!modExtension.markerTexPath.NullOrEmpty())
 				{
 					value.markerTex = GetCachedCustomTexture(modExtension.markerTexPath);
 				}
 			}
+
 			EmergenceExtension modExtension2 = def.GetModExtension<EmergenceExtension>();
 			if (modExtension2 != null)
 			{
 				value.hasEmergence = true;
 				value.emergenceLevel = modExtension2.targetLevel;
 			}
+
 			List<Def> list = GetCachedUnlockedDefs(def);
 			if (list.Count > 0)
 			{
 				value.iconDef = list[0];
 			}
+
 			projInfoCache[def] = value;
 		}
+
 		return value;
 	}
 
@@ -821,12 +648,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			topBarDataCache.Clear();
 			topBarCacheStateHash = lastStateCheckHash;
 		}
+
 		if (!topBarDataCache.TryGetValue(techLevel, out (List<ResearchProjectDef>, int) value))
 		{
 			List<ResearchProjectDef> list = DefDatabase<ResearchProjectDef>.AllDefs.Where((ResearchProjectDef x) => (techLevel == TechLevel.Undefined || x.techLevel == techLevel || (x.techLevel == TechLevel.Undefined && techLevel == Faction.OfPlayer.def.techLevel)) && x.tab == base.CurTab && !x.HasModExtension<EmergenceExtension>()).ToList();
 			value = (list, list.Count((ResearchProjectDef x) => x.IsFinished));
 			topBarDataCache[techLevel] = value;
 		}
+
 		return value;
 	}
 
@@ -836,6 +665,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return activeProjectsCache;
 		}
+
 		activeProjectsCache = GetActiveProjectsForTab(tab);
 		activeProjectsCacheDirty = false;
 		return activeProjectsCache;
@@ -869,6 +699,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			list.Add(Find.ResearchManager.currentProj);
 		}
+
 		return list;
 	}
 
@@ -882,6 +713,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				State.snoozedNodes = new HashSet<string>();
 			}
+
 			State.snoozedNodes.Add(node.def.defName);
 			node.RefreshRecollapsed();
 			node.velocity = Vector2.zero;
@@ -898,6 +730,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			base.CurTab = DefsOf.Main;
 		}
+
 		lastCurTab = base.CurTab;
 		if (!sessionInitialized)
 		{
@@ -926,6 +759,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			fastForwardTicks = 0;
 			zoom = 1f;
 		}
+
 		InitPhysics(instant: true);
 		if (pendingFastForward)
 		{
@@ -957,6 +791,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			InitPhysics();
 		}
+
 		physicsTemperature = Mathf.Max(physicsTemperature, 200f);
 		fastForwardTicks = 8000;
 		fastForwardQuietTicks = 0;
@@ -997,6 +832,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		nodes.Clear();
 		edges.Clear();
 		foreach (ResearchProjectDef item6 in DefDatabase<ResearchProjectDef>.AllDefsListForReading)
@@ -1005,12 +841,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			string key = $"{item6.defName}_{currentEra}";
 			if (!GodModeReveal && FIPProgressionMod.settings.restrictViewingFutureProjects && !item6.IsFinished && !item6.PrerequisitesCompleted)
 			{
 				State.nodePositions.Remove(key);
 				continue;
 			}
+
 			ResearchNode researchNode = new ResearchNode
 			{
 				def = item6
@@ -1023,18 +861,24 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				State.nodePositions.TryGetValue(key, out researchNode.anchorPosition);
 				State.anchorPositions[item6.defName] = researchNode.anchorPosition;
 			}
+
 			researchNode.customScale = (State.nodeScales.TryGetValue(item6.defName, out var value) ? value : 1f);
 			researchNode.state = GetNodeState(item6);
-			researchNode.cachedSearchTerms = new List<string> { (item6.label ?? item6.defName ?? "").ToLowerInvariant() };
+			researchNode.cachedSearchTerms = new List<string>
+			{
+				(item6.label ?? item6.defName ?? "").ToLowerInvariant()
+			};
 			List<Def> list = GetCachedUnlockedDefs(item6);
 			for (int i = 0; i < list.Count; i++)
 			{
 				researchNode.cachedSearchTerms.Add((list[i].label ?? list[i].defName ?? "").ToLowerInvariant());
 			}
+
 			if (researchNode.state == NodeState.Hidden)
 			{
 				State.nodePositions.Remove(key);
 			}
+
 			researchNode.isFinishedCache = item6.IsFinished;
 			researchNode.canStartNowCache = item6.CanStartNow;
 			researchNode.isLockedCache = !researchNode.canStartNowCache && !researchNode.isFinishedCache;
@@ -1058,6 +902,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						}
 					}
 				}
+
 				if (num3 > 0)
 				{
 					vector /= (float)num3;
@@ -1066,26 +911,31 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					vector = new Vector2((float)(int)(item6.techLevel - currentEra) * num, 0f);
 				}
+
 				researchNode.pos = vector + new Vector2(Rand.Range(0f - num2, num2), Rand.Range(0f - num2, num2));
 				State.nodePositions[GetCacheKey(item6)] = researchNode.pos;
 			}
+
 			researchNode.drawPos = researchNode.pos;
 			nodes.Add(researchNode);
 			researchNode.nodeIndex = nodes.Count - 1;
 			researchNode.cachedKey = (researchNode.isPhantom ? $"phantom_{(int)researchNode.phantomEra}_{(int)currentEra}" : $"{item6.defName}_{currentEra}");
 		}
+
 		foreach (ResearchNode node2 in nodes)
 		{
 			node2.edgeCount = 0;
 			node2.childCount = 0;
 			node2.nodeEdges.Clear();
 		}
+
 		foreach (ResearchNode node3 in nodes)
 		{
 			if (node3.isPhantom || node3.def.prerequisites == null)
 			{
 				continue;
 			}
+
 			foreach (ResearchProjectDef prereq in node3.def.prerequisites)
 			{
 				ResearchNode researchNode2 = nodes.FirstOrDefault((ResearchNode n) => !n.isPhantom && n.def == prereq);
@@ -1107,6 +957,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		int count = nodes.Count;
 		HashSet<GroupNodeDef> hashSet = new HashSet<GroupNodeDef>();
 		for (int num4 = 0; num4 < count; num4++)
@@ -1116,6 +967,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			GroupParentExtension modExtension = researchNode3.def.GetModExtension<GroupParentExtension>();
 			if (modExtension?.groupNode != null)
 			{
@@ -1126,6 +978,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		Queue<GroupNodeDef> queue = new Queue<GroupNodeDef>(hashSet);
 		while (queue.Count > 0)
 		{
@@ -1134,6 +987,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			foreach (GroupNodeDef groupPrerequisite in groupNodeDef.groupPrerequisites)
 			{
 				if ((groupPrerequisite.tab == null || groupPrerequisite.tab == base.CurTab) && hashSet.Add(groupPrerequisite))
@@ -1142,6 +996,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		Dictionary<GroupNodeDef, ResearchNode> dictionary = new Dictionary<GroupNodeDef, ResearchNode>();
 		foreach (GroupNodeDef item7 in hashSet)
 		{
@@ -1158,6 +1013,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			nodes.Add(researchNode4);
 			researchNode4.nodeIndex = nodes.Count - 1;
 		}
+
 		for (int num5 = 0; num5 < count; num5++)
 		{
 			ResearchNode researchNode5 = nodes[num5];
@@ -1165,6 +1021,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			GroupParentExtension modExtension2 = researchNode5.def.GetModExtension<GroupParentExtension>();
 			if (modExtension2?.groupNode != null)
 			{
@@ -1188,6 +1045,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		foreach (ResearchNode value12 in dictionary.Values)
 		{
 			if (value12.groupNodeDef.prerequisites != null)
@@ -1214,10 +1072,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					}
 				}
 			}
+
 			if (value12.groupNodeDef.groupPrerequisites == null)
 			{
 				continue;
 			}
+
 			foreach (GroupNodeDef groupPrerequisite2 in value12.groupNodeDef.groupPrerequisites)
 			{
 				if (dictionary.TryGetValue(groupPrerequisite2, out var value6))
@@ -1239,6 +1099,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		foreach (ResearchNode item8 in nodes.Where((ResearchNode n) => n.isGroupNode))
 		{
 			if (!HasVisibleResearch(item8, new HashSet<ResearchNode>()))
@@ -1246,6 +1107,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				item8.state = NodeState.Hidden;
 			}
 		}
+
 		if (base.CurTab == DefsOf.Main && currentEra != TechLevel.Undefined)
 		{
 			phantomEdgeSet.Clear();
@@ -1261,6 +1123,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					continue;
 				}
+
 				List<ResearchProjectDef> list2 = null;
 				if (researchNode7.isGroupNode && researchNode7.groupNodeDef.prerequisites != null)
 				{
@@ -1270,16 +1133,19 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					list2 = researchNode7.def.prerequisites;
 				}
+
 				if (list2 == null)
 				{
 					continue;
 				}
+
 				foreach (ResearchProjectDef item9 in list2)
 				{
 					if (item9.techLevel == currentEra || item9.techLevel == TechLevel.Undefined)
 					{
 						continue;
 					}
+
 					TechLevel techLevel = item9.techLevel;
 					if (!dictionary2.TryGetValue(techLevel, out var value7))
 					{
@@ -1300,11 +1166,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						{
 							value7.pos = new Vector2((float)(int)(techLevel - currentEra) * num, 0f);
 						}
+
 						value7.drawPos = value7.pos;
 						dictionary2[techLevel] = value7;
 						nodes.Add(value7);
 						value7.nodeIndex = nodes.Count - 1;
 					}
+
 					ResearchNode researchNode8 = value7;
 					if (showHistoricalPrerequisites)
 					{
@@ -1325,7 +1193,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 							value9.canStartNowCache = false;
 							value9.isLockedCache = false;
 							value9.matchesSearchCache = true;
-							value9.cachedSearchTerms = new List<string> { item9.label.ToLower() };
+							value9.cachedSearchTerms = new List<string>
+							{
+								item9.label.ToLower()
+							};
 							dictionary4.TryGetValue(techLevel, out var value10);
 							dictionary4[techLevel] = value10 + 1;
 							if (State.nodePositions.TryGetValue(value9.cachedKey, out var value11))
@@ -1338,33 +1209,40 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 								float num7 = 110f + 30f * Mathf.Sqrt(value10);
 								value9.pos = value7.pos + new Vector2(Mathf.Cos(f) * num7, Mathf.Sin(f) * num7);
 							}
+
 							value9.drawPos = value9.pos;
 							dictionary3[item9] = value9;
 							nodes.Add(value9);
 							value9.nodeIndex = nodes.Count - 1;
 							LinkPhantomEdge(value7, value9);
 						}
+
 						researchNode8 = value9;
 					}
+
 					LinkPhantomEdge(researchNode8, researchNode7);
 				}
 			}
 		}
+
 		for (int num8 = 0; num8 < nodes.Count; num8++)
 		{
 			nodes[num8].nodeIndex = num8;
 		}
+
 		adjacencyMatrixFlat = new bool[nodes.Count * nodes.Count];
 		foreach (ResearchEdge edge in edges)
 		{
 			adjacencyMatrixFlat[edge.from.nodeIndex * nodes.Count + edge.to.nodeIndex] = true;
 			adjacencyMatrixFlat[edge.to.nodeIndex * nodes.Count + edge.from.nodeIndex] = true;
 		}
+
 		foreach (ResearchNode node4 in nodes)
 		{
 			node4.cachedMass = 1f + Mathf.Pow(node4.edgeCount, 1.2f) * 0.5f;
 			node4.cachedPhase = StableAngle(node4.cachedKey);
 		}
+
 		RefreshExpandedChildCounts();
 		AssignChildSlots();
 		string item5 = string.Format("{0}_{1}_{2}_v8", base.CurTab?.defName, (int)currentEra, ResearchNode.DynamicScalingMode ? "dynamic" : "classic");
@@ -1374,25 +1252,31 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			SeedHierarchicalPositions();
 			State.seededLayoutKeys.Add(item5);
 		}
+
 		ResearchNode researchNode9 = nodes.FirstOrDefault((ResearchNode n) => n.isPhantom && !n.isHistorical);
 		if (researchNode9 == null)
 		{
-			researchNode9 = (from n in nodes
+			researchNode9 = (
+				from n in nodes
 				where !n.isPhantom && !n.isGroupNode && n.def.IsFinished
 				orderby n.def.prerequisites?.Count ?? 0
 				select n).FirstOrDefault();
 		}
+
 		if (researchNode9 == null)
 		{
-			researchNode9 = (from n in nodes
+			researchNode9 = (
+				from n in nodes
 				where !n.isPhantom && !n.isGroupNode
 				orderby n.def.prerequisites?.Count ?? 0
 				select n).FirstOrDefault();
 		}
+
 		if (previouslySelectedDef != null)
 		{
 			selectedNode = nodes.FirstOrDefault((ResearchNode n) => !n.isPhantom && n.def == previouslySelectedDef);
 		}
+
 		if (selectedNode == null && selectedProject != null)
 		{
 			selectedNode = nodes.FirstOrDefault((ResearchNode n) => !n.isPhantom && n.def == selectedProject);
@@ -1401,6 +1285,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			selectedNode = nodes.FirstOrDefault((ResearchNode n) => !n.isPhantom && n.def == Find.ResearchManager.currentProj);
 		}
+
 		if (instant)
 		{
 			if (!flag)
@@ -1408,11 +1293,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				InitPhysicsLayout();
 				pendingCameraFit = true;
 			}
+
 			if (layoutTicksRemaining <= 0)
 			{
 				FitInitialCamera();
 			}
 		}
+
 		UpdateCustomSearch();
 	}
 
@@ -1481,17 +1368,21 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					num++;
 				}
 			}
+
 			parentCounts[item] = num;
 		}
+
 		List<ResearchNode> list2 = (ResearchNode.DynamicScalingMode ? list.Where((ResearchNode n) => parentCounts[n] == 0).ToList() : list.Where((ResearchNode n) => n.isFoundation).ToList());
 		if (list2.Count == 0)
 		{
 			list2 = list.Where((ResearchNode n) => parentCounts[n] == 0).ToList();
 		}
+
 		if (list2.Count == 0)
 		{
 			return;
 		}
+
 		SeedRootPositions(list2);
 		HashSet<ResearchNode> hashSet2 = new HashSet<ResearchNode>(list2);
 		HashSet<ResearchNode> hashSet3 = new HashSet<ResearchNode>();
@@ -1507,6 +1398,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				dictionary[item2] = parentCounts[item2];
 			}
 		}
+
 		Queue<ResearchNode> queue = new Queue<ResearchNode>(list2);
 		while (queue.Count > 0)
 		{
@@ -1517,16 +1409,19 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					continue;
 				}
+
 				ResearchNode to = nodeEdge2.to;
 				if (!hashSet.Contains(to) || hashSet3.Contains(to))
 				{
 					continue;
 				}
+
 				dictionary[to]--;
 				if (dictionary[to] > 0)
 				{
 					continue;
 				}
+
 				Vector2 zero = Vector2.zero;
 				int num2 = 0;
 				foreach (ResearchEdge nodeEdge3 in to.nodeEdges)
@@ -1537,16 +1432,19 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						num2++;
 					}
 				}
+
 				if (num2 > 0)
 				{
 					zero /= (float)num2;
 				}
+
 				Vector2 flowerDirection = GetFlowerDirection(nodeEdge2, zero);
 				to.pos = zero + flowerDirection * 260f + new Vector2(Rand.Range(-20f, 20f), Rand.Range(-20f, 20f));
 				hashSet3.Add(to);
 				queue.Enqueue(to);
 			}
 		}
+
 		foreach (ResearchNode item3 in hashSet)
 		{
 			if (!hashSet3.Contains(item3))
@@ -1554,6 +1452,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				item3.pos = new Vector2(Rand.Range(-200f, 200f), Rand.Range(-200f, 200f));
 			}
 		}
+
 		foreach (ResearchNode node in nodes)
 		{
 			if (!node.isPhantom || node.isHistorical)
@@ -1567,7 +1466,8 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 	{
 		foreach (ResearchNode parent in nodes)
 		{
-			List<ResearchEdge> list = (from e in parent.nodeEdges
+			List<ResearchEdge> list = (
+				from e in parent.nodeEdges
 				where e.@from == parent && e.to.state != NodeState.Hidden
 				orderby e.to.cachedKey
 				select e).ToList();
@@ -1587,6 +1487,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return parentPos.normalized;
 		}
+
 		float f = edge.from.cachedPhase + MathF.PI * 2f * (float)edge.childSlot / (float)num;
 		return new Vector2(Mathf.Cos(f), Mathf.Sin(f));
 	}
@@ -1602,6 +1503,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				num *= 16777619;
 			}
 		}
+
 		return (float)num / 4.2949673E+09f * MathF.PI * 2f;
 	}
 
@@ -1613,70 +1515,86 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				return NodeState.Hidden;
 			}
+
 			if (FIPProgressionMod.settings.restrictViewingFutureTechLevels && (int)def.techLevel > (int)Faction.OfPlayer.def.techLevel)
 			{
 				return NodeState.Hidden;
 			}
+
 			if (!def.IsFinished && !def.PrerequisitesCompleted)
 			{
 				return NodeState.Hidden;
 			}
+
 			if (def.HasModExtension<EmergenceExtension>())
 			{
 				if (!FIPProgressionMod.settings.enableEmergence)
 				{
 					return NodeState.Hidden;
 				}
+
 				if (FIPProgressionMod.settings.hideFinishedEmergenceNodes && def.IsFinished)
 				{
 					return NodeState.Hidden;
 				}
+
 				if ((int)def.techLevel < (int)State.startingScenarioTechLevel)
 				{
 					return NodeState.Hidden;
 				}
+
 				if ((int)def.GetModExtension<EmergenceExtension>().targetLevel <= (int)State.startingScenarioTechLevel)
 				{
 					return NodeState.Hidden;
 				}
+
 				if (def.techLevel != currentEra && currentEra != TechLevel.Undefined)
 				{
 					return NodeState.Hidden;
 				}
+
 				if (FIPProgressionMod.settings.advancementTiedTo == AdvancementType.EraCompletion && GetAdvancementProgressRaw(def.techLevel, DefsOf.Main, out var _, out var _) < 1f)
 				{
 					return NodeState.Hidden;
 				}
 			}
 		}
+
 		if (State.nodeStates.TryGetValue(def.defName, out var value))
 		{
 			return value;
 		}
+
 		if (def.IsFinished)
 		{
 			if (FIPProgressionMod.settings.neverCollapseFoundations && def.IsFoundation())
 			{
 				return NodeState.Expanded;
 			}
+
 			if (!FIPProgressionMod.settings.startCollapsed)
 			{
 				return NodeState.Expanded;
 			}
+
 			return NodeState.Minimized;
 		}
+
 		if (def.prerequisites.NullOrEmpty() && def.hiddenPrerequisites.NullOrEmpty() && !def.IsFinished)
 		{
 			if (FIPProgressionMod.settings.neverCollapseFoundations && def.IsFoundation())
 			{
 				return NodeState.Expanded;
 			}
+
 			return NodeState.Minimized;
 		}
+
 		if (def.PrerequisitesCompleted)
 		{
 			return NodeState.Dot;
 		}
+
 		return NodeState.Minimized;
 	}
 
@@ -1701,15 +1619,18 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				layoutTicksRemaining = 0;
 				break;
 			}
+
 			if (stopwatch.Elapsed.TotalMilliseconds >= 5.0)
 			{
 				break;
 			}
 		}
+
 		if (layoutTicksRemaining > 0)
 		{
 			return;
 		}
+
 		physicsTemperature = 0f;
 		foreach (ResearchNode node in nodes)
 		{
@@ -1720,6 +1641,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				State.nodePositions[node.cachedKey] = node.pos;
 			}
 		}
+
 		if (pendingCameraFit)
 		{
 			pendingCameraFit = false;
@@ -1744,11 +1666,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				searchPending = true;
 			}
 		}
+
 		if (searchPending && Time.realtimeSinceStartup - lastSearchTypingTime >= 0.8f)
 		{
 			searchPending = false;
 			UpdateCustomSearch();
 		}
+
 		if (autoOpenEnabled)
 		{
 			autoOpenTimer -= Time.deltaTime;
@@ -1767,18 +1691,21 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		if (lastCurTab != base.CurTab)
 		{
 			lastCurTab = base.CurTab;
 			zoom = 1f;
 			InitPhysics(instant: true);
 		}
+
 		bool godModeReveal = GodModeReveal;
 		if (godModeReveal != lastGodMode)
 		{
 			lastGodMode = godModeReveal;
 			OnGodModeChanged(godModeReveal);
 		}
+
 		if (selectedProject != null && (selectedNode == null || selectedNode.isGroupNode || selectedNode.isPhantom || selectedNode.def != selectedProject))
 		{
 			selectedNode = nodes.FirstOrDefault((ResearchNode n) => !n.isPhantom && !n.isGroupNode && n.def == selectedProject);
@@ -1787,6 +1714,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			selectedProject = selectedNode.def;
 		}
+
 		int num = 0;
 		List<ResearchProjectDef> allDefsListForReading = DefDatabase<ResearchProjectDef>.AllDefsListForReading;
 		for (int num2 = 0; num2 < allDefsListForReading.Count; num2++)
@@ -1795,11 +1723,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				num++;
 			}
+
 			if (allDefsListForReading[num2].PrerequisitesCompleted)
 			{
 				num++;
 			}
 		}
+
 		if (lastStateCheckHash != num)
 		{
 			if (lastStateCheckHash != -1)
@@ -1807,6 +1737,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				InitPhysics();
 				physicsTemperature = Mathf.Max(physicsTemperature, 100f);
 			}
+
 			lastStateCheckHash = num;
 			foreach (ResearchNode node in nodes)
 			{
@@ -1818,11 +1749,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		currentBgColor = Color.Lerp(currentBgColor, (base.CurTab == DefsOf.Anomaly) ? ColorAnomalyBackground : ((base.CurTab == DefsOf.VGE_Gravtech) ? ColorVGEBackground : ColorGraphBackground), Time.deltaTime * 5f);
 		if (wasDraggingNode && hasSignificantDrag)
 		{
 			physicsTemperature = Mathf.Max(physicsTemperature, 100f);
 		}
+
 		if (layoutTicksRemaining > 0)
 		{
 			AdvanceLayoutSettle();
@@ -1831,9 +1764,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					node2.drawPos = node2.pos;
 				}
+
 				return;
 			}
 		}
+
 		bool flag = fastForwardTicks > 0;
 		int num3 = ((!flag) ? 1 : Mathf.Min(400, fastForwardTicks));
 		RefreshExpandedChildCounts();
@@ -1842,6 +1777,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			nodes[num4].UpdateSmoothedScale(dt);
 		}
+
 		Stopwatch stopwatch = (flag ? Stopwatch.StartNew() : null);
 		for (int num5 = 0; num5 < num3; num5++)
 		{
@@ -1858,6 +1794,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					fastForwardQuietTicks = 0;
 				}
+
 				bool num7 = physicsTemperature < 0.02f;
 				bool flag2 = num6 > 300 && fastForwardQuietTicks >= 120;
 				if (num7 || flag2)
@@ -1865,12 +1802,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					fastForwardTicks = 0;
 					break;
 				}
+
 				if (stopwatch.Elapsed.TotalMilliseconds >= 24.0)
 				{
 					break;
 				}
 			}
 		}
+
 		foreach (ResearchNode node3 in nodes)
 		{
 			if (node3.isDragging)
@@ -1883,10 +1822,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				node3.drawPos = Vector2.SmoothDamp(node3.drawPos, node3.pos, ref node3.dampVelocity, 0.05f);
 			}
 		}
+
 		if (!(physicsTemperature <= 0.5f))
 		{
 			return;
 		}
+
 		foreach (ResearchNode node4 in nodes)
 		{
 			node4.drawPos = node4.pos;
@@ -1919,11 +1860,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				flag2 = DefsOf.VGE_Gravtech != null && DefsOf.BasicGravtech.IsFinished;
 			}
+
 			bool flag3 = true;
 			if (base.CurTab == DefsOf.Main && currentEra != TechLevel.Undefined && FIPProgressionMod.settings.restrictResearchToTechLevel && (int)currentEra > (int)Faction.OfPlayer.def.techLevel)
 			{
 				flag3 = false;
 			}
+
 			if (!flag2 || !flag3)
 			{
 				base.CurTab = DefsOf.Main;
@@ -1935,6 +1878,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				zoom = 1f;
 				flag = true;
 			}
+
 			if (godModeStateSnapshot != null)
 			{
 				foreach (ResearchProjectDef item2 in DefDatabase<ResearchProjectDef>.AllDefsListForReading)
@@ -1949,12 +1893,15 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						{
 							State.nodeStates.Remove(item2.defName);
 						}
+
 						flag = true;
 					}
 				}
+
 				godModeStateSnapshot = null;
 			}
 		}
+
 		if (flag)
 		{
 			FastForwardPhysics();
@@ -1967,6 +1914,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			nodes[i].expandedChildCount = 0;
 		}
+
 		for (int j = 0; j < edges.Count; j++)
 		{
 			ResearchEdge researchEdge = edges[j];
@@ -1975,6 +1923,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				researchEdge.from.expandedChildCount++;
 			}
 		}
+
 		bool dynamicScalingMode = ResearchNode.DynamicScalingMode;
 		for (int k = 0; k < nodes.Count; k++)
 		{
@@ -2013,13 +1962,16 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					break;
 				}
+
 				num4 = Mathf.Min(num3 + 8, num);
 			}
+
 			int num5 = num3++;
 			if (isHiddenCache[num5])
 			{
 				continue;
 			}
+
 			float num6 = pX[num5];
 			float num7 = pY[num5];
 			bool num8 = isCollapsedCache[num5];
@@ -2039,6 +1991,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					continue;
 				}
+
 				float num19 = num6 - pX[i];
 				float num20 = num7 - pY[i];
 				float num21 = num19 * num19 + num20 * num20;
@@ -2051,13 +2004,16 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					{
 						num19 = 0.01f;
 					}
+
 					num21 = num19 * num19 + num20 * num20;
 				}
+
 				float num23 = num15 * weightCache[i] / num21;
 				if (adjacencyMatrixFlat[num16 + i])
 				{
 					num23 *= 0.4f;
 				}
+
 				float num24 = hubFactorCache[i];
 				num23 *= 1f + num11 * num24;
 				num23 *= (isCollapsedCache[i] ? num13 : num14);
@@ -2067,6 +2023,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					float num26 = Mathf.Sqrt(num21);
 					num23 += (num25 - num26) * 2000f / num26;
 				}
+
 				float num27 = num19 * num23;
 				float num28 = num20 * num23;
 				num17 += num27;
@@ -2074,6 +2031,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				array[num2 + i] -= num27;
 				array2[num2 + i] -= num28;
 			}
+
 			array[num2 + num5] += num17;
 			array2[num2 + num5] += num18;
 		}
@@ -2087,6 +2045,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			researchNode.velocity = Vector2.zero;
 			return 0f;
 		}
+
 		float num = pX[ni];
 		float num2 = pY[ni];
 		float num3 = repSumX[ni];
@@ -2104,6 +2063,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			float num9 = pX[nodeIndex] - num;
 			float num10 = pY[nodeIndex] - num2;
 			float num11 = num9 * num9 + num10 * num10;
@@ -2111,6 +2071,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			float num12 = Mathf.Sqrt(num11);
 			float num13 = 1f;
 			bool flag = isCollapsedCache[researchEdge.from.nodeIndex];
@@ -2123,6 +2084,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				num13 = 6f;
 			}
+
 			float num14 = num12 / 155f * num13 * tickContForce;
 			num5 += num9 * num14;
 			num6 += num10 * num14;
@@ -2142,10 +2104,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				num17 *= 1.15f;
 			}
+
 			if (ResearchNode.DynamicScalingMode)
 			{
 				num17 += Mathf.Max(0f, radiusCache[researchNode2.nodeIndex] - 40f);
 			}
+
 			float num18 = num15 + x * num17;
 			float num19 = num16 + y * num17;
 			float num20 = 0.9f * tickContForce;
@@ -2160,6 +2124,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					num21 += x * num24;
 					num22 += y * num24;
 				}
+
 				num7 += num21;
 				num8 += num22;
 			}
@@ -2169,6 +2134,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				num8 += (num2 - num19) * num20 * 0.15f;
 			}
 		}
+
 		int num25;
 		if (base.CurTab != null && base.CurTab.defName == "Main" && researchNode.def != null && researchNode.def.researchViewX >= 9999f)
 		{
@@ -2183,6 +2149,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			num25 = 0;
 		}
+
 		float num26 = num * num + num2 * num2;
 		float num27 = 1f + Mathf.Max(0f, num26 - tickGraphRadiusBoundSq) / tickGraphRadiusBoundSq;
 		float num28 = centerForceBaseCache[ni] * num27;
@@ -2200,6 +2167,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				num30 += num2 / num33 * num34;
 			}
 		}
+
 		float num35 = tickGraphRadiusBound * 1.8f;
 		if (num26 > num35 * num35)
 		{
@@ -2208,6 +2176,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			num29 -= num / num36 * num37;
 			num30 -= num2 / num36 * num37;
 		}
+
 		if (num25 != 0)
 		{
 			float num38 = (researchNode.def.researchViewX - 10000f - 250f) * 9f;
@@ -2232,12 +2201,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				num30 += (0f - num2) * num44 * 0.28f;
 			}
 		}
+
 		if (researchNode.isAnchor)
 		{
 			num7 = (num8 = 0f);
 			num29 = (researchNode.anchorPosition.x - num) * 3f;
 			num30 = (researchNode.anchorPosition.y - num2) * 3f;
 		}
+
 		float num45 = num3 + num5 + num7 + num29;
 		float num46 = num4 + num6 + num8 + num30;
 		researchNode.lastRepulsionForce = new Vector2(num3, num4);
@@ -2264,6 +2235,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			y2 = 0f;
 			num48 = 0f;
 		}
+
 		researchNode.velocity = new Vector2(x2, y2);
 		return num48;
 	}
@@ -2272,21 +2244,21 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 	{
 		switch (level)
 		{
-		case TechLevel.Animal:
-		case TechLevel.Neolithic:
-			return 0;
-		case TechLevel.Medieval:
-			return 1;
-		case TechLevel.Industrial:
-			return 2;
-		case TechLevel.Spacer:
-			return 3;
-		case TechLevel.Ultra:
-			return 4;
-		case TechLevel.Archotech:
-			return 5;
-		default:
-			return -1;
+			case TechLevel.Animal:
+			case TechLevel.Neolithic:
+				return 0;
+			case TechLevel.Medieval:
+				return 1;
+			case TechLevel.Industrial:
+				return 2;
+			case TechLevel.Spacer:
+				return 3;
+			case TechLevel.Ultra:
+				return 4;
+			case TechLevel.Archotech:
+				return 5;
+			default:
+				return -1;
 		}
 	}
 
@@ -2297,12 +2269,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			physicsTemperature = 0f;
 			return;
 		}
+
 		if (physicsTemperature < 0.01f)
 		{
 			physicsTemperature = 0f;
 			velocitySum = 0f;
 			return;
 		}
+
 		velocitySum = 0f;
 		int count = nodes.Count;
 		float num = 500f * FIPProgressionMod.settings.spacingForceMultiplier;
@@ -2331,6 +2305,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				jitterNoise[i] = Rand.Value - 0.5f;
 			}
 		}
+
 		if (isHiddenCache.Length < count)
 		{
 			int num7 = count + 200;
@@ -2345,6 +2320,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			parentCountCache = new int[num7];
 			invMassCache = new float[num7];
 		}
+
 		for (int j = 0; j < count; j++)
 		{
 			ResearchNode researchNode = nodes[j];
@@ -2354,6 +2330,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			bool flag2 = researchNode.state == NodeState.Dot || researchNode.state == NodeState.Minimized;
 			isCollapsedCache[j] = flag2;
 			float dynamicScale = researchNode.DynamicScale;
@@ -2374,6 +2351,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					researchNode.collisionRadius = 20f * Mathf.Sqrt(dynamicScale);
 				}
+
 				researchNode.collisionRadius *= researchNode.CollapsedShrink;
 			}
 			else if (researchNode.UsesLargeNodeStyle)
@@ -2384,6 +2362,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				researchNode.collisionRadius = 40f * dynamicScale;
 			}
+
 			radiusCache[j] = researchNode.collisionRadius * researchNode.customScale;
 			pX[j] = researchNode.pos.x;
 			pY[j] = researchNode.pos.y;
@@ -2394,6 +2373,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				researchNode.pos = new Vector2(pX[j], pY[j]);
 				researchNode.velocity = Vector2.zero;
 			}
+
 			int num9 = Mathf.Max(0, researchNode.edgeCount - researchNode.childCount);
 			parentCountCache[j] = num9;
 			float num10;
@@ -2410,9 +2390,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					num10 += (1.1f - num10) * num8;
 				}
 			}
+
 			centerForceBaseCache[j] = 1.5f * centerForceMultiplier * num10;
 			invMassCache[j] = 1f / researchNode.cachedMass;
 		}
+
 		EnsureRepulsionBuffers(count);
 		tickPartitions = ((count < 250) ? 1 : Mathf.Clamp(Environment.ProcessorCount, 1, 16));
 		int length = tickPartitions * repAccStride;
@@ -2427,6 +2409,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			ComputeRepulsionPartition(0);
 		}
+
 		for (int k = 0; k < count; k++)
 		{
 			float num12 = 0f;
@@ -2437,14 +2420,16 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				num12 += repAccXFlat[num14];
 				num13 += repAccYFlat[num14];
 			}
+
 			repSumX[k] = num12;
 			repSumY[k] = num13;
 		}
+
 		if (count >= 250)
 		{
 			float velTotal = 0f;
-			object velGate = new object();
-			Parallel.For(0, count, () => 0f, (int ni, ParallelLoopState loopState, float local) => local + ComputeNodeForces(ni), delegate(float local)
+			object velGate = new object ();
+			Parallel.For(0, count, () => 0f, (int ni, ParallelLoopState loopState, float local) => local + ComputeNodeForces(ni), delegate (float local)
 			{
 				lock (velGate)
 				{
@@ -2460,8 +2445,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				num15 += ComputeNodeForces(num16);
 			}
+
 			velocitySum = num15;
 		}
+
 		for (int num17 = 0; num17 < count; num17++)
 		{
 			ResearchNode researchNode2 = nodes[num17];
@@ -2469,12 +2456,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			researchNode2.pos.x += researchNode2.velocity.x * dt * 8f;
 			researchNode2.pos.y += researchNode2.velocity.y * dt * 8f;
 			if (!researchNode2.isAnchor)
 			{
 				continue;
 			}
+
 			Vector2 vector = researchNode2.pos - researchNode2.anchorPosition;
 			if (vector.sqrMagnitude > 12100f)
 			{
@@ -2487,11 +2476,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		if (ignoreSettings)
 		{
 			physicsTemperature *= 0.9992f;
 			return;
 		}
+
 		physicsTemperature *= 0.98f;
 		if (wasDraggingNode || hasSignificantDrag)
 		{
@@ -2526,6 +2517,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return Vector2.zero;
 		}
+
 		float num = 0f;
 		float num2 = 0f;
 		for (int num3 = 0; num3 < list.Count; num3++)
@@ -2533,6 +2525,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			num += list[num3].pos.x;
 			num2 += list[num3].pos.y;
 		}
+
 		return new Vector2((0f - num) / (float)list.Count, (0f - num2) / (float)list.Count);
 	}
 
@@ -2547,9 +2540,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				node.matchesSearchCache = true;
 			}
+
 			base.quickSearchWidget.noResultsMatched = false;
 			return;
 		}
+
 		string value = text.ToLower();
 		foreach (ResearchNode node2 in nodes)
 		{
@@ -2558,6 +2553,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				node2.matchesSearchCache = true;
 				continue;
 			}
+
 			bool flag = false;
 			if (node2.cachedSearchTerms != null)
 			{
@@ -2570,12 +2566,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					}
 				}
 			}
+
 			node2.matchesSearchCache = flag;
 			if (flag && node2.state != NodeState.Hidden)
 			{
 				currentSearchResults.Add(node2);
 			}
 		}
+
 		currentSearchIndex = 0;
 		base.quickSearchWidget.noResultsMatched = currentSearchResults.Count == 0;
 	}
@@ -2588,6 +2586,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				ScrollSearchResultIntoView();
 			}
+
 			ResearchNode researchNode = (selectedNode = currentSearchResults[currentSearchIndex]);
 			selectedProject = ((researchNode.isGroupNode || researchNode.isPhantom) ? null : researchNode.def);
 			cameraOffset = -researchNode.pos;
@@ -2608,6 +2607,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return default(Rect);
 		}
+
 		int num = Mathf.Min(currentSearchResults.Count, 10);
 		return new Rect(searchBarRect.xMax - 250f, searchBarRect.yMax + 2f, 250f, (float)num * 26f + 4f);
 	}
@@ -2635,6 +2635,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				Widgets.DrawBoxSolid(rect2, ColorSearchResultHover);
 			}
+
 			Rect rect3 = new Rect(rect2.x + 2f, rect2.y + 2f, 22f, 22f);
 			Rect rect4 = rect3;
 			ResearchProjectDef proj = researchNode.def;
@@ -2653,6 +2654,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				GUI.color = ColorEdgeFinished;
 			}
+
 			Widgets.Label(rect6, ((string)researchNode.def.LabelCap).Truncate(rect6.width, (Dictionary<string, string>)null));
 			GUI.color = Color.white;
 			if (Widgets.ButtonInvisible(rect2))
@@ -2663,6 +2665,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				SoundDefOf.Click.PlayOneShotOnCamera();
 			}
 		}
+
 		Text.Anchor = TextAnchor.UpperLeft;
 		Text.Font = GameFont.Small;
 		Widgets.EndScrollView();
@@ -2686,6 +2689,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			_ = ColorAnomalyBackground;
 		}
+
 		GUI.color = currentBgColor;
 		GUI.DrawTexture(inRect, texGradient);
 		GUI.color = Color.white;
@@ -2695,6 +2699,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			cameraOffset.x += (num - prevPanelWidth) / 2f / zoom;
 			prevPanelWidth = num;
 		}
+
 		graphRect = new Rect(0f, TopBarHeight, inRect.width - num, inRect.height - TopBarHeight - BottomBarHeight);
 		float num2 = (LeftBarVisible ? 45f : 5f);
 		Rect rect = new Rect(num2 + 5f, graphRect.height - 145f, 330f, 160f);
@@ -2712,6 +2717,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			lastAutoPoppedProj = researchProjectDef;
 			TryPopOpenGroupChild(researchProjectDef);
 		}
+
 		List<ResearchProjectDef> queue = ResearchQueue.Projects();
 		BuildQueueRows(queue);
 		queueCompactRect = GetQueueStripRect(inRect, queueRows.Count, num);
@@ -2754,6 +2760,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					{
 						num6 = GetExpandedNodeSize(researchNode2);
 					}
+
 					if (IsOverNode(screenPos, vector, num6, researchNode2.DrawAsSquare))
 					{
 						researchNode = researchNode2;
@@ -2761,11 +2768,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					}
 				}
 			}
+
 			if (!selectionLocked && researchNode != null && !isPanning && !wasDraggingNode && (!IsMysteryNode(researchNode) || FIPProgressionMod.settings.revealMysteryNodeOnHover))
 			{
 				selectedNode = researchNode;
 				selectedProject = ((researchNode.isGroupNode || researchNode.isPhantom) ? null : researchNode.def);
 			}
+
 			if (Event.current.type == EventType.MouseDown && (Event.current.button == 0 || Event.current.button == 1 || Event.current.button == 2))
 			{
 				if (researchNode != null && Event.current.button != 2)
@@ -2797,6 +2806,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					{
 						CollapseNode(researchNode);
 					}
+
 					Event.current.Use();
 				}
 				else if (Event.current.button != 1)
@@ -2807,11 +2817,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						selectedNode = null;
 						selectedProject = null;
 					}
+
 					isPanning = true;
 					Event.current.Use();
 				}
 			}
 		}
+
 		if (Event.current.rawType == EventType.MouseUp)
 		{
 			isPanning = false;
@@ -2845,11 +2857,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 								}
 							}
 						}
+
 						physicsTemperature = Mathf.Max(physicsTemperature, 100f);
 						DefsOf.FIPProgression_ExpandingNode.PlayOneShotOnCamera();
 						AnnounceFirstPopOut(selectedNode);
 						TriggerTutorialHints();
-						List<ResearchNode> list = (from e in selectedNode.nodeEdges
+						List<ResearchNode> list = (
+							from e in selectedNode.nodeEdges
 							where e.@from == selectedNode && e.to.state != NodeState.Hidden
 							select e.to).ToList();
 						for (int num7 = 0; num7 < list.Count; num7++)
@@ -2865,6 +2879,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 							{
 								vector3 = vector3.normalized;
 							}
+
 							researchNode4.velocity += vector3 * 300f;
 						}
 					}
@@ -2881,6 +2896,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						}
 					}
 				}
+
 				if (hasSignificantDrag)
 				{
 					if (selectedNode != null && !selectedNode.isGroupNode && !selectedNode.isPhantom)
@@ -2893,9 +2909,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						State.anchorPositions[selectedNode.def.defName] = selectedNode.pos;
 						State.nodePositions[selectedNode.cachedKey] = selectedNode.pos;
 					}
+
 					physicsTemperature = Mathf.Max(physicsTemperature, 100f);
 				}
 			}
+
 			wasDraggingNode = false;
 			hasSignificantDrag = false;
 			foreach (ResearchNode node in nodes)
@@ -2903,6 +2921,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				node.isDragging = false;
 			}
 		}
+
 		foreach (ResearchNode node2 in nodes)
 		{
 			if (node2.isDragging && Event.current.type == EventType.MouseDrag)
@@ -2915,6 +2934,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				physicsTemperature = Mathf.Max(physicsTemperature, 100f);
 			}
 		}
+
 		Widgets.BeginGroup(graphRect);
 		Rect rect3 = new Rect(-200f, -200f, graphRect.width + 400f, graphRect.height + 400f);
 		List<ResearchProjectDef> activeProjectsCached = GetActiveProjectsCached(base.CurTab);
@@ -2936,22 +2956,17 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					color = (flag6 ? ColorEdgeFinished : ColorEdgeUnfinished);
 					thickness = Mathf.Max(0.34f, (flag6 ? ThicknessFinished : ThicknessUnfinished) * zoom);
 				}
+
 				Vector2 vector4 = WorldToScreen(edge.from.drawPos);
 				Vector2 to = WorldToScreen(edge.to.drawPos);
 				Rect other = new Rect(Mathf.Min(vector4.x, to.x), Mathf.Min(vector4.y, to.y), Mathf.Abs(vector4.x - to.x), Mathf.Abs(vector4.y - to.y));
 				if (rect3.Overlaps(other))
 				{
-					list3.Add(new EdgeDrawInfo
-					{
-						edge = edge,
-						from = vector4,
-						to = to,
-						color = color,
-						thickness = thickness
-					});
+					list3.Add(new EdgeDrawInfo { edge = edge, from = vector4, to = to, color = color, thickness = thickness });
 				}
 			}
 		}
+
 		for (int num8 = 0; num8 < list3.Count; num8++)
 		{
 			EdgeDrawInfo info = list3[num8];
@@ -2964,19 +2979,23 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					list4.Add(alongA);
 				}
 			}
+
 			DrawEdgeWithCrossingBridges(info, list4, zoom);
 		}
+
 		foreach (ResearchNode node3 in nodes)
 		{
 			if (node3.state == NodeState.Hidden || !node3.matchesSearchCache)
 			{
 				continue;
 			}
+
 			Vector2 vector5 = WorldToScreen(node3.drawPos);
 			if (!rect3.Contains(vector5))
 			{
 				continue;
 			}
+
 			if (node3.isGroupNode)
 			{
 				float num10 = NodeSizeMinimized * zoom;
@@ -2989,12 +3008,15 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					GUI.DrawTexture(rect4.ContractedBy(6f * zoom), texture);
 				}
+
 				if (zoom > 0.1f)
 				{
 					DrawScaledLabel(new Rect(vector5.x - 150f * zoom / 2f, vector5.y + num10 / 2f + 2f * zoom, 150f * zoom, 40f * zoom), node3.groupNodeDef.LabelCap, zoom);
 				}
+
 				continue;
 			}
+
 			if (node3.isPhantom)
 			{
 				if (node3.isHistorical && node3.def != null)
@@ -3009,8 +3031,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						GUI.color = Color.white;
 						Text.Anchor = TextAnchor.UpperLeft;
 					}
+
 					continue;
 				}
+
 				float num12 = NodeSizeMinimized * zoom;
 				Rect rect6 = new Rect(vector5.x - num12 / 2f, vector5.y - num12 / 2f, num12, num12);
 				GUI.color = new Color(0.6f, 0.7f, 1f, 0.85f);
@@ -3020,12 +3044,15 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					GUI.DrawTexture(rect6.ContractedBy(7f * zoom), value2);
 				}
+
 				if (zoom > 0.1f)
 				{
 					DrawScaledLabel(new Rect(vector5.x - 150f * zoom / 2f, vector5.y + num12 / 2f + 2f * zoom, 150f * zoom, 40f * zoom), node3.phantomEra.ToFIPAgeLabel(), zoom);
 				}
+
 				continue;
 			}
+
 			bool isEmergence2 = node3.isEmergence;
 			bool drawAsSquare = node3.DrawAsSquare;
 			if (node3.state == NodeState.Dot || node3.state == NodeState.Minimized)
@@ -3039,6 +3066,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					num13 *= 1.5f;
 				}
+
 				Rect rect7 = new Rect(vector5.x - num13 / 2f, vector5.y - num13 / 2f, num13, num13);
 				if (node3.isFinishedCache)
 				{
@@ -3061,9 +3089,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						{
 							State.openedNodes = new HashSet<string>();
 						}
+
 						if (!node3.isPhantom && State.openedNodes.Contains(node3.def.defName))
 						{
-							DrawBubble(rect7, node3.def, 4f * zoom, activeProjectsCached, drawSilhouette: true, flag8 ? new Color?(ColorNodeCollapsedOpened) : ((Color?)null), drawAsSquare);
+							DrawBubble(rect7, node3.def, 4f * zoom, activeProjectsCached, drawSilhouette: true, flag8 ? new Color? (ColorNodeCollapsedOpened) : ((Color? )null), drawAsSquare);
 						}
 						else
 						{
@@ -3073,6 +3102,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						}
 					}
 				}
+
 				Text.Font = GameFont.Small;
 				Text.Anchor = TextAnchor.UpperLeft;
 			}
@@ -3086,10 +3116,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					GUI.DrawTexture(rect8.ExpandedBy(10f * zoom), drawAsSquare ? TexSquare : TexBubble);
 					GUI.color = Color.white;
 				}
+
 				if (!node3.isPhantom)
 				{
 					State.openedNodes.Add(node3.def.defName);
 				}
+
 				float num14 = (node3.UsesLargeNodeStyle ? (IconPadding * 3f) : (IconPadding * node3.DynamicScale));
 				bool drawSilhouette = !node3.isFinishedCache;
 				ResearchProjectDef proj = node3.def;
@@ -3100,10 +3132,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					DrawScaledResearchLabels(node3, vector5, expandedNodeSize, zoom);
 				}
+
 				Text.Font = GameFont.Small;
 				Text.Anchor = TextAnchor.UpperLeft;
 			}
 		}
+
 		DrawGraphControls(rect);
 		Rect rect9 = new Rect(rect2.xMax + 4f, rect2.y, 24f, 24f);
 		if (Widgets.ButtonImage(rect9, TexFullscreen, isFullscreen ? Color.white : Color.gray))
@@ -3117,8 +3151,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				SetInitialSizeAndPosition();
 			}
+
 			SoundDefOf.Click.PlayOneShotOnCamera();
 		}
+
 		TooltipHandler.TipRegion(rect9, "FIPProgression_ToggleFullscreen".Translate());
 		base.quickSearchWidget.OnGUI(rect2, UpdateCustomSearch, UpdateCustomSearch);
 		if (base.quickSearchWidget.filter.Active && currentSearchResults.Count > 0)
@@ -3131,8 +3167,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					currentSearchIndex = Mathf.Max(0, currentSearchResults.Count - 1);
 				}
+
 				CenterOnSearchResult();
 			}
+
 			if (Widgets.ButtonImage(butRect, TexNextResult))
 			{
 				currentSearchIndex++;
@@ -3140,9 +3178,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					currentSearchIndex = 0;
 				}
+
 				CenterOnSearchResult();
 			}
 		}
+
 		if (layoutTicksRemaining > 0 || fastForwardTicks > 0)
 		{
 			Text.Anchor = TextAnchor.MiddleCenter;
@@ -3153,12 +3193,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			Text.Anchor = TextAnchor.UpperLeft;
 			Text.Font = GameFont.Small;
 		}
+
 		Widgets.EndGroup();
 		if (base.CurTab == DefsOf.Main)
 		{
 			DrawTopBar(inRect);
 			DrawLeftBar(inRect);
 		}
+
 		DrawBottomBar(inRect);
 		DrawResearchQueue(queue);
 		if (searchResultsRect.width > 0f)
@@ -3167,6 +3209,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			DrawSearchResults(searchResultsRect);
 			Widgets.EndGroup();
 		}
+
 		DrawHintOverlay(inRect);
 		if (selectedNode != null && !selectedNode.isPhantom && !selectedNode.isGroupNode)
 		{
@@ -3181,6 +3224,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				selectedProject = null;
 			}
 		}
+
 		Vector2 WorldToScreen(Vector2 worldPos)
 		{
 			return (worldPos + cameraOffset) * zoom + pivot;
@@ -3202,6 +3246,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return;
 		}
+
 		if (LeftBarVisible)
 		{
 			float num2 = 35f;
@@ -3210,15 +3255,18 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				return;
 			}
 		}
+
 		Vector2 vector = mousePosition - new Vector2(graphRect.x, graphRect.y);
 		if (searchResultsRect.width > 0f && searchResultsRect.Contains(vector))
 		{
 			return;
 		}
+
 		if (Event.current.type == EventType.MouseDown)
 		{
 			lastMousePos = vector;
 		}
+
 		if (Event.current.type == EventType.ScrollWheel && graphRect.Contains(Event.current.mousePosition))
 		{
 			float num3 = Event.current.delta.y * num;
@@ -3230,9 +3278,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				cameraOffset += vector2 * (1f / value - 1f / zoom);
 				cachedCameraOffsets[$"{base.CurTab.defName}_{currentEra}_{GodModeReveal}"] = cameraOffset;
 			}
+
 			zoom = value;
 			Event.current.Use();
 		}
+
 		if (!sliderExcl.Contains(vector) && !searchBarExcl.Contains(vector) && isPanning && Event.current.type == EventType.MouseDrag)
 		{
 			cameraOffset += (vector - lastMousePos) / zoom;
@@ -3258,6 +3308,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			cachedErasWithProjects.Insert(0, TechLevel.Undefined);
 			lastErasTab = base.CurTab;
 		}
+
 		List<TechLevel> list = cachedErasWithProjects;
 		Widgets.DrawBoxSolid(new Rect(0f, 0f, inRect.width, TopBarHeight - 5f), ColorBoxBackground);
 		float num4 = (float)list.Count - 0.5f;
@@ -3277,12 +3328,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				Widgets.DrawBoxSolid(rect, ColorTechLevelTab);
 			}
+
 			Rect rect2 = rect.ContractedBy(margin);
-			var (list2, num10) = GetTopBarData(techLevel);
+			var(list2, num10) = GetTopBarData(techLevel);
 			if (TechLevelIcons.TryGetValue(techLevel, out var value))
 			{
 				GUI.DrawTexture(new Rect(rect2.x + num2, rect2.y, num, num), value);
 			}
+
 			Text.Anchor = TextAnchor.MiddleLeft;
 			if (Widgets.ButtonInvisible(rect))
 			{
@@ -3299,6 +3352,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					SoundDefOf.TabOpen.PlayOneShotOnCamera();
 				}
 			}
+
 			Text.Font = GameFont.Small;
 			string label = ((techLevel == TechLevel.Undefined) ? ((string)"FIPProgression_AllEras".Translate()) : techLevel.ToFIPAgeLabel());
 			Widgets.Label(new Rect(rect2.x + num3, rect2.y + 2f, rect2.width - num3, 20f), label);
@@ -3307,6 +3361,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			Widgets.FillableBar(new Rect(num6, TopBarHeight - 5f, num9, 5f), (list2.Count > 0) ? ((float)num10 / (float)list2.Count) : 0f, TexBarFill, TexBarBg, doBorder: false);
 			num6 += num9;
 		}
+
 		Text.Anchor = TextAnchor.UpperLeft;
 		Text.Font = GameFont.Small;
 	}
@@ -3323,6 +3378,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			if (researchNode.isLockedCache)
 			{
 				nodesLocked++;
@@ -3354,6 +3410,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				GUI.DrawTexture(position, value);
 			}
+
 			Rect rect2 = new Rect(rect.xMax + 5f, position.y, 190f, 40f);
 			Widgets.DrawBoxSolid(rect2, new Color(0.08f, 0.08f, 0.08f, 0.88f));
 			Text.Font = GameFont.Small;
@@ -3371,6 +3428,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return;
 		}
+
 		Rect rect = new Rect(inRect.width - RightPanelWidth, TopBarHeight, RightPanelWidth, inRect.height - TopBarHeight - BottomBarHeight);
 		Widgets.DrawBoxSolid(rect, Widgets.WindowBGFillColor);
 		Text.Anchor = TextAnchor.MiddleCenter;
@@ -3381,11 +3439,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			selectedNode = null;
 			selectedProject = null;
 		}
+
 		if (Widgets.ButtonText(new Rect(rect.xMax - num2 - 5f, rect.y + num, num2, num2), "x", drawBackground: false, doMouseoverSound: true, Color.white))
 		{
 			selectedNode = null;
 			selectedProject = null;
 		}
+
 		if (Widgets.ButtonImage(new Rect(rect.xMax - num2 * 2f - 15f, rect.y + num, num2, num2), TexAnchor, selectedNode.isAnchor ? Color.white : Color.gray))
 		{
 			selectedNode.isAnchor = !selectedNode.isAnchor;
@@ -3400,9 +3460,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				State.anchoredNodes.Remove(selectedNode.def.defName);
 				State.anchorPositions.Remove(selectedNode.def.defName);
 			}
+
 			physicsTemperature = Mathf.Max(physicsTemperature, 100f);
 			SoundDefOf.Click.PlayOneShotOnCamera();
 		}
+
 		Rect rect2 = new Rect(rect.xMax - num2 * 2f - 130f, rect.y + num + 8f, 100f, 16f);
 		Color color = GUI.color;
 		GUI.color = ((selectedNode.customScale > 1.01f) ? Color.white : Color.gray);
@@ -3415,6 +3477,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			State.nodeScales[selectedNode.def.defName] = num3;
 			physicsTemperature = Mathf.Max(physicsTemperature, 100f);
 		}
+
 		Text.Anchor = TextAnchor.UpperLeft;
 		Text.Font = GameFont.Small;
 		if (selectedProject != selectedNode.def)
@@ -3422,12 +3485,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			selectedProject = selectedNode.def;
 			descHeightCache.Clear();
 		}
+
 		ResearchProjectDef researchProjectDef = selectedProject;
 		float y = rect.y + 50f;
 		using (new TextBlock(GameFont.Medium, TextAnchor.MiddleLeft))
 		{
 			Widgets.Label(new Rect(rect.x + 10f, y, rect.width - 20f, 50f), ref y, selectedProject.LabelCap);
 		}
+
 		y += 10f;
 		if (!descHeightCache.TryGetValue(researchProjectDef, out var value))
 		{
@@ -3436,9 +3501,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				text = text + "\n\n" + "AnomalyResearchDescriptionHelpText".Translate().Colorize(ColoredText.SubtleGrayColor);
 			}
+
 			value = Text.CalcHeight(text, rect.width - 20f);
 			descHeightCache[researchProjectDef] = value;
 		}
+
 		Widgets.Label(new Rect(rect.x + 10f, y, rect.width - 20f, value), researchProjectDef.Description);
 		y += value;
 		y += 10f;
@@ -3448,6 +3515,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			Widgets.Label(rect.x + 10f, ref y, rect.width - 20f, "KnowledgeCategory".Translate() + ": " + selectedProject.knowledgeCategory.LabelCap);
 		}
+
 		Rect rect3 = new Rect(rect.x + 10f, y, rect.width - 20f, 500f);
 		DrawTechprintInfo(rect3, ref y);
 		Rect rect4 = new Rect(rect.x + 10f, y, rect.width - 20f, rect.height - y - 70f);
@@ -3460,6 +3528,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			SuppressUnlockedWithGroups = false;
 		}
+
 		Rect startButRect = new Rect(rect.x + 10f, rect.yMax - 60f, rect.width - 20f, 40f);
 		DrawStartButton(startButRect);
 		if (Prefs.DevMode && !researchProjectDef.IsFinished && Widgets.ButtonText(new Rect(startButRect.x, startButRect.y - 30f, startButRect.width, 25f), "Debug: Finish now"))
@@ -3484,6 +3553,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			SetType(DefsOf.Main);
 		}
+
 		x += num;
 		if (flag)
 		{
@@ -3491,8 +3561,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				SetType(DefsOf.Anomaly);
 			}
+
 			x += num;
 		}
+
 		if (flag2 && Widgets.ButtonText(new Rect(x, rect2.y, num, rect2.height), "FIPProgression_GravStudy".Translate()))
 		{
 			SetType(DefsOf.VGE_Gravtech);
@@ -3530,6 +3602,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				State.announcedNodes = new HashSet<string>();
 			}
+
 			if (State.announcedNodes.Add(node.def.defName))
 			{
 				QueueHint((node.isEmergence ? "FIPProgression_HintReadyToEmerge" : "FIPProgression_HintFoundationDiscovered").Translate());
@@ -3543,6 +3616,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return;
 		}
+
 		float num = Time.realtimeSinceStartup - hintStartTime;
 		while (num >= 6.4f)
 		{
@@ -3554,6 +3628,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				return;
 			}
 		}
+
 		float num2 = ((num < 0.8f) ? (num / 0.8f) : ((num < 4.8f) ? 1f : ((!(num < 5.9f)) ? 0f : (1f - (num - 0.8f - 4f) / 1.1f))));
 		if (!(num2 <= 0.001f))
 		{
@@ -3564,6 +3639,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				Widgets.Label(rect, hintQueue[0]);
 			}
+
 			GUI.color = color;
 		}
 	}
@@ -3600,6 +3676,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			Widgets.Label(rect3, $"{researchProjectDef.ProgressApparent:F0} / {researchProjectDef.CostApparent:F0}");
 			Text.Anchor = TextAnchor.UpperLeft;
 		}
+
 		DrawResearchTabs(rect);
 		Text.Anchor = TextAnchor.UpperLeft;
 		Text.Font = GameFont.Small;
@@ -3611,6 +3688,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return n.matchesSearchCache;
 		}
+
 		return false;
 	}
 
@@ -3622,12 +3700,14 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			Messages.Message("FIPProgression_RevealAllNothing".Translate(), MessageTypeDefOf.RejectInput, historical: false);
 			return;
 		}
+
 		foreach (ResearchNode item in list)
 		{
 			item.state = NodeState.Expanded;
 			State.nodeStates[item.def.defName] = NodeState.Expanded;
 			State.snoozedNodes?.Remove(item.def.defName);
 		}
+
 		RefreshExpandedChildCounts();
 		FastForwardPhysics(reinit: false);
 		DefsOf.FIPProgression_ExpandingNode.PlayOneShotOnCamera();
@@ -3639,6 +3719,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return a.to == b.to;
 		}
+
 		return true;
 	}
 
@@ -3649,6 +3730,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return false;
 		}
+
 		Vector2 vector = b - a;
 		Vector2 vector2 = d - c;
 		float num = vector.x * vector2.y - vector.y * vector2.x;
@@ -3656,6 +3738,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return false;
 		}
+
 		Vector2 vector3 = c - a;
 		float num2 = (vector3.x * vector2.y - vector3.y * vector2.x) / num;
 		float num3 = (vector3.x * vector.y - vector3.y * vector.x) / num;
@@ -3663,6 +3746,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return false;
 		}
+
 		alongA = num2;
 		return true;
 	}
@@ -3675,11 +3759,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return;
 		}
+
 		if (crossings.Count == 0)
 		{
 			Widgets.DrawLine(info.from, info.to, info.color, info.thickness);
 			return;
 		}
+
 		crossings.Sort();
 		Vector2 vector2 = vector / magnitude;
 		Vector2 vector3 = new Vector2(0f - vector2.y, vector2.x);
@@ -3687,6 +3773,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			vector3 = -vector3;
 		}
+
 		float num = Mathf.Clamp(Mathf.Max(10f * zoom, info.thickness * 4f), 10f, 42f);
 		float num2 = num * 2.3f / magnitude;
 		float num3 = -10f;
@@ -3711,10 +3798,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					Widgets.DrawLine(start2, vector7, info.color, info.thickness);
 					start2 = vector7;
 				}
+
 				start = vector6;
 				num3 = num4;
 			}
 		}
+
 		Widgets.DrawLine(start, info.to, info.color, info.thickness);
 	}
 
@@ -3728,6 +3817,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			node.velocity = Vector2.zero;
 			node.dampVelocity = Vector2.zero;
 		}
+
 		FIPProgressionMod.settings.physicsEnabled = true;
 		FIPProgressionMod.instance?.WriteSettings();
 		FastForwardPhysics(reinit: false);
@@ -3741,6 +3831,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			lastNodeStateCountTime = Time.realtimeSinceStartup;
 			RefreshNodeStateCounts();
 		}
+
 		if (nodeStateSummaryStyle == null)
 		{
 			nodeStateSummaryStyle = new GUIStyle(GUI.skin.label)
@@ -3750,6 +3841,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				wordWrap = false
 			};
 		}
+
 		nodeStateSummaryStyle.normal.textColor = ColorNodeStateSummary;
 		GUI.Label(new Rect(controlAreaRect.x, controlAreaRect.y - 19f, controlAreaRect.width, 14f), "FIPProgression_NodeStateSummary".Translate(nodesReadyToPop, nodesSnoozed, nodesLocked), nodeStateSummaryStyle);
 		Rect rect = new Rect(controlAreaRect.x, controlAreaRect.y, 104f, 24f);
@@ -3760,6 +3852,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			Event.current.Use();
 		}
+
 		if (Widgets.ButtonText(rect, string.Empty))
 		{
 			FIPProgressionMod.settings.physicsEnabled = !FIPProgressionMod.settings.physicsEnabled;
@@ -3777,8 +3870,10 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				physicsTemperature = Mathf.Max(physicsTemperature, 100f);
 			}
+
 			SoundDefOf.Click.PlayOneShotOnCamera();
 		}
+
 		Rect position = new Rect(rect.x + 3f, rect.y + 3f, 18f, 18f);
 		GUI.color = (FIPProgressionMod.settings.physicsEnabled ? Color.white : Color.gray);
 		GUI.DrawTexture(position, TexPhysics);
@@ -3788,27 +3883,28 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			string label = (FIPProgressionMod.settings.physicsEnabled ? "FIPProgression_MovementOn".Translate() : "FIPProgression_MovementOff".Translate());
 			Widgets.Label(new Rect(rect.x + 20f, rect.y, rect.width - 22f, rect.height), label);
 		}
+
 		if (flag)
 		{
-			Find.WindowStack.Add(new FloatMenu(new List<FloatMenuOption>
+			Find.WindowStack.Add(new FloatMenu(new List<FloatMenuOption> { new FloatMenuOption("FIPProgression_AccelerateSimulation".Translate(), delegate
 			{
-				new FloatMenuOption("FIPProgression_AccelerateSimulation".Translate(), delegate
-				{
-					FastForwardPhysics();
-				})
-			}));
+				FastForwardPhysics();
+			}) }));
 			SoundDefOf.Click.PlayOneShotOnCamera();
 		}
+
 		TooltipHandler.TipRegion(rect, (FIPProgressionMod.settings.physicsEnabled ? "FIPProgression_DisableMovement" : "FIPProgression_EnableMovement").Translate());
 		if (Widgets.ButtonText(rect2, string.Empty))
 		{
 			ReleaseAllNodeAnchors();
 		}
+
 		GUI.DrawTexture(new Rect(rect2.x + 3f, rect2.y + 3f, 18f, 18f), TexAnchor);
 		using (new TextBlock(GameFont.Tiny, TextAnchor.MiddleCenter))
 		{
 			Widgets.Label(new Rect(rect2.x + 20f, rect2.y, rect2.width - 22f, rect2.height), "FIPProgression_ReleaseNodes".Translate());
 		}
+
 		TooltipHandler.TipRegion(rect2, "FIPProgression_ReleaseNodesDesc".Translate());
 		if (!FIPProgressionMod.settings.forbidVanillaMenu && Widgets.ButtonImage(rect3, TexVanilla))
 		{
@@ -3819,6 +3915,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			Find.WindowStack.Add(mainTabWindow_Research);
 			SoundDefOf.TabOpen.PlayOneShotOnCamera();
 		}
+
 		TooltipHandler.TipRegion(rect3, "FIPProgression_OpenVanillaMenu".Translate());
 		Rect rect4 = new Rect(rect3.xMax + 8f, controlAreaRect.y, 24f, 24f);
 		if (Widgets.ButtonImage(rect4, TexSettings))
@@ -3826,6 +3923,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			Find.WindowStack.Add(new Dialog_ModSettings(LoadedModManager.GetMod<FIPProgressionMod>()));
 			SoundDefOf.Click.PlayOneShotOnCamera();
 		}
+
 		TooltipHandler.TipRegion(rect4, "FIPProgression_OpenSettings".Translate());
 		Rect rect5 = new Rect(rect4.xMax + 8f, controlAreaRect.y, 24f, 24f);
 		int num;
@@ -3841,6 +3939,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			num = 0;
 		}
+
 		if (Widgets.ButtonImage(rect5, TexAutoOpen, autoOpenEnabled ? Color.white : Color.gray))
 		{
 			autoOpenEnabled = !autoOpenEnabled;
@@ -3848,17 +3947,17 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				autoOpenTimer = FIPProgressionMod.settings.autoOpenRate;
 			}
+
 			FIPProgressionMod.instance?.WriteSettings();
 			SoundDefOf.Click.PlayOneShotOnCamera();
 		}
+
 		if (num != 0)
 		{
-			Find.WindowStack.Add(new FloatMenu(new List<FloatMenuOption>
-			{
-				new FloatMenuOption("FIPProgression_RevealAllNow".Translate(), RevealAllNodes)
-			}));
+			Find.WindowStack.Add(new FloatMenu(new List<FloatMenuOption> { new FloatMenuOption("FIPProgression_RevealAllNow".Translate(), RevealAllNodes) }));
 			SoundDefOf.Click.PlayOneShotOnCamera();
 		}
+
 		TooltipHandler.TipRegion(rect5, "FIPProgression_ToggleAutoOpen".Translate());
 		float centerForceMultiplier = FIPProgressionMod.settings.centerForceMultiplier;
 		float spacingForceMultiplier = FIPProgressionMod.settings.spacingForceMultiplier;
@@ -3901,6 +4000,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return Event.current.command;
 		}
+
 		return true;
 	}
 
@@ -3910,22 +4010,26 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return;
 		}
+
 		if (def.IsFinished)
 		{
 			Messages.Message("FIPProgression_QueueAlreadyFinished".Translate(def.LabelCap), MessageTypeDefOf.RejectInput, historical: false);
 			return;
 		}
+
 		if (def == Find.ResearchManager.currentProj)
 		{
 			Messages.Message("FIPProgression_QueueAlreadyActive".Translate(def.LabelCap), MessageTypeDefOf.RejectInput, historical: false);
 			return;
 		}
+
 		if (!def.CanStartNow)
 		{
 			List<string> list = GetLockedReasons(def);
 			Messages.Message("Locked".Translate() + ((list.Count > 0) ? (": " + list[0]) : ""), MessageTypeDefOf.RejectInput, historical: false);
 			return;
 		}
+
 		ResearchProjectDef currentProj = Find.ResearchManager.currentProj;
 		AttemptBeginResearch(def);
 		if (Find.ResearchManager.currentProj == def)
@@ -3969,21 +4073,15 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		string currentRoot = ((current != null) ? ResearchQueueGroups.GroupRootOf(current) : null);
 		if (current != null && currentRoot == null && State.queueActive == current.defName)
 		{
-			queueRows.Add(new QueueRow
-			{
-				def = current,
-				isCurrent = true
-			});
+			queueRows.Add(new QueueRow { def = current, isCurrent = true });
 		}
+
 		foreach (ResearchProjectDef item in queue)
 		{
 			string text = ResearchQueueGroups.GroupRootOf(item);
 			if (text == null)
 			{
-				queueRows.Add(new QueueRow
-				{
-					def = item
-				});
+				queueRows.Add(new QueueRow { def = item });
 			}
 			else
 			{
@@ -3991,11 +4089,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					continue;
 				}
+
 				ResearchProjectDef namedSilentFail = DefDatabase<ResearchProjectDef>.GetNamedSilentFail(text);
 				if (namedSilentFail == null)
 				{
 					continue;
 				}
+
 				List<ResearchProjectDef> list = new List<ResearchProjectDef>();
 				foreach (ResearchProjectDef item2 in queue)
 				{
@@ -4004,9 +4104,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						list.Add(item2);
 					}
 				}
+
 				EmitGroup(text, namedSilentFail, list);
 			}
 		}
+
 		foreach (string root in ResearchQueueGroups.Roots)
 		{
 			if (hashSet.Add(root))
@@ -4018,36 +4120,24 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		void EmitGroup(string root, ResearchProjectDef rootDef, List<ResearchProjectDef> members)
 		{
 			bool flag = ResearchQueueGroups.IsCollapsed(root);
-			queueRows.Add(new QueueRow
-			{
-				def = rootDef,
-				groupRoot = root,
-				isHeader = true,
-				hiddenCount = (flag ? members.Count : 0)
-			});
+			queueRows.Add(new QueueRow { def = rootDef, groupRoot = root, isHeader = true, hiddenCount = (flag ? members.Count : 0) });
 			if (flag)
 			{
 				return;
 			}
+
 			if (currentRoot == root)
 			{
-				queueRows.Add(new QueueRow
-				{
-					def = current,
-					groupRoot = root,
-					isCurrent = true
-				});
+				queueRows.Add(new QueueRow { def = current, groupRoot = root, isCurrent = true });
 			}
+
 			foreach (ResearchProjectDef member in members)
 			{
-				queueRows.Add(new QueueRow
-				{
-					def = member,
-					groupRoot = root
-				});
+				queueRows.Add(new QueueRow { def = member, groupRoot = root });
 			}
 		}
 	}
@@ -4058,6 +4148,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return default(Rect);
 		}
+
 		float num = 46f;
 		float x = inRect.width - panelWidth - num - 6f;
 		float num2 = TopBarHeight + 36f;
@@ -4072,6 +4163,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return default(Rect);
 		}
+
 		return new Rect(compact.x - 230f, compact.y, 230f + compact.width, compact.height);
 	}
 
@@ -4081,18 +4173,22 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return index;
 		}
+
 		if (index == dragIndex)
 		{
 			return dragTarget;
 		}
+
 		if (dragIndex < dragTarget && index > dragIndex && index <= dragTarget)
 		{
 			return index - 1;
 		}
+
 		if (dragIndex > dragTarget && index >= dragTarget && index < dragIndex)
 		{
 			return index + 1;
 		}
+
 		return index;
 	}
 
@@ -4108,6 +4204,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				lo--;
 			}
+
 			while (hi + 1 < shown && !queueRows[hi + 1].isHeader && queueRows[hi + 1].groupRoot == groupRoot)
 			{
 				hi++;
@@ -4121,6 +4218,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return raw;
 		}
+
 		int result = dragIndex;
 		int num = int.MaxValue;
 		for (int i = 0; i < shown; i++)
@@ -4136,6 +4234,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		return result;
 	}
 
@@ -4145,15 +4244,18 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return false;
 		}
+
 		if (row.isCurrent)
 		{
 			if (Event.current.button == 0)
 			{
 				JumpToProject(row.def);
 			}
+
 			Event.current.Use();
 			return true;
 		}
+
 		if (row.isHeader)
 		{
 			if (Event.current.button == 1)
@@ -4164,16 +4266,19 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				ResearchQueueGroups.ToggleCollapsed(row.groupRoot);
 			}
+
 			SoundDefOf.Tick_Low.PlayOneShotOnCamera();
 			Event.current.Use();
 			return true;
 		}
+
 		if (Event.current.button != 2 && IsResearchNowModifier())
 		{
 			TryResearchNow(row.def);
 			Event.current.Use();
 			return true;
 		}
+
 		if (Event.current.button == 1)
 		{
 			if (row.groupRoot != null)
@@ -4184,10 +4289,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				ResearchQueue.Remove(row.def);
 			}
+
 			SoundDefOf.Tick_Low.PlayOneShotOnCamera();
 			Event.current.Use();
 			return true;
 		}
+
 		return false;
 	}
 
@@ -4203,6 +4310,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			Widgets.Label(rect2, (row.isHeader && row.hiddenCount > 0) ? ("+" + row.hiddenCount) : row.def.Cost.ToString("F0"));
 			GUI.color = Color.white;
 		}
+
 		Rect rect3 = new Rect(rect.x + 6f + num, rect.y, rect2.x - rect.x - 10f - num, rect.height);
 		using (new TextBlock(GameFont.Small, TextAnchor.MiddleLeft))
 		{
@@ -4218,6 +4326,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				GUI.color = ColorEdgeFinished;
 			}
+
 			string str = (row.isHeader ? ((string)((ResearchQueueGroups.IsCollapsed(row.groupRoot) ? "▸ " : "▾ ") + row.def.LabelCap)) : ((string)row.def.LabelCap));
 			Widgets.Label(rect3, str.Truncate(rect3.width));
 			GUI.color = Color.white;
@@ -4231,6 +4340,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			queueDragIndex = -1;
 			return;
 		}
+
 		Rect rect = queueCompactRect;
 		Widgets.DrawBoxSolid(rect, new Color(0f, 0f, 0f, 0.5f));
 		GUI.color = new Color(1f, 1f, 1f, 0.12f);
@@ -4248,14 +4358,17 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			vector = new Vector2(-9999f, -9999f);
 		}
+
 		if (queueDragIndex >= num4)
 		{
 			queueDragIndex = -1;
 		}
+
 		if (queueDragIndex >= 0 && (queueRows[queueDragIndex].isHeader || queueRows[queueDragIndex].isCurrent))
 		{
 			queueDragIndex = -1;
 		}
+
 		float num5 = 0f;
 		int num6 = -1;
 		int lo = 0;
@@ -4271,6 +4384,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				queueDragMoved = true;
 			}
 		}
+
 		for (int i = 0; i < num4; i++)
 		{
 			QueueRow row = queueRows[i];
@@ -4282,11 +4396,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				DrawQueueRowLabel(row, num8);
 			}
-			DrawBubble(rect2, row.def, 7f, activeProjectsCached, drawSilhouette: false, row.isHeader ? new Color?(ColorQueueGroupHeader) : ((Color?)null), ResearchNode.DynamicScalingMode && row.def.IsFoundation());
+
+			DrawBubble(rect2, row.def, 7f, activeProjectsCached, drawSilhouette: false, row.isHeader ? new Color? (ColorQueueGroupHeader) : ((Color? )null), ResearchNode.DynamicScalingMode && row.def.IsFoundation());
 			if (row.groupRoot != null && !row.isHeader)
 			{
 				Widgets.DrawBoxSolid(new Rect(rect.x + 1f, num8, 2f, 36f), ColorQueueGroupTie);
 			}
+
 			if (!row.isCurrent)
 			{
 				using (new TextBlock(GameFont.Tiny, TextAnchor.LowerRight))
@@ -4296,6 +4412,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					GUI.color = Color.white;
 				}
 			}
+
 			Rect rect3 = (queueExpanded ? new Rect(queueHoverRect.x, num8, queueHoverRect.width, 36f) : rect2);
 			if (flag2)
 			{
@@ -4305,10 +4422,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				Widgets.DrawHighlight(rect3);
 			}
+
 			if (QueueRowClicked(row, rect3, vector))
 			{
 				break;
 			}
+
 			if (Event.current.type == EventType.MouseDown && rect3.Contains(vector) && Event.current.button == 0)
 			{
 				queueDragIndex = i;
@@ -4318,6 +4437,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				Event.current.Use();
 			}
 		}
+
 		if (queueDragIndex >= 0 && Event.current.rawType == EventType.MouseUp)
 		{
 			if (queueDragMoved)
@@ -4328,6 +4448,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				JumpToProject(queueRows[queueDragIndex].def);
 			}
+
 			queueDragIndex = -1;
 			queueDragMoved = false;
 			if (Event.current.type == EventType.MouseUp)
@@ -4335,10 +4456,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				Event.current.Use();
 			}
 		}
+
 		if (!flag)
 		{
 			return;
 		}
+
 		Rect rect4 = new Rect(rect.x + 5f, num2 + (float)num4 * num, 36f, 36f);
 		using (new TextBlock(GameFont.Tiny, TextAnchor.MiddleCenter))
 		{
@@ -4354,10 +4477,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return;
 		}
+
 		if (State.openedNodes == null)
 		{
 			State.openedNodes = new HashSet<string>();
 		}
+
 		State.openedNodes.Add(def.defName);
 		State.nodeStates[def.defName] = NodeState.Expanded;
 		if (FIPProgressionMod.settings.maxExpandedNodes > 0)
@@ -4379,6 +4504,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		ResearchNode researchNode2 = nodes.FirstOrDefault((ResearchNode n) => !n.isPhantom && !n.isGroupNode && n.def == def);
 		if (researchNode2 != null && researchNode2.state != NodeState.Hidden)
 		{
@@ -4399,6 +4525,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				State.snoozedNodes = new HashSet<string>();
 			}
+
 			State.snoozedNodes.Add(def.defName);
 			ResearchNode researchNode = nodes.FirstOrDefault((ResearchNode n) => !n.isPhantom && !n.isGroupNode && n.def == def);
 			if (researchNode != null)
@@ -4406,6 +4533,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				researchNode.state = NodeState.Minimized;
 				researchNode.RefreshRecollapsed();
 			}
+
 			ResearchQueue.Remove(def);
 			ResearchQueueGroups.GroupOf.Remove(def.defName);
 		}
@@ -4417,6 +4545,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return;
 		}
+
 		if (ResearchQueueGroups.IsFollowed(def))
 		{
 			ResearchQueueGroups.RemoveGroup(def.defName);
@@ -4443,6 +4572,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return;
 		}
+
 		List<QueueRow> list = new List<QueueRow>(queueRows);
 		QueueRow item = list[fromRow];
 		list.RemoveAt(fromRow);
@@ -4457,9 +4587,11 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					value2 = (dictionary[value] = new List<string>());
 				}
+
 				value2.Add(item2);
 			}
 		}
+
 		List<string> list3 = new List<string>();
 		HashSet<string> hashSet = new HashSet<string>();
 		foreach (QueueRow item3 in list)
@@ -4470,6 +4602,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				{
 					continue;
 				}
+
 				foreach (string item4 in value3)
 				{
 					if (hashSet.Add(item4))
@@ -4483,6 +4616,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				list3.Add(item3.def.defName);
 			}
 		}
+
 		foreach (string item5 in defNames)
 		{
 			if (hashSet.Add(item5))
@@ -4490,6 +4624,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				list3.Add(item5);
 			}
 		}
+
 		defNames.Clear();
 		defNames.AddRange(list3);
 		SoundDefOf.Tick_High.PlayOneShotOnCamera();
@@ -4520,10 +4655,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return Vector2.Distance(screenPos, mousePos) < size / 2f;
 		}
+
 		if (Mathf.Abs(mousePos.x - screenPos.x) < size / 2f)
 		{
 			return Mathf.Abs(mousePos.y - screenPos.y) < size / 2f;
 		}
+
 		return false;
 	}
 
@@ -4534,11 +4671,13 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			GUI.color = bubbleTint.Value;
 		}
+
 		GUI.DrawTexture(rect, image);
 		if (bubbleTint.HasValue)
 		{
 			GUI.color = Color.white;
 		}
+
 		if (proj.ProgressPercent > 0f && !proj.IsFinished)
 		{
 			float progressPercent = proj.ProgressPercent;
@@ -4546,15 +4685,17 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			GUI.DrawTextureWithTexCoords(new Rect(rect.x, rect.y + rect.height * (1f - progressPercent), rect.width, rect.height * progressPercent), square ? TexSquare : TexBubble, new Rect(0f, 0f, 1f, progressPercent));
 			GUI.color = Color.white;
 		}
+
 		CachedProjInfo projInfo = GetProjInfo(proj);
 		Rect rect2 = rect.ContractedBy(iconPadding);
-		Color? color = (drawSilhouette ? new Color?(new Color(0.1f, 0.1f, 0.1f, 0.8f)) : iconTint);
+		Color? color = (drawSilhouette ? new Color? (new Color(0.1f, 0.1f, 0.1f, 0.8f)) : iconTint);
 		if (projInfo.hasEmergence && TechLevelIcons.TryGetValue(projInfo.emergenceLevel, out var value))
 		{
 			if (color.HasValue)
 			{
 				GUI.color = color.Value;
 			}
+
 			Widgets.DrawTextureFitted(rect2, value, 1f);
 			if (color.HasValue)
 			{
@@ -4567,6 +4708,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				GUI.color = color.Value;
 			}
+
 			Widgets.DrawTextureFitted(rect2, projInfo.customTex, 1f);
 			if (color.HasValue)
 			{
@@ -4600,18 +4742,22 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 						thingDef.uiIconMaterial = null;
 					}
 				}
+
 				if (color.HasValue)
 				{
 					GUI.color = color.Value;
 				}
+
 				if (!TryDrawHalfTurnIcon(rect2, iconDef, color))
 				{
 					Widgets.DefIcon(rect2, iconDef, null, 1f, null, drawPlaceholder: false, color);
 				}
+
 				if (color.HasValue)
 				{
 					GUI.color = Color.white;
 				}
+
 				if (terrainDef != null)
 				{
 					terrainDef.uiIconColor = color2;
@@ -4623,6 +4769,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 					{
 						thingDef.stuffCategories = list;
 					}
+
 					if (color.HasValue)
 					{
 						thingDef.uiIconMaterial = uiIconMaterial;
@@ -4630,6 +4777,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				}
 			}
 		}
+
 		if (projInfo.markerTex != null)
 		{
 			float num = rect.width * 0.45f;
@@ -4643,24 +4791,29 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return false;
 		}
+
 		if (thingDef.uiIconAngle == 0f || Mathf.Abs(Mathf.DeltaAngle(thingDef.uiIconAngle, 180f)) > 0.01f)
 		{
 			return false;
 		}
+
 		if (thingDef.uiIcon == null || thingDef.uiIcon == BaseContent.BadTex)
 		{
 			return false;
 		}
+
 		if (Event.current.type != EventType.Repaint)
 		{
 			return true;
 		}
+
 		Material material;
 		Texture2D iconFor = Widgets.GetIconFor(thingDef, out material);
 		if (iconFor == null)
 		{
 			return true;
 		}
+
 		rect.position += new Vector2(thingDef.uiIconOffset.x * rect.size.x, thingDef.uiIconOffset.y * rect.size.y);
 		Color color = GUI.color;
 		if (iconColor.HasValue)
@@ -4675,6 +4828,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			GUI.color = (thingDef.MadeFromStuff ? thingDef.GetColorForStuff(GenStuff.DefaultStuffFor(thingDef)) : thingDef.uiIconColor);
 		}
+
 		float num = (float)iconFor.width / (float)iconFor.height;
 		rect = ((num < 1f) ? rect.MiddlePart(num, 1f) : rect.MiddlePart(1f, num));
 		Rot4 defaultPlacingRot = thingDef.defaultPlacingRot;
@@ -4688,6 +4842,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				rect2 = new Rect(0f, 0.5f, 0.25f, 0.25f);
 			}
 		}
+
 		Rect rect3 = new Rect(0f, 0f, vector.x, vector.y);
 		float num2 = ((rect3.width / rect3.height < rect.width / rect.height) ? (rect.height / rect3.height) : (rect.width / rect3.width));
 		num2 *= GenUI.IconDrawScale(thingDef);
@@ -4720,10 +4875,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			total = Mathf.Max(1, Mathf.RoundToInt((float)list2.Count * FIPProgressionMod.settings.eraCompletionPercentage));
 			finished = list2.Count((ResearchProjectDef x) => x.IsFinished);
 		}
+
 		if (total <= 0)
 		{
 			return 1f;
 		}
+
 		return Mathf.Clamp01((float)finished / (float)total);
 	}
 
@@ -4749,6 +4906,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			list.AddRange(list2);
 		}
+
 		return list;
 	}
 
@@ -4758,10 +4916,12 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return false;
 		}
+
 		if (node.state == NodeState.Expanded)
 		{
 			return false;
 		}
+
 		return !(State.openedNodes?.Contains(node.def.defName) ?? false);
 	}
 
@@ -4771,6 +4931,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 		{
 			return false;
 		}
+
 		foreach (ResearchEdge nodeEdge in node.nodeEdges)
 		{
 			ResearchNode researchNode = ((nodeEdge.from == node) ? nodeEdge.to : nodeEdge.from);
@@ -4778,6 +4939,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 			{
 				continue;
 			}
+
 			if (!researchNode.isGroupNode)
 			{
 				if (researchNode.state != NodeState.Hidden)
@@ -4790,6 +4952,7 @@ public class MainTabWindow_FIPProgression : MainTabWindow_Research
 				return true;
 			}
 		}
+
 		return false;
 	}
 

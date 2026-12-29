@@ -7,7 +7,6 @@ namespace ProgressionAgriculture;
 public static class SymbolResolver_LootScatter_Resolve_Patch
 {
 	public static bool isLootGenerationGoingOn;
-
 	public static void Prefix()
 	{
 		isLootGenerationGoingOn = true;

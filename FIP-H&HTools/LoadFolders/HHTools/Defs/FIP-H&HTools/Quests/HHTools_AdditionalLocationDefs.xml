@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
   <WorldObjectDef ParentName="Site">
     <defName>HHTools_HomesteadLocationSite</defName>
     <label>abandoned homestead</label>
@@ -12,7 +11,6 @@
     <overrideMapSize>(120,1,120)</overrideMapSize>
     <canHaveFaction>false</canHaveFaction>
   </WorldObjectDef>
-
   <SitePartDef>
     <defName>HHTools_Homestead</defName>
     <label>abandoned homestead</label>
@@ -25,14 +23,12 @@
     <minMapSize>(100,1,100)</minMapSize>
     <copyQuestName>true</copyQuestName>
   </SitePartDef>
-
   <GenStepDef>
     <defName>HHTools_Homestead</defName>
     <linkWithSite>HHTools_Homestead</linkWithSite>
     <order>470</order>
-    <genStep Class="FIP.HHTools.GenStep_HHToolsHomestead"/>
+    <genStep Class="FIP.HHTools.GenStep_HHToolsHomestead" />
   </GenStepDef>
-
   <WorldObjectDef ParentName="Site">
     <defName>HHTools_ChurchLocationSite</defName>
     <label>abandoned church settlement</label>
@@ -44,7 +40,6 @@
     <overrideMapSize>(120,1,120)</overrideMapSize>
     <canHaveFaction>false</canHaveFaction>
   </WorldObjectDef>
-
   <SitePartDef>
     <defName>HHTools_Church</defName>
     <label>abandoned church settlement</label>
@@ -57,14 +52,12 @@
     <minMapSize>(110,1,110)</minMapSize>
     <copyQuestName>true</copyQuestName>
   </SitePartDef>
-
   <GenStepDef>
     <defName>HHTools_Church</defName>
     <linkWithSite>HHTools_Church</linkWithSite>
     <order>470</order>
-    <genStep Class="FIP.HHTools.GenStep_HHToolsChurch"/>
+    <genStep Class="FIP.HHTools.GenStep_HHToolsChurch" />
   </GenStepDef>
-
   <WorldObjectDef ParentName="Site">
     <defName>HHTools_WarehouseLocationSite</defName>
     <label>abandoned warehouse</label>
@@ -76,7 +69,6 @@
     <overrideMapSize>(120,1,120)</overrideMapSize>
     <canHaveFaction>false</canHaveFaction>
   </WorldObjectDef>
-
   <SitePartDef>
     <defName>HHTools_Warehouse</defName>
     <label>abandoned warehouse</label>
@@ -89,12 +81,10 @@
     <minMapSize>(100,1,100)</minMapSize>
     <copyQuestName>true</copyQuestName>
   </SitePartDef>
-
   <GenStepDef>
     <defName>HHTools_Warehouse</defName>
     <linkWithSite>HHTools_Warehouse</linkWithSite>
     <order>470</order>
-    <genStep Class="FIP.HHTools.GenStep_HHToolsWarehouse"/>
+    <genStep Class="FIP.HHTools.GenStep_HHToolsWarehouse" />
   </GenStepDef>
-
 </Defs>

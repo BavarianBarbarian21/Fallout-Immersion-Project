@@ -9,13 +9,9 @@ namespace ProgressionAgriculture;
 public class StockGenerator_BuyCategory : StockGenerator
 {
 	private ThingCategoryDef categoryDef;
-
 	private IntRange thingDefCountRange = IntRange.one;
-
 	private List<ThingDef> excludedThingDefs;
-
 	private List<ThingCategoryDef> excludedCategories;
-
 	public override IEnumerable<Thing> GenerateThings(PlanetTile forTile, Faction faction = null)
 	{
 		return Enumerable.Empty<Thing>();
@@ -29,8 +25,10 @@ public class StockGenerator_BuyCategory : StockGenerator
 			{
 				return !excludedCategories.Any((ThingCategoryDef c) => c.DescendantThingDefs.Contains(t));
 			}
+
 			return true;
 		}
+
 		return false;
 	}
 }

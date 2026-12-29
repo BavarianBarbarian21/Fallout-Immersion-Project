@@ -1,6 +1,7 @@
 using Verse;
 
 namespace FIP.RobCo;
+
 public sealed class Gene_ThinkTankCore : Gene
 {
 	public override void PostMake()

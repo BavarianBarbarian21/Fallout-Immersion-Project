@@ -9,7 +9,6 @@ namespace ProgressionAgriculture;
 public static class TransferableUIUtility_DoExtraIcons_Patch
 {
 	private static float IconWidth = 24f;
-
 	public static void Postfix(Transferable trad, Rect rect, ref float curX)
 	{
 		CompProperties_UnlockCrop compProperties_UnlockCrop = trad?.ThingDef?.GetCompProperties<CompProperties_UnlockCrop>();

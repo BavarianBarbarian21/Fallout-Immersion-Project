@@ -9,9 +9,7 @@ namespace ProgressionAgriculture;
 public class ScenPart_StartingSeeds : ScenPart
 {
 	public ThingDef thingDef;
-
 	public const string PlayerStartWithTag = "PA.PlayerStartingSeeds";
-
 	public static string PlayerStartWithIntro => "PA.ScenPart_StartingSeeds".Translate();
 
 	public override void ExposeData()
@@ -55,9 +53,10 @@ public class ScenPart_StartingSeeds : ScenPart
 		{
 			return;
 		}
+
 		List<FloatMenuOption> list = new List<FloatMenuOption>();
-		foreach (ThingDef item in from t in PossibleThingDefs()
-			orderby t.label
+		foreach (ThingDef item in
+			from t in PossibleThingDefs()orderby t.label
 			select t)
 		{
 			ThingDef localTd = item;
@@ -66,6 +65,7 @@ public class ScenPart_StartingSeeds : ScenPart
 				thingDef = localTd;
 			}));
 		}
+
 		Find.WindowStack.Add(new FloatMenu(list));
 	}
 }

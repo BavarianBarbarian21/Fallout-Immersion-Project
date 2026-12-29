@@ -23,16 +23,22 @@ internal static class ResearchCompletionCompatibility
 		{
 			throw new InvalidOperationException("Consolidated research save migration failed");
 		}
+
 		Log.Message("[FIP Production Tree] Consolidated research save migration test passed (merged keys, retained points, current project).");
 		Type type = AccessTools.TypeByName("TriumphantResearch.Window_ResearchComplete");
 		if (type == null)
 		{
 			return;
 		}
+
 		MethodInfo methodInfo = AccessTools.Method(type, "GetCategoryPath");
 		object uninitializedObject = FormatterServices.GetUninitializedObject(type);
 		int num = 0;
-		string[] array = new string[2] { "BetterArchitect.NestedCategoryExtension", "VanillaGravshipExpanded.NestedCategoryExtension" };
+		string[] array = new string[2]
+		{
+			"BetterArchitect.NestedCategoryExtension",
+			"VanillaGravshipExpanded.NestedCategoryExtension"
+		};
 		foreach (string text in array)
 		{
 			Type type2 = AccessTools.TypeByName(text);
@@ -48,7 +54,10 @@ internal static class ResearchCompletionCompatibility
 				{
 					defName = "FIP_AuditChild",
 					label = "Child",
-					modExtensions = new List<DefModExtension> { defModExtension }
+					modExtensions = new List<DefModExtension>
+					{
+						defModExtension
+					}
 				};
 				AccessTools.Field(type2, "parentCategory").SetValue(defModExtension, value);
 				string text2 = methodInfo.Invoke(uninitializedObject, new object[1] { designationCategoryDef }) as string;
@@ -56,16 +65,25 @@ internal static class ResearchCompletionCompatibility
 				{
 					throw new InvalidOperationException("Category path compatibility failed for " + text + ": " + text2);
 				}
+
 				num++;
 			}
 		}
+
 		Log.Message("[FIP Production Tree] Research completion category test passed for " + num + " extension types.");
 		Patches patchInfo = Harmony.GetPatchInfo(AccessTools.Method(type, "DoWindowContents"));
 		if (patchInfo == null || !patchInfo.Prefixes.Any((Patch x) => x.PatchMethod.DeclaringType == typeof(EmptyResearchCompletion)))
 		{
 			throw new InvalidOperationException("Empty completion window guard is not installed");
 		}
-		array = new string[4] { "Fishing", "VCE_BellPepper", "FCP_Plant_Tato", "Plant_Rose" };
+
+		array = new string[4]
+		{
+			"Fishing",
+			"VCE_BellPepper",
+			"FCP_Plant_Tato",
+			"Plant_Rose"
+		};
 		foreach (string text3 in array)
 		{
 			ThingDef plant = DefDatabase<ThingDef>.GetNamedSilentFail(text3);
@@ -79,12 +97,14 @@ internal static class ResearchCompletionCompatibility
 					}
 				}
 			}
+
 			ResearchProjectDef namedSilentFail = DefDatabase<ResearchProjectDef>.GetNamedSilentFail(text3);
 			if (namedSilentFail != null && string.IsNullOrWhiteSpace(EmptyResearchCompletion.CompletionText(namedSilentFail)))
 			{
 				throw new InvalidOperationException("Empty mechanic completion text: " + text3);
 			}
 		}
+
 		Log.Message("[FIP Production Tree] Empty mechanic completion guard and grouped cultivation display tests passed.");
 	}
 
@@ -117,8 +137,10 @@ internal static class ResearchCompletionCompatibility
 					}
 				}
 			}
+
 			category = designationCategoryDef;
 		}
+
 		__result = string.Join(" > ", list);
 		return false;
 	}

@@ -21,6 +21,7 @@ public static class LayoutSaveCompatibility
 		{
 			return true;
 		}
+
 		__result = AccessTools.TypeByName("FIP.Progression.ProductionTree.FIPTechTreeGameComponent");
 		return __result == null;
 	}
@@ -32,6 +33,7 @@ public static class LayoutSaveCompatibility
 		{
 			text = "FEP_MiniTechTree_LayoutVersion";
 		}
+
 		Scribe_Values.Look(ref value, text, 0);
 	}
 }

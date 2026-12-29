@@ -6,93 +6,49 @@ namespace FIP.Progression;
 public class FIPProgressionSettings : ModSettings
 {
 	public bool restrictResearchToTechLevel;
-
 	public bool restrictViewingFutureTechLevels;
-
 	public bool restrictViewingFutureProjects;
-
 	public bool enableTechAdvancement;
-
 	public bool disableVFETribalsAdvancement;
-
 	public bool startCollapsed;
-
 	public bool neverCollapseFoundations = true;
-
 	public bool dynamicScalingMode = true;
-
 	public bool physicsEnabled = true;
-
 	public bool showHistoricalPrerequisites = true;
-
 	public bool zoomToCursor;
-
 	public int bubbleColorScheme;
-
 	public bool collapseOnCompletion;
-
 	public int maxExpandedNodes = -1;
-
 	public bool autoOpenMenuOnFinish = true;
-
 	public bool forbidVanillaMenu;
-
 	public bool hideUnlockedWithSection = true;
-
 	public bool makeRecollapsedNodesRed = true;
-
 	public bool exemptRecollapsedNodesFromAutoOpen = true;
-
 	public AdvancementType advancementTiedTo;
-
 	public float eraCompletionPercentage = 1f;
-
 	public float autoOpenRate = 0.3f;
-
 	public bool autoOpenEnabled;
-
 	public bool discoveryEnabled = true;
-
 	public bool discoveryForThings = true;
-
 	public bool discoveryForPawns = true;
-
 	public bool discoveryExcludeStartingScenario = true;
-
 	public bool discoveryExcludeStartingXenotypes = true;
-
 	public bool discoveryExcludeStartingAnimals = true;
-
 	public bool discoveryPauseAfterClose;
-
 	public int discoveryMuteDays;
-
 	public bool revealAllInGodMode = true;
-
 	public bool revealMysteryNodeOnHover;
-
 	public bool enableEmergence;
-
 	public bool hideFinishedEmergenceNodes = true;
-
 	public float emergenceCostNeolithic = 500f;
-
 	public float emergenceCostMedieval = 5000f;
-
 	public float emergenceCostIndustrial = 10000f;
-
 	public float emergenceCostSpacer = 20000f;
-
 	public float emergenceCostUltra = 40000f;
-
 	public float emergenceCostArchotech = 100000f;
-
 	public float spacingForceMultiplier = 1.634f;
-
 	public float contractingForceMultiplier = 1.09f;
-
 	public float centerForceMultiplier = 1f;
-
 	public override void ExposeData()
 	{
 		base.ExposeData();
@@ -131,13 +87,13 @@ public class FIPProgressionSettings : ModSettings
 	{
 		return level switch
 		{
-			TechLevel.Neolithic => emergenceCostNeolithic, 
-			TechLevel.Medieval => emergenceCostMedieval, 
-			TechLevel.Industrial => emergenceCostIndustrial, 
-			TechLevel.Spacer => emergenceCostSpacer, 
-			TechLevel.Ultra => emergenceCostUltra, 
-			TechLevel.Archotech => emergenceCostArchotech, 
-			_ => 1000f, 
+			TechLevel.Neolithic => emergenceCostNeolithic,
+			TechLevel.Medieval => emergenceCostMedieval,
+			TechLevel.Industrial => emergenceCostIndustrial,
+			TechLevel.Spacer => emergenceCostSpacer,
+			TechLevel.Ultra => emergenceCostUltra,
+			TechLevel.Archotech => emergenceCostArchotech,
+			_ => 1000f,
 		};
 	}
 }

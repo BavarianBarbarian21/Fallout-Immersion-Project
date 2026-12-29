@@ -4,6 +4,7 @@ using RimWorld;
 using Verse;
 
 namespace FIP.RobCo.SynthGeneration;
+
 [HarmonyPatch(typeof(Pawn_MeleeVerbs), "GetUpdatedAvailableVerbsList")]
 public static class SynthFists
 {

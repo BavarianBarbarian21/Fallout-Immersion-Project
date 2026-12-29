@@ -30,6 +30,7 @@ public class CompUnlockCrop : ThingComp
 		{
 			yield return item;
 		}
+
 		Command_Action command_Action = new Command_Action
 		{
 			defaultLabel = "PA.UnlockCropGizmo".Translate(Props.cropDef.label),
@@ -45,6 +46,7 @@ public class CompUnlockCrop : ThingComp
 		{
 			command_Action.Disable("PA.SeedBundleNotOnMap".Translate());
 		}
+
 		yield return command_Action;
 	}
 
@@ -57,6 +59,7 @@ public class CompUnlockCrop : ThingComp
 			Find.WindowStack.Add(new FloatMenu(list));
 			return;
 		}
+
 		foreach (Pawn item in parent.Map.mapPawns.FreeColonistsSpawned)
 		{
 			Pawn localPawn = item;
@@ -66,20 +69,24 @@ public class CompUnlockCrop : ThingComp
 				list.Add(new FloatMenuOption("PA.CannotOpenSeedBundleDowned".Translate(labelShortCap), null));
 				continue;
 			}
+
 			if (!localPawn.CanReserveAndReach(parent, PathEndMode.ClosestTouch, Danger.Deadly))
 			{
 				list.Add(new FloatMenuOption("PA.CannotOpenSeedBundleUnreachable".Translate(labelShortCap), null));
 				continue;
 			}
+
 			list.Add(new FloatMenuOption(labelShortCap, delegate
 			{
 				QueueOpenJob(localPawn);
 			}));
 		}
+
 		if (list.Count == 0)
 		{
 			list.Add(new FloatMenuOption("PA.NoColonistsCanOpenSeedBundle".Translate(), null));
 		}
+
 		Find.WindowStack.Add(new FloatMenu(list));
 	}
 
@@ -101,6 +108,7 @@ public class CompUnlockCrop : ThingComp
 		{
 			return "PA.UnlockedSeedLabel".Translate(label);
 		}
+
 		return base.TransformLabel(label);
 	}
 }

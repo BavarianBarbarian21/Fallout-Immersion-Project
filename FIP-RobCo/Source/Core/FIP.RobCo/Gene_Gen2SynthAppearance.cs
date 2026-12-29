@@ -1,6 +1,7 @@
 using Verse;
 
 namespace FIP.RobCo;
+
 public sealed class Gene_Gen2SynthAppearance : Gene
 {
 	public override void PostMake()

@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
 <Defs>
-
   <PawnKindDef ParentName="TribalBase" Name="HHTools_TribalChiefBase" Abstract="True">
     <defName>HHTools_TribalChiefBase</defName>
     <combatPower>85</combatPower>
@@ -18,7 +17,6 @@
     <initialWillRange>3~5</initialWillRange>
     <initialResistanceRange>19~30</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="HHTools_TribalChiefBase">
     <defName>HHTools_TribalChiefMelee</defName>
     <label>berserker chief</label>
@@ -28,7 +26,6 @@
     </weaponTags>
     <initialResistanceRange>38~58</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="HHTools_TribalChiefBase">
     <defName>HHTools_TribalChiefRanged</defName>
     <label>archer chief</label>
@@ -40,8 +37,6 @@
     </disallowedTraits>
     <initialResistanceRange>16~26</initialResistanceRange>
   </PawnKindDef>
-
-  <!-- Settlement -->
   <PawnKindDef ParentName="VillagerBase" Name="HHTools_Settlement_Civilian">
     <defName>HHTools_Settlement_Civilian</defName>
     <label>settler</label>
@@ -57,7 +52,6 @@
       <li>HHTools_Settlement</li>
     </weaponTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="GuardBase" Name="HHTools_Settlement_Fighter">
     <defName>HHTools_Settlement_Fighter</defName>
     <label>settlement guard</label>
@@ -73,7 +67,6 @@
       <li>HHTools_Militia</li>
     </weaponTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="TraderBase" Name="HHTools_Settlement_Trader">
     <defName>HHTools_Settlement_Trader</defName>
     <label>settlement trader</label>
@@ -90,7 +83,6 @@
       <li>HHTools_Militia</li>
     </weaponTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="CouncilmanBase" Name="HHTools_Settlement_Leader">
     <defName>HHTools_Settlement_Leader</defName>
     <label>settlement mayor</label>
@@ -111,7 +103,6 @@
       <li>HHTools_Militia</li>
     </weaponTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="Villager_Child" Name="HHTools_Settlement_Child" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>HHTools_Settlement_Child</defName>
     <label>settlement child</label>
@@ -124,7 +115,6 @@
     </apparelTags>
     <weaponTags />
   </PawnKindDef>
-
   <PawnKindDef ParentName="VillagerBase" Name="HHTools_Settlement_Miner" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Settlement_Miner</defName>
     <label>miner</label>
@@ -162,7 +152,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>10~17</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="VillagerBase" Name="HHTools_Settlement_Hunter" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Settlement_Hunter</defName>
     <label>hunter</label>
@@ -203,7 +192,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>10~17</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="VillagerBase" Name="HHTools_Settlement_Logger" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Settlement_Logger</defName>
     <label>logger</label>
@@ -242,7 +230,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>10~17</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="VillagerBase" Name="HHTools_Settlement_Farmer" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Settlement_Farmer</defName>
     <label>farmer</label>
@@ -283,8 +270,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>10~17</initialResistanceRange>
   </PawnKindDef>
-
-  <!-- Raider -->
   <PawnKindDef ParentName="DrifterBase" Name="HHTools_Raider_Civilian">
     <defName>HHTools_Raider_Civilian</defName>
     <label>squatter</label>
@@ -300,7 +285,6 @@
       <li>HHTools_Raider</li>
     </weaponTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="PirateKindBase" Name="HHTools_Raider_Fighter">
     <defName>HHTools_Raider_Fighter</defName>
     <label>raider</label>
@@ -318,7 +302,6 @@
       <li>HHTools_Raider</li>
     </weaponTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="PirateKindBase" Name="HHTools_Raider_Trader">
     <defName>HHTools_Raider_Trader</defName>
     <label>fence</label>
@@ -340,7 +323,6 @@
     <weaponMoney>200~300</weaponMoney>
     <initialResistanceRange>10~18</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="MercenaryEliteTierBase" Name="HHTools_Raider_Leader">
     <defName>HHTools_Raider_Leader</defName>
     <label>boss</label>
@@ -364,7 +346,6 @@
     </weaponTags>
     <initialResistanceRange>17~27</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="Villager_Child" Name="HHTools_Raider_Child" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>HHTools_Raider_Child</defName>
     <label>raider child</label>
@@ -378,7 +359,6 @@
     </apparelTags>
     <weaponTags />
   </PawnKindDef>
-
   <PawnKindDef ParentName="DrifterBase" Name="HHTools_Raider_Miner" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Raider_Miner</defName>
     <label>raider miner</label>
@@ -415,7 +395,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>8~14</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="DrifterBase" Name="HHTools_Raider_Hunter" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Raider_Hunter</defName>
     <label>raider hunter</label>
@@ -449,7 +428,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>8~14</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="DrifterBase" Name="HHTools_Raider_Logger" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Raider_Logger</defName>
     <label>raider logger</label>
@@ -480,7 +458,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>8~14</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="DrifterBase" Name="HHTools_Raider_Farmer" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Raider_Farmer</defName>
     <label>raider farmer</label>
@@ -520,8 +497,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>8~14</initialResistanceRange>
   </PawnKindDef>
-
-  <!-- Tribal -->
   <PawnKindDef ParentName="TribalBase" Name="HHTools_Tribal_Civilian">
     <defName>HHTools_Tribal_Civilian</defName>
     <label>tribal</label>
@@ -544,7 +519,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>17~27</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="Tribal_Hunter" Name="HHTools_Tribal_Fighter">
     <defName>HHTools_Tribal_Fighter</defName>
     <label>tribal warrior</label>
@@ -559,7 +533,6 @@
       <li>FCP_Wastelander_Apparel</li>
     </apparelTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="Tribal_Hunter" Name="HHTools_Tribal_Trader">
     <defName>HHTools_Tribal_Trader</defName>
     <label>tribal trader</label>
@@ -577,7 +550,6 @@
       <li>FCP_Wastelander_Apparel</li>
     </apparelTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="TribalChiefBase" Name="HHTools_Tribal_Leader">
     <defName>HHTools_Tribal_Leader</defName>
     <label>chief</label>
@@ -594,7 +566,6 @@
       <li>FCP_Wastelander_Apparel</li>
     </apparelTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="TribalChildBase" Name="HHTools_Tribal_Child" MayRequire="Ludeon.RimWorld.Biotech">
     <defName>HHTools_Tribal_Child</defName>
     <label>tribal child</label>
@@ -604,7 +575,6 @@
     </apparelTags>
     <weaponTags />
   </PawnKindDef>
-
   <PawnKindDef ParentName="TribalBase" Name="HHTools_Tribal_Miner" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Tribal_Miner</defName>
     <label>tribal miner</label>
@@ -642,7 +612,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>17~27</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="Tribal_Hunter" Name="HHTools_Tribal_Hunter" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Tribal_Hunter</defName>
     <label>tribal hunter</label>
@@ -656,7 +625,6 @@
       <li>FCP_Wastelander_Apparel</li>
     </apparelTags>
   </PawnKindDef>
-
   <PawnKindDef ParentName="TribalBase" Name="HHTools_Tribal_Logger" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Tribal_Logger</defName>
     <label>tribal logger</label>
@@ -697,7 +665,6 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>17~27</initialResistanceRange>
   </PawnKindDef>
-
   <PawnKindDef ParentName="TribalBase" Name="HHTools_Tribal_Farmer" MayRequire="Ludeon.RimWorld.Ideology">
     <defName>HHTools_Tribal_Farmer</defName>
     <label>tribal farmer</label>
@@ -738,5 +705,4 @@
     <initialWillRange>1~2</initialWillRange>
     <initialResistanceRange>17~27</initialResistanceRange>
   </PawnKindDef>
-
 </Defs>
